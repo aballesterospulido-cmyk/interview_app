@@ -1,0 +1,734 @@
+id_principal,userId,totalProducts,productId,quantity,price_x,orderDate,status,channel,revenue,id_x,firstName,lastName,country,retailerType,id_y,title,category,brand,price_y,discountPercentage,sku,stock,rating,reviews,priceSegment
+1,65,2,8,18.0,91.6,2024-12-03,delivered,Direct Sales,1648.8,65,Josefina,Duarte,Argentina,Department Store,8,CoreFit Basketball Shoes v3,Footwear,CoreFit,91.6,8.9,SR-FOO-0008,343.0,3.2,709,Mid
+1,65,2,58,112.0,87.71,2024-12-03,delivered,Direct Sales,9823.519999999999,65,Josefina,Duarte,Argentina,Department Store,58,AthletX Sports Bra v3,Apparel,AthletX,87.71,7.5,SR-APP-0058,280.0,4.6,321,Mid
+2,6,2,91,61.0,36.9,2024-06-10,shipped,Distributor,2250.9,6,Roxana,Jara,Chile,Independent,91,CoreFit Resistance Bands v1,Equipment,CoreFit,36.9,18.0,SR-EQU-0091,161.0,2.8,558,Economy
+2,6,2,57,83.0,64.26,2024-06-10,shipped,Distributor,5333.580000000001,6,Roxana,Jara,Chile,Independent,57,CoreFit Sports Bra v2,Apparel,CoreFit,64.26,7.4,SR-APP-0057,65.0,3.0,690,Mid
+3,87,5,7,13.0,203.78,2024-06-03,delivered,Direct Sales,2649.14,87,Karina,Ibarra,Chile,Superstore,7,SportRetail Pro Basketball Shoes v2,Footwear,SportRetail Pro,203.78,19.3,SR-FOO-0007,40.0,4.6,113,Premium
+3,87,5,102,76.0,89.84,2024-06-03,delivered,Direct Sales,6827.84,87,Karina,Ibarra,Chile,Superstore,102,CoreFit Yoga Mat v2,Equipment,CoreFit,89.84,15.6,SR-EQU-0102,338.0,4.5,212,Mid
+3,87,5,81,41.0,29.43,2024-06-03,delivered,Direct Sales,1206.6299999999999,87,Karina,Ibarra,Chile,Superstore,81,PowerEdge Gym Bag v1,Accessories,PowerEdge,29.43,17.4,SR-ACC-0081,154.0,4.6,624,Economy
+3,87,5,83,114.0,75.79,2024-06-03,delivered,Direct Sales,8640.060000000001,87,Karina,Ibarra,Chile,Superstore,83,SpeedMax Gym Bag v3,Accessories,SpeedMax,75.79,2.6,SR-ACC-0083,491.0,3.4,480,Mid
+3,87,5,43,82.0,24.85,2024-06-03,delivered,Direct Sales,2037.7,87,Karina,Ibarra,Chile,Superstore,43,CoreFit Track Jacket v3,Apparel,CoreFit,24.85,8.3,SR-APP-0043,66.0,4.1,278,Economy
+4,45,3,84,55.0,51.74,2024-11-26,shipped,Direct Sales,2845.7000000000003,45,Maura,Grau,Perú,Superstore,84,PowerEdge Gym Bag v4,Accessories,PowerEdge,51.74,16.3,SR-ACC-0084,315.0,4.5,561,Mid
+4,45,3,90,95.0,54.28,2024-11-26,shipped,Direct Sales,5156.6,45,Maura,Grau,Perú,Superstore,90,SpeedMax Sport Socks v5,Accessories,SpeedMax,54.28,8.6,SR-ACC-0090,381.0,3.9,370,Mid
+4,45,3,85,44.0,57.4,2024-11-26,shipped,Direct Sales,2525.6,45,Maura,Grau,Perú,Superstore,85,PowerEdge Gym Bag v5,Accessories,PowerEdge,57.4,8.1,SR-ACC-0085,125.0,4.6,98,Mid
+5,86,6,107,87.0,69.74,2024-03-03,shipped,Direct Sales,6067.379999999999,86,Camila,Valenzuela,Chile,Sports Chain,107,CoreFit Foam Roller v2,Equipment,CoreFit,69.74,19.1,SR-EQU-0107,89.0,3.7,677,Mid
+5,86,6,95,70.0,69.54,2024-03-03,shipped,Direct Sales,4867.8,86,Camila,Valenzuela,Chile,Sports Chain,95,SportRetail Pro Resistance Bands v5,Equipment,SportRetail Pro,69.54,11.7,SR-EQU-0095,225.0,3.4,62,Mid
+5,86,6,88,51.0,29.31,2024-03-03,shipped,Direct Sales,1494.81,86,Camila,Valenzuela,Chile,Sports Chain,88,SportRetail Pro Sport Socks v3,Accessories,SportRetail Pro,29.31,10.2,SR-ACC-0088,284.0,4.4,717,Economy
+5,86,6,117,32.0,47.29,2024-03-03,shipped,Direct Sales,1513.28,86,Camila,Valenzuela,Chile,Sports Chain,117,SpeedMax Agility Ladder v2,Equipment,SpeedMax,47.29,19.7,SR-EQU-0117,136.0,4.6,299,Economy
+5,86,6,68,103.0,32.86,2024-03-03,shipped,Direct Sales,3384.58,86,Camila,Valenzuela,Chile,Sports Chain,68,PowerEdge Water Bottle v3,Accessories,PowerEdge,32.86,6.8,SR-ACC-0068,163.0,4.7,92,Economy
+5,86,6,12,33.0,222.62,2024-03-03,shipped,Direct Sales,7346.46,86,Camila,Valenzuela,Chile,Sports Chain,12,AthletX Training Shoes v2,Footwear,AthletX,222.62,13.5,SR-FOO-0012,382.0,4.0,607,Premium
+6,65,5,107,89.0,69.74,2024-03-24,shipped,Distributor,6206.86,65,Josefina,Duarte,Argentina,Department Store,107,CoreFit Foam Roller v2,Equipment,CoreFit,69.74,19.1,SR-EQU-0107,89.0,3.7,677,Mid
+6,65,5,95,103.0,69.54,2024-03-24,shipped,Distributor,7162.620000000001,65,Josefina,Duarte,Argentina,Department Store,95,SportRetail Pro Resistance Bands v5,Equipment,SportRetail Pro,69.54,11.7,SR-EQU-0095,225.0,3.4,62,Mid
+6,65,5,114,81.0,23.85,2024-03-24,shipped,Distributor,1931.8500000000001,65,Josefina,Duarte,Argentina,Department Store,114,SpeedMax Training Gloves v4,Equipment,SpeedMax,23.85,24.8,SR-EQU-0114,467.0,2.8,130,Economy
+6,65,5,68,25.0,32.86,2024-03-24,shipped,Distributor,821.5,65,Josefina,Duarte,Argentina,Department Store,68,PowerEdge Water Bottle v3,Accessories,PowerEdge,32.86,6.8,SR-ACC-0068,163.0,4.7,92,Economy
+6,65,5,5,93.0,135.77,2024-03-24,shipped,Distributor,12626.61,65,Josefina,Duarte,Argentina,Department Store,5,SportRetail Pro Running Shoes v5,Footwear,SportRetail Pro,135.77,8.6,SR-FOO-0005,135.0,4.5,757,Mid
+7,47,6,93,100.0,94.1,2024-08-15,delivered,Distributor,9410.0,47,Elvia,Sandoval,Colombia,Department Store,93,SportRetail Pro Resistance Bands v3,Equipment,SportRetail Pro,94.1,7.4,SR-EQU-0093,184.0,2.9,24,Mid
+7,47,6,31,34.0,38.11,2024-08-15,delivered,Distributor,1295.74,47,Elvia,Sandoval,Colombia,Department Store,31,SportRetail Pro Performance T-Shirt v1,Apparel,SportRetail Pro,38.11,0.1,SR-APP-0031,199.0,3.2,475,Economy
+7,47,6,57,44.0,64.26,2024-08-15,delivered,Distributor,2827.44,47,Elvia,Sandoval,Colombia,Department Store,57,CoreFit Sports Bra v2,Apparel,CoreFit,64.26,7.4,SR-APP-0057,65.0,3.0,690,Mid
+7,47,6,79,105.0,87.1,2024-08-15,delivered,Distributor,9145.5,47,Elvia,Sandoval,Colombia,Department Store,79,UrbanSport Headband v4,Accessories,UrbanSport,87.1,18.0,SR-ACC-0079,398.0,3.84,328,Mid
+7,47,6,37,111.0,34.4,2024-08-15,delivered,Distributor,3818.3999999999996,47,Elvia,Sandoval,Colombia,Department Store,37,SpeedMax Training Shorts v2,Apparel,SpeedMax,34.4,16.1,SR-APP-0037,234.0,3.84,779,Economy
+7,47,6,97,91.0,105.17,2024-08-15,delivered,Distributor,9570.47,47,Elvia,Sandoval,Colombia,Department Store,97,UrbanSport Jump Rope v2,Equipment,UrbanSport,105.17,2.1,SR-EQU-0097,127.0,2.8,792,Mid
+8,65,5,54,82.0,118.95,2024-02-10,confirmed,Direct Sales,9753.9,65,Josefina,Duarte,Argentina,Department Store,54,SpeedMax Football Jersey v4,Apparel,SpeedMax,118.95,4.8,SR-APP-0054,22.0,4.3,11,Mid
+8,65,5,21,37.0,268.04,2024-02-10,confirmed,Direct Sales,9917.480000000001,65,Josefina,Duarte,Argentina,Department Store,21,SpeedMax Football Boots v1,Footwear,SpeedMax,268.04,4.1,SR-FOO-0021,270.0,4.7,443,Premium
+8,65,5,105,66.0,61.91,2024-02-10,confirmed,Direct Sales,4086.06,65,Josefina,Duarte,Argentina,Department Store,105,UrbanSport Yoga Mat v5,Equipment,UrbanSport,61.91,2.0,SR-EQU-0105,20.0,4.7,762,Mid
+8,65,5,26,75.0,236.69,2024-02-10,confirmed,Direct Sales,17751.75,65,Josefina,Duarte,Argentina,Department Store,26,SpeedMax Tennis Shoes v1,Footwear,SpeedMax,236.69,4.8,SR-FOO-0026,49.0,4.1,372,Premium
+8,65,5,103,96.0,29.15,2024-02-10,confirmed,Direct Sales,2798.3999999999996,65,Josefina,Duarte,Argentina,Department Store,103,PowerEdge Yoga Mat v3,Equipment,PowerEdge,29.15,6.6,SR-EQU-0103,72.0,2.7,179,Economy
+9,35,4,116,60.0,33.11,2024-07-17,shipped,Distributor,1986.6,35,Mateo,Ramirez,Argentina,Independent,116,SpeedMax Agility Ladder v1,Equipment,SpeedMax,33.11,15.0,SR-EQU-0116,382.0,4.7,81,Economy
+9,35,4,66,33.0,44.14,2024-07-17,shipped,Distributor,1456.6200000000001,35,Mateo,Ramirez,Argentina,Independent,66,UrbanSport Water Bottle v1,Accessories,UrbanSport,44.14,22.7,SR-ACC-0066,228.0,4.7,771,Economy
+9,35,4,19,118.0,264.05,2024-07-17,shipped,Distributor,31157.9,35,Mateo,Ramirez,Argentina,Independent,19,SportRetail Pro Slides v4,Footwear,SportRetail Pro,264.05,22.0,SR-FOO-0019,425.0,4.5,255,Premium
+9,35,4,107,8.0,69.74,2024-07-17,shipped,Distributor,557.92,35,Mateo,Ramirez,Argentina,Independent,107,CoreFit Foam Roller v2,Equipment,CoreFit,69.74,19.1,SR-EQU-0107,89.0,3.7,677,Mid
+10,11,3,29,17.0,154.7,2024-05-27,delivered,Direct Sales,2629.8999999999996,11,Flavio,Ramos,Perú,Online Retailer,29,SportRetail Pro Tennis Shoes v4,Footwear,SportRetail Pro,154.7,21.5,SR-FOO-0029,281.0,2.7,677,Mid
+10,11,3,4,88.0,212.08,2024-05-27,delivered,Direct Sales,18663.04,11,Flavio,Ramos,Perú,Online Retailer,4,AthletX Running Shoes v4,Footwear,AthletX,212.08,8.5,SR-FOO-0004,79.0,3.0,791,Premium
+10,11,3,41,23.0,32.7,2024-05-27,delivered,Direct Sales,752.1,11,Flavio,Ramos,Perú,Online Retailer,41,CoreFit Track Jacket v1,Apparel,CoreFit,32.7,2.7,SR-APP-0041,283.0,2.9,298,Economy
+11,98,6,61,7.0,63.82,2024-07-21,delivered,Distributor,446.74,98,Chita,Rey,Perú,Superstore,61,AthletX Sport Backpack v1,Accessories,AthletX,63.82,5.6,SR-ACC-0061,101.0,2.9,57,Mid
+11,98,6,58,111.0,87.71,2024-07-21,delivered,Distributor,9735.81,98,Chita,Rey,Perú,Superstore,58,AthletX Sports Bra v3,Apparel,AthletX,87.71,7.5,SR-APP-0058,280.0,4.6,321,Mid
+11,98,6,79,98.0,87.1,2024-07-21,delivered,Distributor,8535.8,98,Chita,Rey,Perú,Superstore,79,UrbanSport Headband v4,Accessories,UrbanSport,87.1,18.0,SR-ACC-0079,398.0,3.84,328,Mid
+11,98,6,1,59.0,80.05,2024-07-21,delivered,Distributor,4722.95,98,Chita,Rey,Perú,Superstore,1,PowerEdge Running Shoes v1,Footwear,PowerEdge,80.05,18.5,SR-FOO-0001,125.0,3.1,764,Mid
+11,98,6,116,41.0,33.11,2024-07-21,delivered,Distributor,1357.51,98,Chita,Rey,Perú,Superstore,116,SpeedMax Agility Ladder v1,Equipment,SpeedMax,33.11,15.0,SR-EQU-0116,382.0,4.7,81,Economy
+11,98,6,11,20.0,252.18,2024-07-21,delivered,Distributor,5043.6,98,Chita,Rey,Perú,Superstore,11,UrbanSport Training Shoes v1,Footwear,UrbanSport,252.18,7.9,SR-FOO-0011,335.0,3.7,668,Premium
+12,9,1,108,120.0,56.41,2024-09-01,delivered,E-commerce B2B,6769.2,9,Anderson,Estrada,Colombia,Department Store,108,UrbanSport Foam Roller v3,Equipment,UrbanSport,56.41,20.4,SR-EQU-0108,496.0,2.7,366,Mid
+13,31,6,19,35.0,264.05,2024-09-01,shipped,Distributor,9241.75,31,Jesusa,Hervia,Perú,Superstore,19,SportRetail Pro Slides v4,Footwear,SportRetail Pro,264.05,22.0,SR-FOO-0019,425.0,4.5,255,Premium
+13,31,6,38,28.0,129.83,2024-09-01,shipped,Distributor,3635.2400000000002,31,Jesusa,Hervia,Perú,Superstore,38,UrbanSport Training Shorts v3,Apparel,UrbanSport,129.83,24.9,SR-APP-0038,37.0,3.8,528,Mid
+13,31,6,55,15.0,99.14,2024-09-01,shipped,Distributor,1487.1,31,Jesusa,Hervia,Perú,Superstore,55,PowerEdge Football Jersey v5,Apparel,PowerEdge,99.14,18.5,SR-APP-0055,343.0,3.0,451,Mid
+13,31,6,1,51.0,80.05,2024-09-01,shipped,Distributor,4082.5499999999997,31,Jesusa,Hervia,Perú,Superstore,1,PowerEdge Running Shoes v1,Footwear,PowerEdge,80.05,18.5,SR-FOO-0001,125.0,3.1,764,Mid
+13,31,6,79,72.0,87.1,2024-09-01,shipped,Distributor,6271.2,31,Jesusa,Hervia,Perú,Superstore,79,UrbanSport Headband v4,Accessories,UrbanSport,87.1,18.0,SR-ACC-0079,398.0,3.84,328,Mid
+13,31,6,46,105.0,118.88,2024-09-01,shipped,Distributor,12482.4,31,Jesusa,Hervia,Perú,Superstore,46,SportRetail Pro Compression Tights v1,Apparel,SportRetail Pro,118.88,5.3,SR-APP-0046,127.0,4.2,372,Mid
+14,6,6,50,105.0,58.46,2024-11-06,delivered,E-commerce B2B,6138.3,6,Roxana,Jara,Chile,Independent,50,SpeedMax Compression Tights v5,Apparel,SpeedMax,58.46,20.5,SR-APP-0050,446.0,3.1,34,Mid
+14,6,6,48,35.0,22.73,2024-11-06,delivered,E-commerce B2B,795.5500000000001,6,Roxana,Jara,Chile,Independent,48,SpeedMax Compression Tights v3,Apparel,SpeedMax,22.73,18.4,SR-APP-0048,170.0,4.5,431,Economy
+14,6,6,33,85.0,100.93,2024-11-06,delivered,E-commerce B2B,8579.050000000001,6,Roxana,Jara,Chile,Independent,33,UrbanSport Performance T-Shirt v3,Apparel,UrbanSport,100.93,1.5,SR-APP-0033,160.0,2.6,608,Mid
+14,6,6,96,79.0,93.1,2024-11-06,delivered,E-commerce B2B,7354.9,6,Roxana,Jara,Chile,Independent,96,SportRetail Pro Jump Rope v1,Equipment,SportRetail Pro,93.1,10.0,SR-EQU-0096,37.0,3.9,712,Mid
+14,6,6,3,47.0,216.1,2024-11-06,delivered,E-commerce B2B,10156.699999999999,6,Roxana,Jara,Chile,Independent,3,AthletX Running Shoes v3,Footwear,AthletX,216.1,17.5,SR-FOO-0003,214.0,3.1,613,Premium
+14,6,6,46,50.0,118.88,2024-11-06,delivered,E-commerce B2B,5944.0,6,Roxana,Jara,Chile,Independent,46,SportRetail Pro Compression Tights v1,Apparel,SportRetail Pro,118.88,5.3,SR-APP-0046,127.0,4.2,372,Mid
+15,60,6,62,96.0,46.43,2024-09-16,shipped,E-commerce B2B,4457.28,60,Lautaro,Campos,Argentina,Superstore,62,SportRetail Pro Sport Backpack v2,Accessories,SportRetail Pro,46.43,22.2,SR-ACC-0062,294.0,3.0,723,Economy
+15,60,6,81,63.0,29.43,2024-09-16,shipped,E-commerce B2B,1854.09,60,Lautaro,Campos,Argentina,Superstore,81,PowerEdge Gym Bag v1,Accessories,PowerEdge,29.43,17.4,SR-ACC-0081,154.0,4.6,624,Economy
+15,60,6,24,30.0,214.26,2024-09-16,shipped,E-commerce B2B,6427.799999999999,60,Lautaro,Campos,Argentina,Superstore,24,SportRetail Pro Football Boots v4,Footwear,SportRetail Pro,214.26,1.5,SR-FOO-0024,34.0,4.8,348,Premium
+15,60,6,104,30.0,102.51,2024-09-16,shipped,E-commerce B2B,3075.3,60,Lautaro,Campos,Argentina,Superstore,104,UrbanSport Yoga Mat v4,Equipment,UrbanSport,102.51,11.0,SR-EQU-0104,239.0,4.2,726,Mid
+15,60,6,18,45.0,226.56,2024-09-16,shipped,E-commerce B2B,10195.2,60,Lautaro,Campos,Argentina,Superstore,18,CoreFit Slides v3,Footwear,CoreFit,226.56,13.5,SR-FOO-0018,398.0,4.8,10,Premium
+15,60,6,9,70.0,175.18,2024-09-16,shipped,E-commerce B2B,12262.6,60,Lautaro,Campos,Argentina,Superstore,9,AthletX Basketball Shoes v4,Footwear,AthletX,175.18,6.1,SR-FOO-0009,236.0,3.4,665,Mid
+16,25,3,46,11.0,118.88,2024-07-24,shipped,Distributor,1307.6799999999998,25,Agostina,Ruiz,Argentina,Independent,46,SportRetail Pro Compression Tights v1,Apparel,SportRetail Pro,118.88,5.3,SR-APP-0046,127.0,4.2,372,Mid
+16,25,3,111,47.0,77.48,2024-07-24,shipped,Distributor,3641.5600000000004,25,Agostina,Ruiz,Argentina,Independent,111,SportRetail Pro Training Gloves v1,Equipment,SportRetail Pro,77.48,13.6,SR-EQU-0111,211.0,2.6,540,Mid
+16,25,3,100,107.0,22.71,2024-07-24,shipped,Distributor,2429.9700000000003,25,Agostina,Ruiz,Argentina,Independent,100,PowerEdge Jump Rope v5,Equipment,PowerEdge,22.71,6.0,SR-EQU-0100,282.0,2.7,12,Economy
+17,44,2,64,68.0,51.44,2024-02-24,shipped,Distributor,3497.92,44,Pedro,Aguirre,México,Superstore,64,PowerEdge Sport Backpack v4,Accessories,PowerEdge,51.44,1.3,SR-ACC-0064,127.0,4.8,134,Mid
+17,44,2,89,107.0,73.43,2024-02-24,shipped,Distributor,7857.010000000001,44,Pedro,Aguirre,México,Superstore,89,SpeedMax Sport Socks v4,Accessories,SpeedMax,73.43,2.3,SR-ACC-0089,113.0,3.5,259,Mid
+18,78,2,70,46.0,41.16,2024-05-15,delivered,Distributor,1893.36,78,Lucía,Navarro,Colombia,Sports Chain,70,SpeedMax Water Bottle v5,Accessories,SpeedMax,41.16,19.2,SR-ACC-0070,484.0,4.2,793,Economy
+18,78,2,38,46.0,129.83,2024-05-15,delivered,Distributor,5972.18,78,Lucía,Navarro,Colombia,Sports Chain,38,UrbanSport Training Shorts v3,Apparel,UrbanSport,129.83,24.9,SR-APP-0038,37.0,3.8,528,Mid
+19,22,6,57,50.0,64.26,2024-03-01,confirmed,E-commerce B2B,3213.0000000000005,22,Julio,Olivo,México,Independent,57,CoreFit Sports Bra v2,Apparel,CoreFit,64.26,7.4,SR-APP-0057,65.0,3.0,690,Mid
+19,22,6,45,60.0,84.08,2024-03-01,confirmed,E-commerce B2B,5044.8,22,Julio,Olivo,México,Independent,45,CoreFit Track Jacket v5,Apparel,CoreFit,84.08,3.7,SR-APP-0045,65.0,2.6,383,Mid
+19,22,6,58,106.0,87.71,2024-03-01,confirmed,E-commerce B2B,9297.26,22,Julio,Olivo,México,Independent,58,AthletX Sports Bra v3,Apparel,AthletX,87.71,7.5,SR-APP-0058,280.0,4.6,321,Mid
+19,22,6,6,14.0,72.73,2024-03-01,confirmed,E-commerce B2B,1018.22,22,Julio,Olivo,México,Independent,6,SpeedMax Basketball Shoes v1,Footwear,SpeedMax,72.73,7.3,SR-FOO-0006,321.0,4.0,380,Mid
+19,22,6,94,56.0,107.56,2024-03-01,confirmed,E-commerce B2B,6023.360000000001,22,Julio,Olivo,México,Independent,94,SportRetail Pro Resistance Bands v4,Equipment,SportRetail Pro,107.56,13.8,SR-EQU-0094,357.0,4.9,663,Mid
+19,22,6,112,107.0,56.99,2024-03-01,confirmed,E-commerce B2B,6097.93,22,Julio,Olivo,México,Independent,112,PowerEdge Training Gloves v2,Equipment,PowerEdge,56.99,1.3,SR-EQU-0112,136.0,3.9,304,Mid
+20,87,4,5,104.0,135.77,2024-06-12,shipped,Direct Sales,14120.080000000002,87,Karina,Ibarra,Chile,Superstore,5,SportRetail Pro Running Shoes v5,Footwear,SportRetail Pro,135.77,8.6,SR-FOO-0005,135.0,4.5,757,Mid
+20,87,4,17,51.0,169.23,2024-06-12,shipped,Direct Sales,8630.73,87,Karina,Ibarra,Chile,Superstore,17,AthletX Slides v2,Footwear,AthletX,169.23,2.7,SR-FOO-0017,320.0,3.2,664,Mid
+20,87,4,9,77.0,175.18,2024-06-12,shipped,Direct Sales,13488.86,87,Karina,Ibarra,Chile,Superstore,9,AthletX Basketball Shoes v4,Footwear,AthletX,175.18,6.1,SR-FOO-0009,236.0,3.4,665,Mid
+20,87,4,31,24.0,38.11,2024-06-12,shipped,Direct Sales,914.64,87,Karina,Ibarra,Chile,Superstore,31,SportRetail Pro Performance T-Shirt v1,Apparel,SportRetail Pro,38.11,0.1,SR-APP-0031,199.0,3.2,475,Economy
+21,74,2,68,55.0,32.86,2024-02-01,delivered,Distributor,1807.3,74,Jenny,Ospina,Colombia,Superstore,68,PowerEdge Water Bottle v3,Accessories,PowerEdge,32.86,6.8,SR-ACC-0068,163.0,4.7,92,Economy
+21,74,2,47,40.0,127.12,2024-02-01,delivered,Distributor,5084.8,74,Jenny,Ospina,Colombia,Superstore,47,SpeedMax Compression Tights v2,Apparel,SpeedMax,127.12,18.7,SR-APP-0047,473.0,4.8,176,Mid
+22,67,4,117,104.0,47.29,2024-03-28,confirmed,Direct Sales,4918.16,67,Omar,Cortés,Colombia,Independent,117,SpeedMax Agility Ladder v2,Equipment,SpeedMax,47.29,19.7,SR-EQU-0117,136.0,4.6,299,Economy
+22,67,4,72,62.0,81.82,2024-03-28,confirmed,Direct Sales,5072.839999999999,67,Omar,Cortés,Colombia,Independent,72,UrbanSport Cap v2,Accessories,UrbanSport,81.82,12.2,SR-ACC-0072,139.0,3.6,39,Mid
+22,67,4,16,83.0,152.82,2024-03-28,confirmed,Direct Sales,12684.06,67,Omar,Cortés,Colombia,Independent,16,CoreFit Slides v1,Footwear,CoreFit,152.82,11.3,SR-FOO-0016,488.0,4.3,746,Mid
+22,67,4,34,67.0,37.32,2024-03-28,confirmed,Direct Sales,2500.44,67,Omar,Cortés,Colombia,Independent,34,UrbanSport Performance T-Shirt v4,Apparel,UrbanSport,37.32,24.0,SR-APP-0034,41.0,4.6,80,Economy
+23,92,4,12,45.0,222.62,2024-12-23,cancelled,E-commerce B2B,10017.9,92,Wilmer,González,Colombia,Superstore,12,AthletX Training Shoes v2,Footwear,AthletX,222.62,13.5,SR-FOO-0012,382.0,4.0,607,Premium
+23,92,4,104,95.0,102.51,2024-12-23,cancelled,E-commerce B2B,9738.45,92,Wilmer,González,Colombia,Superstore,104,UrbanSport Yoga Mat v4,Equipment,UrbanSport,102.51,11.0,SR-EQU-0104,239.0,4.2,726,Mid
+23,92,4,88,74.0,29.31,2024-12-23,cancelled,E-commerce B2B,2168.94,92,Wilmer,González,Colombia,Superstore,88,SportRetail Pro Sport Socks v3,Accessories,SportRetail Pro,29.31,10.2,SR-ACC-0088,284.0,4.4,717,Economy
+23,92,4,109,43.0,96.48,2024-12-23,cancelled,E-commerce B2B,4148.64,92,Wilmer,González,Colombia,Superstore,109,SportRetail Pro Foam Roller v4,Equipment,SportRetail Pro,96.48,8.2,SR-EQU-0109,355.0,3.7,688,Mid
+24,23,3,66,30.0,44.14,2024-10-12,delivered,E-commerce B2B,1324.2,23,Giuliana,Garcia,Argentina,Sports Chain,66,UrbanSport Water Bottle v1,Accessories,UrbanSport,44.14,22.7,SR-ACC-0066,228.0,4.7,771,Economy
+24,23,3,29,35.0,154.7,2024-10-12,delivered,E-commerce B2B,5414.5,23,Giuliana,Garcia,Argentina,Sports Chain,29,SportRetail Pro Tennis Shoes v4,Footwear,SportRetail Pro,154.7,21.5,SR-FOO-0029,281.0,2.7,677,Mid
+24,23,3,16,8.0,152.82,2024-10-12,delivered,E-commerce B2B,1222.56,23,Giuliana,Garcia,Argentina,Sports Chain,16,CoreFit Slides v1,Footwear,CoreFit,152.82,11.3,SR-FOO-0016,488.0,4.3,746,Mid
+25,17,5,114,96.0,23.85,2024-08-15,delivered,Distributor,2289.6000000000004,17,Cristian,Otero,Perú,Department Store,114,SpeedMax Training Gloves v4,Equipment,SpeedMax,23.85,24.8,SR-EQU-0114,467.0,2.8,130,Economy
+25,17,5,12,72.0,222.62,2024-08-15,delivered,Distributor,16028.64,17,Cristian,Otero,Perú,Department Store,12,AthletX Training Shoes v2,Footwear,AthletX,222.62,13.5,SR-FOO-0012,382.0,4.0,607,Premium
+25,17,5,9,57.0,175.18,2024-08-15,delivered,Distributor,9985.26,17,Cristian,Otero,Perú,Department Store,9,AthletX Basketball Shoes v4,Footwear,AthletX,175.18,6.1,SR-FOO-0009,236.0,3.4,665,Mid
+25,17,5,40,14.0,78.18,2024-08-15,delivered,Distributor,1094.52,17,Cristian,Otero,Perú,Department Store,40,PowerEdge Training Shorts v5,Apparel,PowerEdge,78.18,16.7,SR-APP-0040,283.0,3.2,689,Mid
+25,17,5,51,45.0,115.08,2024-08-15,delivered,Distributor,5178.6,17,Cristian,Otero,Perú,Department Store,51,CoreFit Football Jersey v1,Apparel,CoreFit,115.08,24.2,SR-APP-0051,142.0,3.4,531,Mid
+26,17,5,82,60.0,72.61,2024-04-12,cancelled,E-commerce B2B,4356.6,17,Cristian,Otero,Perú,Department Store,82,UrbanSport Gym Bag v2,Accessories,UrbanSport,72.61,8.7,SR-ACC-0082,219.0,4.2,80,Mid
+26,17,5,76,116.0,76.79,2024-04-12,cancelled,E-commerce B2B,8907.640000000001,17,Cristian,Otero,Perú,Department Store,76,CoreFit Headband v1,Accessories,CoreFit,76.79,11.8,SR-ACC-0076,383.0,3.8,368,Mid
+26,17,5,24,20.0,214.26,2024-04-12,cancelled,E-commerce B2B,4285.2,17,Cristian,Otero,Perú,Department Store,24,SportRetail Pro Football Boots v4,Footwear,SportRetail Pro,214.26,1.5,SR-FOO-0024,34.0,4.8,348,Premium
+26,17,5,99,43.0,69.02,2024-04-12,cancelled,E-commerce B2B,2967.8599999999997,17,Cristian,Otero,Perú,Department Store,99,CoreFit Jump Rope v4,Equipment,CoreFit,69.02,1.5,SR-EQU-0099,491.0,4.4,791,Mid
+26,17,5,17,46.0,169.23,2024-04-12,cancelled,E-commerce B2B,7784.58,17,Cristian,Otero,Perú,Department Store,17,AthletX Slides v2,Footwear,AthletX,169.23,2.7,SR-FOO-0017,320.0,3.2,664,Mid
+27,37,1,33,30.0,100.93,2024-09-09,confirmed,Distributor,3027.9,37,Luisina,Miranda,Argentina,Independent,33,UrbanSport Performance T-Shirt v3,Apparel,UrbanSport,100.93,1.5,SR-APP-0033,160.0,2.6,608,Mid
+28,79,5,12,79.0,222.62,2024-01-03,confirmed,E-commerce B2B,17586.98,79,María,Guzmán,Chile,Department Store,12,AthletX Training Shoes v2,Footwear,AthletX,222.62,13.5,SR-FOO-0012,382.0,4.0,607,Premium
+28,79,5,65,89.0,52.49,2024-01-03,confirmed,E-commerce B2B,4671.610000000001,79,María,Guzmán,Chile,Department Store,65,PowerEdge Sport Backpack v5,Accessories,PowerEdge,52.49,14.0,SR-ACC-0065,162.0,4.9,463,Mid
+28,79,5,83,120.0,75.79,2024-01-03,confirmed,E-commerce B2B,9094.800000000001,79,María,Guzmán,Chile,Department Store,83,SpeedMax Gym Bag v3,Accessories,SpeedMax,75.79,2.6,SR-ACC-0083,491.0,3.4,480,Mid
+28,79,5,22,112.0,210.22,2024-01-03,confirmed,E-commerce B2B,23544.64,79,María,Guzmán,Chile,Department Store,22,PowerEdge Football Boots v2,Footwear,PowerEdge,210.22,17.8,SR-FOO-0022,204.0,5.0,675,Premium
+28,79,5,76,10.0,76.79,2024-01-03,confirmed,E-commerce B2B,767.9000000000001,79,María,Guzmán,Chile,Department Store,76,CoreFit Headband v1,Accessories,CoreFit,76.79,11.8,SR-ACC-0076,383.0,3.8,368,Mid
+29,99,5,34,58.0,37.32,2024-11-13,shipped,Direct Sales,2164.56,99,Ignacia,Ariza,Perú,Department Store,34,UrbanSport Performance T-Shirt v4,Apparel,UrbanSport,37.32,24.0,SR-APP-0034,41.0,4.6,80,Economy
+29,99,5,84,8.0,51.74,2024-11-13,shipped,Direct Sales,413.92,99,Ignacia,Ariza,Perú,Department Store,84,PowerEdge Gym Bag v4,Accessories,PowerEdge,51.74,16.3,SR-ACC-0084,315.0,4.5,561,Mid
+29,99,5,27,85.0,67.19,2024-11-13,shipped,Direct Sales,5711.15,99,Ignacia,Ariza,Perú,Department Store,27,PowerEdge Tennis Shoes v2,Footwear,PowerEdge,67.19,16.3,SR-FOO-0027,330.0,2.7,422,Mid
+29,99,5,99,87.0,69.02,2024-11-13,shipped,Direct Sales,6004.74,99,Ignacia,Ariza,Perú,Department Store,99,CoreFit Jump Rope v4,Equipment,CoreFit,69.02,1.5,SR-EQU-0099,491.0,4.4,791,Mid
+29,99,5,74,66.0,55.15,2024-11-13,shipped,Direct Sales,3639.9,99,Ignacia,Ariza,Perú,Department Store,74,UrbanSport Cap v4,Accessories,UrbanSport,55.15,0.7,SR-ACC-0074,329.0,3.6,482,Mid
+30,89,1,21,61.0,268.04,2024-08-07,shipped,Direct Sales,16350.44,89,Tomas Benjamin,Fernandez,Argentina,Sports Chain,21,SpeedMax Football Boots v1,Footwear,SpeedMax,268.04,4.1,SR-FOO-0021,270.0,4.7,443,Premium
+31,41,6,41,102.0,32.7,2024-10-14,shipped,Direct Sales,3335.4,41,José,Haro,Perú,Online Retailer,41,CoreFit Track Jacket v1,Apparel,CoreFit,32.7,2.7,SR-APP-0041,283.0,2.9,298,Economy
+31,41,6,94,76.0,107.56,2024-10-14,shipped,Direct Sales,8174.56,41,José,Haro,Perú,Online Retailer,94,SportRetail Pro Resistance Bands v4,Equipment,SportRetail Pro,107.56,13.8,SR-EQU-0094,357.0,4.9,663,Mid
+31,41,6,111,35.0,77.48,2024-10-14,shipped,Direct Sales,2711.8,41,José,Haro,Perú,Online Retailer,111,SportRetail Pro Training Gloves v1,Equipment,SportRetail Pro,77.48,13.6,SR-EQU-0111,211.0,2.6,540,Mid
+31,41,6,45,39.0,84.08,2024-10-14,shipped,Direct Sales,3279.12,41,José,Haro,Perú,Online Retailer,45,CoreFit Track Jacket v5,Apparel,CoreFit,84.08,3.7,SR-APP-0045,65.0,2.6,383,Mid
+31,41,6,52,23.0,56.43,2024-10-14,shipped,Direct Sales,1297.89,41,José,Haro,Perú,Online Retailer,52,UrbanSport Football Jersey v2,Apparel,UrbanSport,56.43,0.7,SR-APP-0052,449.0,4.9,192,Mid
+31,41,6,17,42.0,169.23,2024-10-14,shipped,Direct Sales,7107.66,41,José,Haro,Perú,Online Retailer,17,AthletX Slides v2,Footwear,AthletX,169.23,2.7,SR-FOO-0017,320.0,3.2,664,Mid
+32,42,5,93,68.0,94.1,2024-04-07,delivered,Direct Sales,6398.799999999999,42,Sebastián,Cortes,Perú,Online Retailer,93,SportRetail Pro Resistance Bands v3,Equipment,SportRetail Pro,94.1,7.4,SR-EQU-0093,184.0,2.9,24,Mid
+32,42,5,41,64.0,32.7,2024-04-07,delivered,Direct Sales,2092.8,42,Sebastián,Cortes,Perú,Online Retailer,41,CoreFit Track Jacket v1,Apparel,CoreFit,32.7,2.7,SR-APP-0041,283.0,2.9,298,Economy
+32,42,5,25,44.0,164.22,2024-04-07,delivered,Direct Sales,7225.68,42,Sebastián,Cortes,Perú,Online Retailer,25,PowerEdge Football Boots v5,Footwear,PowerEdge,164.22,13.5,SR-FOO-0025,370.0,4.8,594,Mid
+32,42,5,98,16.0,36.44,2024-04-07,delivered,Direct Sales,583.04,42,Sebastián,Cortes,Perú,Online Retailer,98,UrbanSport Jump Rope v3,Equipment,UrbanSport,36.44,13.1,SR-EQU-0098,230.0,4.8,314,Economy
+32,42,5,21,69.0,268.04,2024-04-07,delivered,Direct Sales,18494.760000000002,42,Sebastián,Cortes,Perú,Online Retailer,21,SpeedMax Football Boots v1,Footwear,SpeedMax,268.04,4.1,SR-FOO-0021,270.0,4.7,443,Premium
+33,7,3,64,112.0,51.44,2024-07-05,delivered,E-commerce B2B,5761.28,7,Erasmo,Mondaca,Chile,Sports Chain,64,PowerEdge Sport Backpack v4,Accessories,PowerEdge,51.44,1.3,SR-ACC-0064,127.0,4.8,134,Mid
+33,7,3,77,65.0,13.22,2024-07-05,delivered,E-commerce B2B,859.3000000000001,7,Erasmo,Mondaca,Chile,Sports Chain,77,PowerEdge Headband v2,Accessories,PowerEdge,13.22,0.8,SR-ACC-0077,126.0,3.0,30,Economy
+33,7,3,113,6.0,17.74,2024-07-05,delivered,E-commerce B2B,106.44,7,Erasmo,Mondaca,Chile,Sports Chain,113,SportRetail Pro Training Gloves v3,Equipment,SportRetail Pro,17.74,15.8,SR-EQU-0113,409.0,3.84,172,Economy
+34,47,4,47,77.0,127.12,2024-05-27,cancelled,E-commerce B2B,9788.24,47,Elvia,Sandoval,Colombia,Department Store,47,SpeedMax Compression Tights v2,Apparel,SpeedMax,127.12,18.7,SR-APP-0047,473.0,4.8,176,Mid
+34,47,4,6,51.0,72.73,2024-05-27,cancelled,E-commerce B2B,3709.23,47,Elvia,Sandoval,Colombia,Department Store,6,SpeedMax Basketball Shoes v1,Footwear,SpeedMax,72.73,7.3,SR-FOO-0006,321.0,4.0,380,Mid
+34,47,4,52,14.0,56.43,2024-05-27,cancelled,E-commerce B2B,790.02,47,Elvia,Sandoval,Colombia,Department Store,52,UrbanSport Football Jersey v2,Apparel,UrbanSport,56.43,0.7,SR-APP-0052,449.0,4.9,192,Mid
+34,47,4,7,62.0,203.78,2024-05-27,cancelled,E-commerce B2B,12634.36,47,Elvia,Sandoval,Colombia,Department Store,7,SportRetail Pro Basketball Shoes v2,Footwear,SportRetail Pro,203.78,19.3,SR-FOO-0007,40.0,4.6,113,Premium
+35,79,1,17,17.0,169.23,2024-06-18,cancelled,Direct Sales,2876.91,79,María,Guzmán,Chile,Department Store,17,AthletX Slides v2,Footwear,AthletX,169.23,2.7,SR-FOO-0017,320.0,3.2,664,Mid
+36,26,5,66,22.0,44.14,2024-06-06,shipped,E-commerce B2B,971.08,26,Felipe,Ampuero,Chile,Online Retailer,66,UrbanSport Water Bottle v1,Accessories,UrbanSport,44.14,22.7,SR-ACC-0066,228.0,4.7,771,Economy
+36,26,5,52,107.0,56.43,2024-06-06,shipped,E-commerce B2B,6038.01,26,Felipe,Ampuero,Chile,Online Retailer,52,UrbanSport Football Jersey v2,Apparel,UrbanSport,56.43,0.7,SR-APP-0052,449.0,4.9,192,Mid
+36,26,5,65,63.0,52.49,2024-06-06,shipped,E-commerce B2B,3306.8700000000003,26,Felipe,Ampuero,Chile,Online Retailer,65,PowerEdge Sport Backpack v5,Accessories,PowerEdge,52.49,14.0,SR-ACC-0065,162.0,4.9,463,Mid
+36,26,5,6,119.0,72.73,2024-06-06,shipped,E-commerce B2B,8654.87,26,Felipe,Ampuero,Chile,Online Retailer,6,SpeedMax Basketball Shoes v1,Footwear,SpeedMax,72.73,7.3,SR-FOO-0006,321.0,4.0,380,Mid
+36,26,5,5,46.0,135.77,2024-06-06,shipped,E-commerce B2B,6245.42,26,Felipe,Ampuero,Chile,Online Retailer,5,SportRetail Pro Running Shoes v5,Footwear,SportRetail Pro,135.77,8.6,SR-FOO-0005,135.0,4.5,757,Mid
+37,95,3,76,111.0,76.79,2024-01-12,shipped,Direct Sales,8523.69,95,Andrés,Palma,Chile,Independent,76,CoreFit Headband v1,Accessories,CoreFit,76.79,11.8,SR-ACC-0076,383.0,3.8,368,Mid
+37,95,3,44,67.0,67.05,2024-01-12,shipped,Direct Sales,4492.349999999999,95,Andrés,Palma,Chile,Independent,44,PowerEdge Track Jacket v4,Apparel,PowerEdge,67.05,0.2,SR-APP-0044,38.0,4.9,717,Mid
+37,95,3,65,43.0,52.49,2024-01-12,shipped,Direct Sales,2257.07,95,Andrés,Palma,Chile,Independent,65,PowerEdge Sport Backpack v5,Accessories,PowerEdge,52.49,14.0,SR-ACC-0065,162.0,4.9,463,Mid
+38,54,5,40,93.0,78.18,2024-10-16,confirmed,E-commerce B2B,7270.740000000001,54,Evelio,Nieves,México,Superstore,40,PowerEdge Training Shorts v5,Apparel,PowerEdge,78.18,16.7,SR-APP-0040,283.0,3.2,689,Mid
+38,54,5,102,81.0,89.84,2024-10-16,confirmed,E-commerce B2B,7277.04,54,Evelio,Nieves,México,Superstore,102,CoreFit Yoga Mat v2,Equipment,CoreFit,89.84,15.6,SR-EQU-0102,338.0,4.5,212,Mid
+38,54,5,116,88.0,33.11,2024-10-16,confirmed,E-commerce B2B,2913.68,54,Evelio,Nieves,México,Superstore,116,SpeedMax Agility Ladder v1,Equipment,SpeedMax,33.11,15.0,SR-EQU-0116,382.0,4.7,81,Economy
+38,54,5,93,104.0,94.1,2024-10-16,confirmed,E-commerce B2B,9786.4,54,Evelio,Nieves,México,Superstore,93,SportRetail Pro Resistance Bands v3,Equipment,SportRetail Pro,94.1,7.4,SR-EQU-0093,184.0,2.9,24,Mid
+38,54,5,112,34.0,56.99,2024-10-16,confirmed,E-commerce B2B,1937.66,54,Evelio,Nieves,México,Superstore,112,PowerEdge Training Gloves v2,Equipment,PowerEdge,56.99,1.3,SR-EQU-0112,136.0,3.9,304,Mid
+39,93,5,100,92.0,22.71,2024-04-14,delivered,E-commerce B2B,2089.32,93,Antonella,Bustamante,Chile,Independent,100,PowerEdge Jump Rope v5,Equipment,PowerEdge,22.71,6.0,SR-EQU-0100,282.0,2.7,12,Economy
+39,93,5,108,78.0,56.41,2024-04-14,delivered,E-commerce B2B,4399.98,93,Antonella,Bustamante,Chile,Independent,108,UrbanSport Foam Roller v3,Equipment,UrbanSport,56.41,20.4,SR-EQU-0108,496.0,2.7,366,Mid
+39,93,5,49,19.0,49.35,2024-04-14,delivered,E-commerce B2B,937.65,93,Antonella,Bustamante,Chile,Independent,49,AthletX Compression Tights v4,Apparel,AthletX,49.35,19.7,SR-APP-0049,55.0,3.5,49,Economy
+39,93,5,19,61.0,264.05,2024-04-14,delivered,E-commerce B2B,16107.050000000001,93,Antonella,Bustamante,Chile,Independent,19,SportRetail Pro Slides v4,Footwear,SportRetail Pro,264.05,22.0,SR-FOO-0019,425.0,4.5,255,Premium
+39,93,5,106,24.0,36.75,2024-04-14,delivered,E-commerce B2B,882.0,93,Antonella,Bustamante,Chile,Independent,106,SportRetail Pro Foam Roller v1,Equipment,SportRetail Pro,36.75,16.9,SR-EQU-0106,440.0,3.9,31,Economy
+40,61,6,94,76.0,107.56,2024-12-22,delivered,E-commerce B2B,8174.56,61,Agustín,Arias,Argentina,Superstore,94,SportRetail Pro Resistance Bands v4,Equipment,SportRetail Pro,107.56,13.8,SR-EQU-0094,357.0,4.9,663,Mid
+40,61,6,8,89.0,91.6,2024-12-22,delivered,E-commerce B2B,8152.4,61,Agustín,Arias,Argentina,Superstore,8,CoreFit Basketball Shoes v3,Footwear,CoreFit,91.6,8.9,SR-FOO-0008,343.0,3.2,709,Mid
+40,61,6,91,53.0,36.9,2024-12-22,delivered,E-commerce B2B,1955.6999999999998,61,Agustín,Arias,Argentina,Superstore,91,CoreFit Resistance Bands v1,Equipment,CoreFit,36.9,18.0,SR-EQU-0091,161.0,2.8,558,Economy
+40,61,6,18,27.0,226.56,2024-12-22,delivered,E-commerce B2B,6117.12,61,Agustín,Arias,Argentina,Superstore,18,CoreFit Slides v3,Footwear,CoreFit,226.56,13.5,SR-FOO-0018,398.0,4.8,10,Premium
+40,61,6,67,73.0,77.19,2024-12-22,delivered,E-commerce B2B,5634.87,61,Agustín,Arias,Argentina,Superstore,67,AthletX Water Bottle v2,Accessories,AthletX,77.19,6.9,SR-ACC-0067,398.0,3.8,651,Mid
+40,61,6,27,50.0,67.19,2024-12-22,delivered,E-commerce B2B,3359.5,61,Agustín,Arias,Argentina,Superstore,27,PowerEdge Tennis Shoes v2,Footwear,PowerEdge,67.19,16.3,SR-FOO-0027,330.0,2.7,422,Mid
+41,34,5,62,43.0,46.43,2024-12-09,shipped,E-commerce B2B,1996.49,34,Delia,Zelaya,México,Sports Chain,62,SportRetail Pro Sport Backpack v2,Accessories,SportRetail Pro,46.43,22.2,SR-ACC-0062,294.0,3.0,723,Economy
+41,34,5,25,43.0,164.22,2024-12-09,shipped,E-commerce B2B,7061.46,34,Delia,Zelaya,México,Sports Chain,25,PowerEdge Football Boots v5,Footwear,PowerEdge,164.22,13.5,SR-FOO-0025,370.0,4.8,594,Mid
+41,34,5,32,95.0,129.5,2024-12-09,shipped,E-commerce B2B,12302.5,34,Delia,Zelaya,México,Sports Chain,32,PowerEdge Performance T-Shirt v2,Apparel,PowerEdge,129.5,13.9,SR-APP-0032,367.0,3.7,204,Mid
+41,34,5,36,95.0,84.2,2024-12-09,shipped,E-commerce B2B,7999.0,34,Delia,Zelaya,México,Sports Chain,36,PowerEdge Training Shorts v1,Apparel,PowerEdge,84.2,13.1,SR-APP-0036,478.0,3.2,695,Mid
+41,34,5,72,66.0,81.82,2024-12-09,shipped,E-commerce B2B,5400.12,34,Delia,Zelaya,México,Sports Chain,72,UrbanSport Cap v2,Accessories,UrbanSport,81.82,12.2,SR-ACC-0072,139.0,3.6,39,Mid
+42,87,5,49,103.0,49.35,2024-04-27,delivered,E-commerce B2B,5083.05,87,Karina,Ibarra,Chile,Superstore,49,AthletX Compression Tights v4,Apparel,AthletX,49.35,19.7,SR-APP-0049,55.0,3.5,49,Economy
+42,87,5,115,42.0,42.73,2024-04-27,delivered,E-commerce B2B,1794.6599999999999,87,Karina,Ibarra,Chile,Superstore,115,PowerEdge Training Gloves v5,Equipment,PowerEdge,42.73,17.6,SR-EQU-0115,212.0,4.6,493,Economy
+42,87,5,51,96.0,115.08,2024-04-27,delivered,E-commerce B2B,11047.68,87,Karina,Ibarra,Chile,Superstore,51,CoreFit Football Jersey v1,Apparel,CoreFit,115.08,24.2,SR-APP-0051,142.0,3.4,531,Mid
+42,87,5,105,61.0,61.91,2024-04-27,delivered,E-commerce B2B,3776.5099999999998,87,Karina,Ibarra,Chile,Superstore,105,UrbanSport Yoga Mat v5,Equipment,UrbanSport,61.91,2.0,SR-EQU-0105,20.0,4.7,762,Mid
+42,87,5,45,100.0,84.08,2024-04-27,delivered,E-commerce B2B,8408.0,87,Karina,Ibarra,Chile,Superstore,45,CoreFit Track Jacket v5,Apparel,CoreFit,84.08,3.7,SR-APP-0045,65.0,2.6,383,Mid
+43,90,3,18,99.0,226.56,2024-11-08,confirmed,Distributor,22429.44,90,Enrique,Díaz,Colombia,Sports Chain,18,CoreFit Slides v3,Footwear,CoreFit,226.56,13.5,SR-FOO-0018,398.0,4.8,10,Premium
+43,90,3,14,36.0,189.19,2024-11-08,confirmed,Distributor,6810.84,90,Enrique,Díaz,Colombia,Sports Chain,14,SpeedMax Training Shoes v4,Footwear,SpeedMax,189.19,9.6,SR-FOO-0014,305.0,5.0,551,Mid
+43,90,3,79,120.0,87.1,2024-11-08,confirmed,Distributor,10452.0,90,Enrique,Díaz,Colombia,Sports Chain,79,UrbanSport Headband v4,Accessories,UrbanSport,87.1,18.0,SR-ACC-0079,398.0,3.84,328,Mid
+44,43,6,61,75.0,63.82,2024-01-25,confirmed,E-commerce B2B,4786.5,43,Arturo,Rodríguez,Chile,Sports Chain,61,AthletX Sport Backpack v1,Accessories,AthletX,63.82,5.6,SR-ACC-0061,101.0,2.9,57,Mid
+44,43,6,13,25.0,169.64,2024-01-25,confirmed,E-commerce B2B,4241.0,43,Arturo,Rodríguez,Chile,Sports Chain,13,AthletX Training Shoes v3,Footwear,AthletX,169.64,2.3,SR-FOO-0013,24.0,4.7,166,Mid
+44,43,6,88,117.0,29.31,2024-01-25,confirmed,E-commerce B2B,3429.27,43,Arturo,Rodríguez,Chile,Sports Chain,88,SportRetail Pro Sport Socks v3,Accessories,SportRetail Pro,29.31,10.2,SR-ACC-0088,284.0,4.4,717,Economy
+44,43,6,99,66.0,69.02,2024-01-25,confirmed,E-commerce B2B,4555.32,43,Arturo,Rodríguez,Chile,Sports Chain,99,CoreFit Jump Rope v4,Equipment,CoreFit,69.02,1.5,SR-EQU-0099,491.0,4.4,791,Mid
+44,43,6,18,101.0,226.56,2024-01-25,confirmed,E-commerce B2B,22882.56,43,Arturo,Rodríguez,Chile,Sports Chain,18,CoreFit Slides v3,Footwear,CoreFit,226.56,13.5,SR-FOO-0018,398.0,4.8,10,Premium
+44,43,6,1,46.0,80.05,2024-01-25,confirmed,E-commerce B2B,3682.2999999999997,43,Arturo,Rodríguez,Chile,Sports Chain,1,PowerEdge Running Shoes v1,Footwear,PowerEdge,80.05,18.5,SR-FOO-0001,125.0,3.1,764,Mid
+45,30,5,95,27.0,69.54,2024-05-02,confirmed,E-commerce B2B,1877.5800000000002,30,Sandra,Medina,Chile,Sports Chain,95,SportRetail Pro Resistance Bands v5,Equipment,SportRetail Pro,69.54,11.7,SR-EQU-0095,225.0,3.4,62,Mid
+45,30,5,93,112.0,94.1,2024-05-02,confirmed,E-commerce B2B,10539.199999999999,30,Sandra,Medina,Chile,Sports Chain,93,SportRetail Pro Resistance Bands v3,Equipment,SportRetail Pro,94.1,7.4,SR-EQU-0093,184.0,2.9,24,Mid
+45,30,5,109,9.0,96.48,2024-05-02,confirmed,E-commerce B2B,868.32,30,Sandra,Medina,Chile,Sports Chain,109,SportRetail Pro Foam Roller v4,Equipment,SportRetail Pro,96.48,8.2,SR-EQU-0109,355.0,3.7,688,Mid
+45,30,5,120,55.0,19.15,2024-05-02,confirmed,E-commerce B2B,1053.25,30,Sandra,Medina,Chile,Sports Chain,120,SpeedMax Agility Ladder v5,Equipment,SpeedMax,19.15,18.6,SR-EQU-0120,361.0,4.8,400,Economy
+45,30,5,5,28.0,135.77,2024-05-02,confirmed,E-commerce B2B,3801.5600000000004,30,Sandra,Medina,Chile,Sports Chain,5,SportRetail Pro Running Shoes v5,Footwear,SportRetail Pro,135.77,8.6,SR-FOO-0005,135.0,4.5,757,Mid
+46,78,1,119,47.0,50.83,2024-11-18,delivered,Direct Sales,2389.0099999999998,78,Lucía,Navarro,Colombia,Sports Chain,119,UrbanSport Agility Ladder v4,Equipment,UrbanSport,50.83,23.3,SR-EQU-0119,445.0,3.0,724,Mid
+47,65,4,35,47.0,64.42,2024-05-19,delivered,Direct Sales,3027.7400000000002,65,Josefina,Duarte,Argentina,Department Store,35,AthletX Performance T-Shirt v5,Apparel,AthletX,64.42,23.5,SR-APP-0035,1.0,3.1,618,Mid
+47,65,4,25,63.0,164.22,2024-05-19,delivered,Direct Sales,10345.86,65,Josefina,Duarte,Argentina,Department Store,25,PowerEdge Football Boots v5,Footwear,PowerEdge,164.22,13.5,SR-FOO-0025,370.0,4.8,594,Mid
+47,65,4,104,96.0,102.51,2024-05-19,delivered,Direct Sales,9840.960000000001,65,Josefina,Duarte,Argentina,Department Store,104,UrbanSport Yoga Mat v4,Equipment,UrbanSport,102.51,11.0,SR-EQU-0104,239.0,4.2,726,Mid
+47,65,4,15,99.0,208.06,2024-05-19,delivered,Direct Sales,20597.94,65,Josefina,Duarte,Argentina,Department Store,15,SportRetail Pro Training Shoes v5,Footwear,SportRetail Pro,208.06,2.9,SR-FOO-0015,453.0,3.8,283,Premium
+48,23,5,110,59.0,18.49,2024-07-08,shipped,Distributor,1090.9099999999999,23,Giuliana,Garcia,Argentina,Sports Chain,110,UrbanSport Foam Roller v5,Equipment,UrbanSport,18.49,2.2,SR-EQU-0110,129.0,3.3,423,Economy
+48,23,5,82,16.0,72.61,2024-07-08,shipped,Distributor,1161.76,23,Giuliana,Garcia,Argentina,Sports Chain,82,UrbanSport Gym Bag v2,Accessories,UrbanSport,72.61,8.7,SR-ACC-0082,219.0,4.2,80,Mid
+48,23,5,115,17.0,42.73,2024-07-08,shipped,Distributor,726.41,23,Giuliana,Garcia,Argentina,Sports Chain,115,PowerEdge Training Gloves v5,Equipment,PowerEdge,42.73,17.6,SR-EQU-0115,212.0,4.6,493,Economy
+48,23,5,52,22.0,56.43,2024-07-08,shipped,Distributor,1241.46,23,Giuliana,Garcia,Argentina,Sports Chain,52,UrbanSport Football Jersey v2,Apparel,UrbanSport,56.43,0.7,SR-APP-0052,449.0,4.9,192,Mid
+48,23,5,106,1.0,36.75,2024-07-08,shipped,Distributor,36.75,23,Giuliana,Garcia,Argentina,Sports Chain,106,SportRetail Pro Foam Roller v1,Equipment,SportRetail Pro,36.75,16.9,SR-EQU-0106,440.0,3.9,31,Economy
+49,43,3,75,6.0,26.93,2024-08-10,confirmed,E-commerce B2B,161.57999999999998,43,Arturo,Rodríguez,Chile,Sports Chain,75,CoreFit Cap v5,Accessories,CoreFit,26.93,8.2,SR-ACC-0075,389.0,4.7,294,Economy
+49,43,3,93,51.0,94.1,2024-08-10,confirmed,E-commerce B2B,4799.099999999999,43,Arturo,Rodríguez,Chile,Sports Chain,93,SportRetail Pro Resistance Bands v3,Equipment,SportRetail Pro,94.1,7.4,SR-EQU-0093,184.0,2.9,24,Mid
+49,43,3,74,12.0,55.15,2024-08-10,confirmed,E-commerce B2B,661.8,43,Arturo,Rodríguez,Chile,Sports Chain,74,UrbanSport Cap v4,Accessories,UrbanSport,55.15,0.7,SR-ACC-0074,329.0,3.6,482,Mid
+50,65,6,99,42.0,69.02,2024-08-25,delivered,E-commerce B2B,2898.8399999999997,65,Josefina,Duarte,Argentina,Department Store,99,CoreFit Jump Rope v4,Equipment,CoreFit,69.02,1.5,SR-EQU-0099,491.0,4.4,791,Mid
+50,65,6,40,33.0,78.18,2024-08-25,delivered,E-commerce B2B,2579.94,65,Josefina,Duarte,Argentina,Department Store,40,PowerEdge Training Shorts v5,Apparel,PowerEdge,78.18,16.7,SR-APP-0040,283.0,3.2,689,Mid
+50,65,6,89,22.0,73.43,2024-08-25,delivered,E-commerce B2B,1615.46,65,Josefina,Duarte,Argentina,Department Store,89,SpeedMax Sport Socks v4,Accessories,SpeedMax,73.43,2.3,SR-ACC-0089,113.0,3.5,259,Mid
+50,65,6,16,63.0,152.82,2024-08-25,delivered,E-commerce B2B,9627.66,65,Josefina,Duarte,Argentina,Department Store,16,CoreFit Slides v1,Footwear,CoreFit,152.82,11.3,SR-FOO-0016,488.0,4.3,746,Mid
+50,65,6,82,82.0,72.61,2024-08-25,delivered,E-commerce B2B,5954.0199999999995,65,Josefina,Duarte,Argentina,Department Store,82,UrbanSport Gym Bag v2,Accessories,UrbanSport,72.61,8.7,SR-ACC-0082,219.0,4.2,80,Mid
+50,65,6,118,94.0,109.9,2024-08-25,delivered,E-commerce B2B,10330.6,65,Josefina,Duarte,Argentina,Department Store,118,UrbanSport Agility Ladder v3,Equipment,UrbanSport,109.9,12.2,SR-EQU-0118,76.0,3.6,505,Mid
+51,28,2,88,81.0,29.31,2024-09-23,shipped,E-commerce B2B,2374.1099999999997,28,Olga,Benavides,Colombia,Sports Chain,88,SportRetail Pro Sport Socks v3,Accessories,SportRetail Pro,29.31,10.2,SR-ACC-0088,284.0,4.4,717,Economy
+51,28,2,97,15.0,105.17,2024-09-23,shipped,E-commerce B2B,1577.55,28,Olga,Benavides,Colombia,Sports Chain,97,UrbanSport Jump Rope v2,Equipment,UrbanSport,105.17,2.1,SR-EQU-0097,127.0,2.8,792,Mid
+52,15,1,107,75.0,69.74,2024-04-19,delivered,Direct Sales,5230.5,15,María Luisa,Luna,México,Sports Chain,107,CoreFit Foam Roller v2,Equipment,CoreFit,69.74,19.1,SR-EQU-0107,89.0,3.7,677,Mid
+53,42,5,57,79.0,64.26,2024-09-15,delivered,Distributor,5076.54,42,Sebastián,Cortes,Perú,Online Retailer,57,CoreFit Sports Bra v2,Apparel,CoreFit,64.26,7.4,SR-APP-0057,65.0,3.0,690,Mid
+53,42,5,15,120.0,208.06,2024-09-15,delivered,Distributor,24967.2,42,Sebastián,Cortes,Perú,Online Retailer,15,SportRetail Pro Training Shoes v5,Footwear,SportRetail Pro,208.06,2.9,SR-FOO-0015,453.0,3.8,283,Premium
+53,42,5,88,108.0,29.31,2024-09-15,delivered,Distributor,3165.48,42,Sebastián,Cortes,Perú,Online Retailer,88,SportRetail Pro Sport Socks v3,Accessories,SportRetail Pro,29.31,10.2,SR-ACC-0088,284.0,4.4,717,Economy
+53,42,5,27,21.0,67.19,2024-09-15,delivered,Distributor,1410.99,42,Sebastián,Cortes,Perú,Online Retailer,27,PowerEdge Tennis Shoes v2,Footwear,PowerEdge,67.19,16.3,SR-FOO-0027,330.0,2.7,422,Mid
+53,42,5,92,63.0,35.56,2024-09-15,delivered,Distributor,2240.28,42,Sebastián,Cortes,Perú,Online Retailer,92,AthletX Resistance Bands v2,Equipment,AthletX,35.56,12.1,SR-EQU-0092,370.0,4.0,788,Economy
+54,93,1,51,37.0,115.08,2024-12-07,delivered,Direct Sales,4257.96,93,Antonella,Bustamante,Chile,Independent,51,CoreFit Football Jersey v1,Apparel,CoreFit,115.08,24.2,SR-APP-0051,142.0,3.4,531,Mid
+55,55,3,90,12.0,54.28,2024-07-06,delivered,E-commerce B2B,651.36,55,Ramona,Pedrero,Perú,Online Retailer,90,SpeedMax Sport Socks v5,Accessories,SpeedMax,54.28,8.6,SR-ACC-0090,381.0,3.9,370,Mid
+55,55,3,9,13.0,175.18,2024-07-06,delivered,E-commerce B2B,2277.34,55,Ramona,Pedrero,Perú,Online Retailer,9,AthletX Basketball Shoes v4,Footwear,AthletX,175.18,6.1,SR-FOO-0009,236.0,3.4,665,Mid
+55,55,3,70,65.0,41.16,2024-07-06,delivered,E-commerce B2B,2675.3999999999996,55,Ramona,Pedrero,Perú,Online Retailer,70,SpeedMax Water Bottle v5,Accessories,SpeedMax,41.16,19.2,SR-ACC-0070,484.0,4.2,793,Economy
+56,94,6,54,53.0,118.95,2024-03-24,cancelled,Direct Sales,6304.35,94,María José,Cerdá,Perú,Online Retailer,54,SpeedMax Football Jersey v4,Apparel,SpeedMax,118.95,4.8,SR-APP-0054,22.0,4.3,11,Mid
+56,94,6,48,92.0,22.73,2024-03-24,cancelled,Direct Sales,2091.16,94,María José,Cerdá,Perú,Online Retailer,48,SpeedMax Compression Tights v3,Apparel,SpeedMax,22.73,18.4,SR-APP-0048,170.0,4.5,431,Economy
+56,94,6,115,116.0,42.73,2024-03-24,cancelled,Direct Sales,4956.679999999999,94,María José,Cerdá,Perú,Online Retailer,115,PowerEdge Training Gloves v5,Equipment,PowerEdge,42.73,17.6,SR-EQU-0115,212.0,4.6,493,Economy
+56,94,6,49,88.0,49.35,2024-03-24,cancelled,Direct Sales,4342.8,94,María José,Cerdá,Perú,Online Retailer,49,AthletX Compression Tights v4,Apparel,AthletX,49.35,19.7,SR-APP-0049,55.0,3.5,49,Economy
+56,94,6,58,20.0,87.71,2024-03-24,cancelled,Direct Sales,1754.1999999999998,94,María José,Cerdá,Perú,Online Retailer,58,AthletX Sports Bra v3,Apparel,AthletX,87.71,7.5,SR-APP-0058,280.0,4.6,321,Mid
+56,94,6,112,73.0,56.99,2024-03-24,cancelled,Direct Sales,4160.27,94,María José,Cerdá,Perú,Online Retailer,112,PowerEdge Training Gloves v2,Equipment,PowerEdge,56.99,1.3,SR-EQU-0112,136.0,3.9,304,Mid
+57,97,1,39,64.0,116.72,2024-09-14,delivered,Direct Sales,7470.08,97,Karen,Martínez,Colombia,Independent,39,SportRetail Pro Training Shorts v4,Apparel,SportRetail Pro,116.72,9.2,SR-APP-0039,80.0,3.6,566,Mid
+58,32,4,45,117.0,84.08,2024-01-08,shipped,Direct Sales,9837.36,32,Fernanda,Ramos,Colombia,Sports Chain,45,CoreFit Track Jacket v5,Apparel,CoreFit,84.08,3.7,SR-APP-0045,65.0,2.6,383,Mid
+58,32,4,20,19.0,74.27,2024-01-08,shipped,Direct Sales,1411.1299999999999,32,Fernanda,Ramos,Colombia,Sports Chain,20,SportRetail Pro Slides v5,Footwear,SportRetail Pro,74.27,12.1,SR-FOO-0020,35.0,4.9,555,Mid
+58,32,4,36,89.0,84.2,2024-01-08,shipped,Direct Sales,7493.8,32,Fernanda,Ramos,Colombia,Sports Chain,36,PowerEdge Training Shorts v1,Apparel,PowerEdge,84.2,13.1,SR-APP-0036,478.0,3.2,695,Mid
+58,32,4,25,103.0,164.22,2024-01-08,shipped,Direct Sales,16914.66,32,Fernanda,Ramos,Colombia,Sports Chain,25,PowerEdge Football Boots v5,Footwear,PowerEdge,164.22,13.5,SR-FOO-0025,370.0,4.8,594,Mid
+59,77,1,58,81.0,87.71,2024-01-08,delivered,Distributor,7104.509999999999,77,Ana María,Cazares,México,Sports Chain,58,AthletX Sports Bra v3,Apparel,AthletX,87.71,7.5,SR-APP-0058,280.0,4.6,321,Mid
+60,57,2,70,101.0,41.16,2024-05-08,delivered,E-commerce B2B,4157.16,57,Esparta,Pedroza,México,Superstore,70,SpeedMax Water Bottle v5,Accessories,SpeedMax,41.16,19.2,SR-ACC-0070,484.0,4.2,793,Economy
+60,57,2,28,12.0,110.95,2024-05-08,delivered,E-commerce B2B,1331.4,57,Esparta,Pedroza,México,Superstore,28,SportRetail Pro Tennis Shoes v3,Footwear,SportRetail Pro,110.95,4.8,SR-FOO-0028,229.0,2.9,197,Mid
+61,74,3,74,91.0,55.15,2024-09-08,shipped,Distributor,5018.65,74,Jenny,Ospina,Colombia,Superstore,74,UrbanSport Cap v4,Accessories,UrbanSport,55.15,0.7,SR-ACC-0074,329.0,3.6,482,Mid
+61,74,3,77,35.0,13.22,2024-09-08,shipped,Distributor,462.70000000000005,74,Jenny,Ospina,Colombia,Superstore,77,PowerEdge Headband v2,Accessories,PowerEdge,13.22,0.8,SR-ACC-0077,126.0,3.0,30,Economy
+61,74,3,99,23.0,69.02,2024-09-08,shipped,Distributor,1587.4599999999998,74,Jenny,Ospina,Colombia,Superstore,99,CoreFit Jump Rope v4,Equipment,CoreFit,69.02,1.5,SR-EQU-0099,491.0,4.4,791,Mid
+62,8,5,76,85.0,76.79,2024-07-14,confirmed,Distributor,6527.150000000001,8,Luciano,Vera,Argentina,Independent,76,CoreFit Headband v1,Accessories,CoreFit,76.79,11.8,SR-ACC-0076,383.0,3.8,368,Mid
+62,8,5,113,76.0,17.74,2024-07-14,confirmed,Distributor,1348.2399999999998,8,Luciano,Vera,Argentina,Independent,113,SportRetail Pro Training Gloves v3,Equipment,SportRetail Pro,17.74,15.8,SR-EQU-0113,409.0,3.84,172,Economy
+62,8,5,95,49.0,69.54,2024-07-14,confirmed,Distributor,3407.4600000000005,8,Luciano,Vera,Argentina,Independent,95,SportRetail Pro Resistance Bands v5,Equipment,SportRetail Pro,69.54,11.7,SR-EQU-0095,225.0,3.4,62,Mid
+62,8,5,117,90.0,47.29,2024-07-14,confirmed,Distributor,4256.1,8,Luciano,Vera,Argentina,Independent,117,SpeedMax Agility Ladder v2,Equipment,SpeedMax,47.29,19.7,SR-EQU-0117,136.0,4.6,299,Economy
+62,8,5,23,72.0,82.23,2024-07-14,confirmed,Distributor,5920.56,8,Luciano,Vera,Argentina,Independent,23,SpeedMax Football Boots v3,Footwear,SpeedMax,82.23,5.6,SR-FOO-0023,173.0,2.6,577,Mid
+63,24,5,61,114.0,63.82,2024-05-07,shipped,Direct Sales,7275.4800000000005,24,Héctor,Cáceres,Chile,Independent,61,AthletX Sport Backpack v1,Accessories,AthletX,63.82,5.6,SR-ACC-0061,101.0,2.9,57,Mid
+63,24,5,31,108.0,38.11,2024-05-07,shipped,Direct Sales,4115.88,24,Héctor,Cáceres,Chile,Independent,31,SportRetail Pro Performance T-Shirt v1,Apparel,SportRetail Pro,38.11,0.1,SR-APP-0031,199.0,3.2,475,Economy
+63,24,5,109,12.0,96.48,2024-05-07,shipped,Direct Sales,1157.76,24,Héctor,Cáceres,Chile,Independent,109,SportRetail Pro Foam Roller v4,Equipment,SportRetail Pro,96.48,8.2,SR-EQU-0109,355.0,3.7,688,Mid
+63,24,5,29,58.0,154.7,2024-05-07,shipped,Direct Sales,8972.599999999999,24,Héctor,Cáceres,Chile,Independent,29,SportRetail Pro Tennis Shoes v4,Footwear,SportRetail Pro,154.7,21.5,SR-FOO-0029,281.0,2.7,677,Mid
+63,24,5,39,22.0,116.72,2024-05-07,shipped,Direct Sales,2567.84,24,Héctor,Cáceres,Chile,Independent,39,SportRetail Pro Training Shorts v4,Apparel,SportRetail Pro,116.72,9.2,SR-APP-0039,80.0,3.6,566,Mid
+64,58,3,12,111.0,222.62,2024-02-07,delivered,E-commerce B2B,24710.82,58,Carmen,Lozano,Colombia,Online Retailer,12,AthletX Training Shoes v2,Footwear,AthletX,222.62,13.5,SR-FOO-0012,382.0,4.0,607,Premium
+64,58,3,69,39.0,22.22,2024-02-07,delivered,E-commerce B2B,866.5799999999999,58,Carmen,Lozano,Colombia,Online Retailer,69,PowerEdge Water Bottle v4,Accessories,PowerEdge,22.22,5.3,SR-ACC-0069,212.0,3.5,565,Economy
+64,58,3,93,82.0,94.1,2024-02-07,delivered,E-commerce B2B,7716.2,58,Carmen,Lozano,Colombia,Online Retailer,93,SportRetail Pro Resistance Bands v3,Equipment,SportRetail Pro,94.1,7.4,SR-EQU-0093,184.0,2.9,24,Mid
+65,93,6,72,47.0,81.82,2024-12-07,shipped,Direct Sales,3845.5399999999995,93,Antonella,Bustamante,Chile,Independent,72,UrbanSport Cap v2,Accessories,UrbanSport,81.82,12.2,SR-ACC-0072,139.0,3.6,39,Mid
+65,93,6,28,6.0,110.95,2024-12-07,shipped,Direct Sales,665.7,93,Antonella,Bustamante,Chile,Independent,28,SportRetail Pro Tennis Shoes v3,Footwear,SportRetail Pro,110.95,4.8,SR-FOO-0028,229.0,2.9,197,Mid
+65,93,6,62,29.0,46.43,2024-12-07,shipped,Direct Sales,1346.47,93,Antonella,Bustamante,Chile,Independent,62,SportRetail Pro Sport Backpack v2,Accessories,SportRetail Pro,46.43,22.2,SR-ACC-0062,294.0,3.0,723,Economy
+65,93,6,27,20.0,67.19,2024-12-07,shipped,Direct Sales,1343.8,93,Antonella,Bustamante,Chile,Independent,27,PowerEdge Tennis Shoes v2,Footwear,PowerEdge,67.19,16.3,SR-FOO-0027,330.0,2.7,422,Mid
+65,93,6,112,101.0,56.99,2024-12-07,shipped,Direct Sales,5755.99,93,Antonella,Bustamante,Chile,Independent,112,PowerEdge Training Gloves v2,Equipment,PowerEdge,56.99,1.3,SR-EQU-0112,136.0,3.9,304,Mid
+65,93,6,117,36.0,47.29,2024-12-07,shipped,Direct Sales,1702.44,93,Antonella,Bustamante,Chile,Independent,117,SpeedMax Agility Ladder v2,Equipment,SpeedMax,47.29,19.7,SR-EQU-0117,136.0,4.6,299,Economy
+66,71,3,100,64.0,22.71,2024-08-15,confirmed,E-commerce B2B,1453.44,71,Sergio,Ferrer,México,Superstore,100,PowerEdge Jump Rope v5,Equipment,PowerEdge,22.71,6.0,SR-EQU-0100,282.0,2.7,12,Economy
+66,71,3,37,50.0,34.4,2024-08-15,confirmed,E-commerce B2B,1720.0,71,Sergio,Ferrer,México,Superstore,37,SpeedMax Training Shorts v2,Apparel,SpeedMax,34.4,16.1,SR-APP-0037,234.0,3.84,779,Economy
+66,71,3,49,51.0,49.35,2024-08-15,confirmed,E-commerce B2B,2516.85,71,Sergio,Ferrer,México,Superstore,49,AthletX Compression Tights v4,Apparel,AthletX,49.35,19.7,SR-APP-0049,55.0,3.5,49,Economy
+67,61,3,118,45.0,109.9,2024-05-18,cancelled,E-commerce B2B,4945.5,61,Agustín,Arias,Argentina,Superstore,118,UrbanSport Agility Ladder v3,Equipment,UrbanSport,109.9,12.2,SR-EQU-0118,76.0,3.6,505,Mid
+67,61,3,27,77.0,67.19,2024-05-18,cancelled,E-commerce B2B,5173.63,61,Agustín,Arias,Argentina,Superstore,27,PowerEdge Tennis Shoes v2,Footwear,PowerEdge,67.19,16.3,SR-FOO-0027,330.0,2.7,422,Mid
+67,61,3,48,99.0,22.73,2024-05-18,cancelled,E-commerce B2B,2250.27,61,Agustín,Arias,Argentina,Superstore,48,SpeedMax Compression Tights v3,Apparel,SpeedMax,22.73,18.4,SR-APP-0048,170.0,4.5,431,Economy
+68,93,4,38,34.0,129.83,2024-08-24,delivered,Distributor,4414.22,93,Antonella,Bustamante,Chile,Independent,38,UrbanSport Training Shorts v3,Apparel,UrbanSport,129.83,24.9,SR-APP-0038,37.0,3.8,528,Mid
+68,93,4,20,111.0,74.27,2024-08-24,delivered,Distributor,8243.97,93,Antonella,Bustamante,Chile,Independent,20,SportRetail Pro Slides v5,Footwear,SportRetail Pro,74.27,12.1,SR-FOO-0020,35.0,4.9,555,Mid
+68,93,4,26,75.0,236.69,2024-08-24,delivered,Distributor,17751.75,93,Antonella,Bustamante,Chile,Independent,26,SpeedMax Tennis Shoes v1,Footwear,SpeedMax,236.69,4.8,SR-FOO-0026,49.0,4.1,372,Premium
+68,93,4,43,92.0,24.85,2024-08-24,delivered,Distributor,2286.2000000000003,93,Antonella,Bustamante,Chile,Independent,43,CoreFit Track Jacket v3,Apparel,CoreFit,24.85,8.3,SR-APP-0043,66.0,4.1,278,Economy
+69,59,2,94,50.0,107.56,2024-03-18,cancelled,Direct Sales,5378.0,59,Francisco,Beltrán,Colombia,Superstore,94,SportRetail Pro Resistance Bands v4,Equipment,SportRetail Pro,107.56,13.8,SR-EQU-0094,357.0,4.9,663,Mid
+69,59,2,102,97.0,89.84,2024-03-18,cancelled,Direct Sales,8714.48,59,Francisco,Beltrán,Colombia,Superstore,102,CoreFit Yoga Mat v2,Equipment,CoreFit,89.84,15.6,SR-EQU-0102,338.0,4.5,212,Mid
+70,68,1,108,113.0,56.41,2024-11-02,delivered,Distributor,6374.33,68,María,Letelier,Chile,Sports Chain,108,UrbanSport Foam Roller v3,Equipment,UrbanSport,56.41,20.4,SR-EQU-0108,496.0,2.7,366,Mid
+71,18,6,30,69.0,263.43,2024-01-17,delivered,E-commerce B2B,18176.670000000002,18,Delfina,Maldonado,Argentina,Sports Chain,30,SportRetail Pro Tennis Shoes v5,Footwear,SportRetail Pro,263.43,21.2,SR-FOO-0030,85.0,3.5,502,Premium
+71,18,6,9,12.0,175.18,2024-01-17,delivered,E-commerce B2B,2102.16,18,Delfina,Maldonado,Argentina,Sports Chain,9,AthletX Basketball Shoes v4,Footwear,AthletX,175.18,6.1,SR-FOO-0009,236.0,3.4,665,Mid
+71,18,6,91,90.0,36.9,2024-01-17,delivered,E-commerce B2B,3321.0,18,Delfina,Maldonado,Argentina,Sports Chain,91,CoreFit Resistance Bands v1,Equipment,CoreFit,36.9,18.0,SR-EQU-0091,161.0,2.8,558,Economy
+71,18,6,20,66.0,74.27,2024-01-17,delivered,E-commerce B2B,4901.82,18,Delfina,Maldonado,Argentina,Sports Chain,20,SportRetail Pro Slides v5,Footwear,SportRetail Pro,74.27,12.1,SR-FOO-0020,35.0,4.9,555,Mid
+71,18,6,2,1.0,74.56,2024-01-17,delivered,E-commerce B2B,74.56,18,Delfina,Maldonado,Argentina,Sports Chain,2,UrbanSport Running Shoes v2,Footwear,UrbanSport,74.56,10.5,SR-FOO-0002,15.0,3.84,248,Mid
+71,18,6,28,75.0,110.95,2024-01-17,delivered,E-commerce B2B,8321.25,18,Delfina,Maldonado,Argentina,Sports Chain,28,SportRetail Pro Tennis Shoes v3,Footwear,SportRetail Pro,110.95,4.8,SR-FOO-0028,229.0,2.9,197,Mid
+72,37,1,65,109.0,52.49,2024-07-26,cancelled,Direct Sales,5721.41,37,Luisina,Miranda,Argentina,Independent,65,PowerEdge Sport Backpack v5,Accessories,PowerEdge,52.49,14.0,SR-ACC-0065,162.0,4.9,463,Mid
+73,14,1,68,24.0,32.86,2024-10-17,shipped,Distributor,788.64,14,Maximiano,Belmonte,Perú,Superstore,68,PowerEdge Water Bottle v3,Accessories,PowerEdge,32.86,6.8,SR-ACC-0068,163.0,4.7,92,Economy
+74,35,4,11,77.0,252.18,2024-11-25,confirmed,Distributor,19417.86,35,Mateo,Ramirez,Argentina,Independent,11,UrbanSport Training Shoes v1,Footwear,UrbanSport,252.18,7.9,SR-FOO-0011,335.0,3.7,668,Premium
+74,35,4,48,94.0,22.73,2024-11-25,confirmed,Distributor,2136.62,35,Mateo,Ramirez,Argentina,Independent,48,SpeedMax Compression Tights v3,Apparel,SpeedMax,22.73,18.4,SR-APP-0048,170.0,4.5,431,Economy
+74,35,4,52,92.0,56.43,2024-11-25,confirmed,Distributor,5191.56,35,Mateo,Ramirez,Argentina,Independent,52,UrbanSport Football Jersey v2,Apparel,UrbanSport,56.43,0.7,SR-APP-0052,449.0,4.9,192,Mid
+74,35,4,59,15.0,86.73,2024-11-25,confirmed,Distributor,1300.95,35,Mateo,Ramirez,Argentina,Independent,59,UrbanSport Sports Bra v4,Apparel,UrbanSport,86.73,8.1,SR-APP-0059,226.0,3.6,228,Mid
+75,49,4,71,6.0,33.89,2024-02-17,cancelled,Direct Sales,203.34,49,Victor,Guzman,Perú,Online Retailer,71,CoreFit Cap v1,Accessories,CoreFit,33.89,9.7,SR-ACC-0071,456.0,4.9,439,Economy
+75,49,4,61,15.0,63.82,2024-02-17,cancelled,Direct Sales,957.3,49,Victor,Guzman,Perú,Online Retailer,61,AthletX Sport Backpack v1,Accessories,AthletX,63.82,5.6,SR-ACC-0061,101.0,2.9,57,Mid
+75,49,4,8,60.0,91.6,2024-02-17,cancelled,Direct Sales,5496.0,49,Victor,Guzman,Perú,Online Retailer,8,CoreFit Basketball Shoes v3,Footwear,CoreFit,91.6,8.9,SR-FOO-0008,343.0,3.2,709,Mid
+75,49,4,82,47.0,72.61,2024-02-17,cancelled,Direct Sales,3412.67,49,Victor,Guzman,Perú,Online Retailer,82,UrbanSport Gym Bag v2,Accessories,UrbanSport,72.61,8.7,SR-ACC-0082,219.0,4.2,80,Mid
+76,28,6,114,14.0,23.85,2024-12-27,shipped,Direct Sales,333.90000000000003,28,Olga,Benavides,Colombia,Sports Chain,114,SpeedMax Training Gloves v4,Equipment,SpeedMax,23.85,24.8,SR-EQU-0114,467.0,2.8,130,Economy
+76,28,6,73,40.0,67.93,2024-12-27,shipped,Direct Sales,2717.2000000000003,28,Olga,Benavides,Colombia,Sports Chain,73,SpeedMax Cap v3,Accessories,SpeedMax,67.93,21.0,SR-ACC-0073,470.0,2.8,647,Mid
+76,28,6,61,77.0,63.82,2024-12-27,shipped,Direct Sales,4914.14,28,Olga,Benavides,Colombia,Sports Chain,61,AthletX Sport Backpack v1,Accessories,AthletX,63.82,5.6,SR-ACC-0061,101.0,2.9,57,Mid
+76,28,6,35,27.0,64.42,2024-12-27,shipped,Direct Sales,1739.3400000000001,28,Olga,Benavides,Colombia,Sports Chain,35,AthletX Performance T-Shirt v5,Apparel,AthletX,64.42,23.5,SR-APP-0035,1.0,3.1,618,Mid
+76,28,6,6,1.0,72.73,2024-12-27,shipped,Direct Sales,72.73,28,Olga,Benavides,Colombia,Sports Chain,6,SpeedMax Basketball Shoes v1,Footwear,SpeedMax,72.73,7.3,SR-FOO-0006,321.0,4.0,380,Mid
+76,28,6,119,31.0,50.83,2024-12-27,shipped,Direct Sales,1575.73,28,Olga,Benavides,Colombia,Sports Chain,119,UrbanSport Agility Ladder v4,Equipment,UrbanSport,50.83,23.3,SR-EQU-0119,445.0,3.0,724,Mid
+77,39,2,73,77.0,67.93,2024-09-11,shipped,E-commerce B2B,5230.610000000001,39,Lucas,Jaramillo,México,Superstore,73,SpeedMax Cap v3,Accessories,SpeedMax,67.93,21.0,SR-ACC-0073,470.0,2.8,647,Mid
+77,39,2,31,54.0,38.11,2024-09-11,shipped,E-commerce B2B,2057.94,39,Lucas,Jaramillo,México,Superstore,31,SportRetail Pro Performance T-Shirt v1,Apparel,SportRetail Pro,38.11,0.1,SR-APP-0031,199.0,3.2,475,Economy
+78,18,6,93,17.0,94.1,2024-08-16,shipped,E-commerce B2B,1599.6999999999998,18,Delfina,Maldonado,Argentina,Sports Chain,93,SportRetail Pro Resistance Bands v3,Equipment,SportRetail Pro,94.1,7.4,SR-EQU-0093,184.0,2.9,24,Mid
+78,18,6,11,112.0,252.18,2024-08-16,shipped,E-commerce B2B,28244.16,18,Delfina,Maldonado,Argentina,Sports Chain,11,UrbanSport Training Shoes v1,Footwear,UrbanSport,252.18,7.9,SR-FOO-0011,335.0,3.7,668,Premium
+78,18,6,65,82.0,52.49,2024-08-16,shipped,E-commerce B2B,4304.18,18,Delfina,Maldonado,Argentina,Sports Chain,65,PowerEdge Sport Backpack v5,Accessories,PowerEdge,52.49,14.0,SR-ACC-0065,162.0,4.9,463,Mid
+78,18,6,96,81.0,93.1,2024-08-16,shipped,E-commerce B2B,7541.099999999999,18,Delfina,Maldonado,Argentina,Sports Chain,96,SportRetail Pro Jump Rope v1,Equipment,SportRetail Pro,93.1,10.0,SR-EQU-0096,37.0,3.9,712,Mid
+78,18,6,45,104.0,84.08,2024-08-16,shipped,E-commerce B2B,8744.32,18,Delfina,Maldonado,Argentina,Sports Chain,45,CoreFit Track Jacket v5,Apparel,CoreFit,84.08,3.7,SR-APP-0045,65.0,2.6,383,Mid
+78,18,6,7,86.0,203.78,2024-08-16,shipped,E-commerce B2B,17525.08,18,Delfina,Maldonado,Argentina,Sports Chain,7,SportRetail Pro Basketball Shoes v2,Footwear,SportRetail Pro,203.78,19.3,SR-FOO-0007,40.0,4.6,113,Premium
+79,49,4,24,53.0,214.26,2024-07-23,delivered,Direct Sales,11355.779999999999,49,Victor,Guzman,Perú,Online Retailer,24,SportRetail Pro Football Boots v4,Footwear,SportRetail Pro,214.26,1.5,SR-FOO-0024,34.0,4.8,348,Premium
+79,49,4,88,84.0,29.31,2024-07-23,delivered,Direct Sales,2462.04,49,Victor,Guzman,Perú,Online Retailer,88,SportRetail Pro Sport Socks v3,Accessories,SportRetail Pro,29.31,10.2,SR-ACC-0088,284.0,4.4,717,Economy
+79,49,4,75,36.0,26.93,2024-07-23,delivered,Direct Sales,969.48,49,Victor,Guzman,Perú,Online Retailer,75,CoreFit Cap v5,Accessories,CoreFit,26.93,8.2,SR-ACC-0075,389.0,4.7,294,Economy
+79,49,4,85,15.0,57.4,2024-07-23,delivered,Direct Sales,861.0,49,Victor,Guzman,Perú,Online Retailer,85,PowerEdge Gym Bag v5,Accessories,PowerEdge,57.4,8.1,SR-ACC-0085,125.0,4.6,98,Mid
+80,95,4,41,5.0,32.7,2024-08-18,delivered,Distributor,163.5,95,Andrés,Palma,Chile,Independent,41,CoreFit Track Jacket v1,Apparel,CoreFit,32.7,2.7,SR-APP-0041,283.0,2.9,298,Economy
+80,95,4,47,61.0,127.12,2024-08-18,delivered,Distributor,7754.320000000001,95,Andrés,Palma,Chile,Independent,47,SpeedMax Compression Tights v2,Apparel,SpeedMax,127.12,18.7,SR-APP-0047,473.0,4.8,176,Mid
+80,95,4,14,39.0,189.19,2024-08-18,delivered,Distributor,7378.41,95,Andrés,Palma,Chile,Independent,14,SpeedMax Training Shoes v4,Footwear,SpeedMax,189.19,9.6,SR-FOO-0014,305.0,5.0,551,Mid
+80,95,4,12,16.0,222.62,2024-08-18,delivered,Distributor,3561.92,95,Andrés,Palma,Chile,Independent,12,AthletX Training Shoes v2,Footwear,AthletX,222.62,13.5,SR-FOO-0012,382.0,4.0,607,Premium
+81,14,1,12,50.0,222.62,2024-10-20,delivered,Distributor,11131.0,14,Maximiano,Belmonte,Perú,Superstore,12,AthletX Training Shoes v2,Footwear,AthletX,222.62,13.5,SR-FOO-0012,382.0,4.0,607,Premium
+82,2,3,53,15.0,31.92,2024-03-22,shipped,Direct Sales,478.8,2,Rafael,Pérez,Colombia,Sports Chain,53,SportRetail Pro Football Jersey v3,Apparel,SportRetail Pro,31.92,10.9,SR-APP-0053,373.0,4.5,456,Economy
+82,2,3,50,76.0,58.46,2024-03-22,shipped,Direct Sales,4442.96,2,Rafael,Pérez,Colombia,Sports Chain,50,SpeedMax Compression Tights v5,Apparel,SpeedMax,58.46,20.5,SR-APP-0050,446.0,3.1,34,Mid
+82,2,3,100,36.0,22.71,2024-03-22,shipped,Direct Sales,817.5600000000001,2,Rafael,Pérez,Colombia,Sports Chain,100,PowerEdge Jump Rope v5,Equipment,PowerEdge,22.71,6.0,SR-EQU-0100,282.0,2.7,12,Economy
+83,35,3,35,13.0,64.42,2024-06-09,cancelled,E-commerce B2B,837.46,35,Mateo,Ramirez,Argentina,Independent,35,AthletX Performance T-Shirt v5,Apparel,AthletX,64.42,23.5,SR-APP-0035,1.0,3.1,618,Mid
+83,35,3,64,40.0,51.44,2024-06-09,cancelled,E-commerce B2B,2057.6,35,Mateo,Ramirez,Argentina,Independent,64,PowerEdge Sport Backpack v4,Accessories,PowerEdge,51.44,1.3,SR-ACC-0064,127.0,4.8,134,Mid
+83,35,3,19,66.0,264.05,2024-06-09,cancelled,E-commerce B2B,17427.3,35,Mateo,Ramirez,Argentina,Independent,19,SportRetail Pro Slides v4,Footwear,SportRetail Pro,264.05,22.0,SR-FOO-0019,425.0,4.5,255,Premium
+84,81,4,77,18.0,13.22,2024-06-15,shipped,E-commerce B2B,237.96,81,Edelmira,Sosa,Perú,Online Retailer,77,PowerEdge Headband v2,Accessories,PowerEdge,13.22,0.8,SR-ACC-0077,126.0,3.0,30,Economy
+84,81,4,79,5.0,87.1,2024-06-15,shipped,E-commerce B2B,435.5,81,Edelmira,Sosa,Perú,Online Retailer,79,UrbanSport Headband v4,Accessories,UrbanSport,87.1,18.0,SR-ACC-0079,398.0,3.84,328,Mid
+84,81,4,26,47.0,236.69,2024-06-15,shipped,E-commerce B2B,11124.43,81,Edelmira,Sosa,Perú,Online Retailer,26,SpeedMax Tennis Shoes v1,Footwear,SpeedMax,236.69,4.8,SR-FOO-0026,49.0,4.1,372,Premium
+84,81,4,59,53.0,86.73,2024-06-15,shipped,E-commerce B2B,4596.6900000000005,81,Edelmira,Sosa,Perú,Online Retailer,59,UrbanSport Sports Bra v4,Apparel,UrbanSport,86.73,8.1,SR-APP-0059,226.0,3.6,228,Mid
+85,77,2,39,82.0,116.72,2024-03-13,cancelled,Distributor,9571.039999999999,77,Ana María,Cazares,México,Sports Chain,39,SportRetail Pro Training Shorts v4,Apparel,SportRetail Pro,116.72,9.2,SR-APP-0039,80.0,3.6,566,Mid
+85,77,2,42,30.0,95.62,2024-03-13,cancelled,Distributor,2868.6000000000004,77,Ana María,Cazares,México,Sports Chain,42,AthletX Track Jacket v2,Apparel,AthletX,95.62,21.3,SR-APP-0042,258.0,3.7,62,Mid
+86,95,6,82,53.0,72.61,2024-12-15,cancelled,Direct Sales,3848.33,95,Andrés,Palma,Chile,Independent,82,UrbanSport Gym Bag v2,Accessories,UrbanSport,72.61,8.7,SR-ACC-0082,219.0,4.2,80,Mid
+86,95,6,63,105.0,62.48,2024-12-15,cancelled,Direct Sales,6560.4,95,Andrés,Palma,Chile,Independent,63,AthletX Sport Backpack v3,Accessories,AthletX,62.48,0.1,SR-ACC-0063,384.0,4.7,119,Mid
+86,95,6,74,19.0,55.15,2024-12-15,cancelled,Direct Sales,1047.85,95,Andrés,Palma,Chile,Independent,74,UrbanSport Cap v4,Accessories,UrbanSport,55.15,0.7,SR-ACC-0074,329.0,3.6,482,Mid
+86,95,6,101,30.0,42.67,2024-12-15,cancelled,Direct Sales,1280.1000000000001,95,Andrés,Palma,Chile,Independent,101,SpeedMax Yoga Mat v1,Equipment,SpeedMax,42.67,5.8,SR-EQU-0101,361.0,3.2,474,Economy
+86,95,6,32,74.0,129.5,2024-12-15,cancelled,Direct Sales,9583.0,95,Andrés,Palma,Chile,Independent,32,PowerEdge Performance T-Shirt v2,Apparel,PowerEdge,129.5,13.9,SR-APP-0032,367.0,3.7,204,Mid
+86,95,6,42,103.0,95.62,2024-12-15,cancelled,Direct Sales,9848.86,95,Andrés,Palma,Chile,Independent,42,AthletX Track Jacket v2,Apparel,AthletX,95.62,21.3,SR-APP-0042,258.0,3.7,62,Mid
+87,57,3,107,109.0,69.74,2024-05-08,shipped,Direct Sales,7601.66,57,Esparta,Pedroza,México,Superstore,107,CoreFit Foam Roller v2,Equipment,CoreFit,69.74,19.1,SR-EQU-0107,89.0,3.7,677,Mid
+87,57,3,89,106.0,73.43,2024-05-08,shipped,Direct Sales,7783.580000000001,57,Esparta,Pedroza,México,Superstore,89,SpeedMax Sport Socks v4,Accessories,SpeedMax,73.43,2.3,SR-ACC-0089,113.0,3.5,259,Mid
+87,57,3,9,68.0,175.18,2024-05-08,shipped,Direct Sales,11912.24,57,Esparta,Pedroza,México,Superstore,9,AthletX Basketball Shoes v4,Footwear,AthletX,175.18,6.1,SR-FOO-0009,236.0,3.4,665,Mid
+88,92,4,102,81.0,89.84,2024-06-23,delivered,E-commerce B2B,7277.04,92,Wilmer,González,Colombia,Superstore,102,CoreFit Yoga Mat v2,Equipment,CoreFit,89.84,15.6,SR-EQU-0102,338.0,4.5,212,Mid
+88,92,4,49,56.0,49.35,2024-06-23,delivered,E-commerce B2B,2763.6,92,Wilmer,González,Colombia,Superstore,49,AthletX Compression Tights v4,Apparel,AthletX,49.35,19.7,SR-APP-0049,55.0,3.5,49,Economy
+88,92,4,10,116.0,244.64,2024-06-23,delivered,E-commerce B2B,28378.239999999998,92,Wilmer,González,Colombia,Superstore,10,CoreFit Basketball Shoes v5,Footwear,CoreFit,244.64,19.4,SR-FOO-0010,117.0,4.6,333,Premium
+88,92,4,58,74.0,87.71,2024-06-23,delivered,E-commerce B2B,6490.54,92,Wilmer,González,Colombia,Superstore,58,AthletX Sports Bra v3,Apparel,AthletX,87.71,7.5,SR-APP-0058,280.0,4.6,321,Mid
+89,77,6,118,90.0,109.9,2024-01-04,shipped,E-commerce B2B,9891.0,77,Ana María,Cazares,México,Sports Chain,118,UrbanSport Agility Ladder v3,Equipment,UrbanSport,109.9,12.2,SR-EQU-0118,76.0,3.6,505,Mid
+89,77,6,11,87.0,252.18,2024-01-04,shipped,E-commerce B2B,21939.66,77,Ana María,Cazares,México,Sports Chain,11,UrbanSport Training Shoes v1,Footwear,UrbanSport,252.18,7.9,SR-FOO-0011,335.0,3.7,668,Premium
+89,77,6,14,77.0,189.19,2024-01-04,shipped,E-commerce B2B,14567.63,77,Ana María,Cazares,México,Sports Chain,14,SpeedMax Training Shoes v4,Footwear,SpeedMax,189.19,9.6,SR-FOO-0014,305.0,5.0,551,Mid
+89,77,6,99,91.0,69.02,2024-01-04,shipped,E-commerce B2B,6280.82,77,Ana María,Cazares,México,Sports Chain,99,CoreFit Jump Rope v4,Equipment,CoreFit,69.02,1.5,SR-EQU-0099,491.0,4.4,791,Mid
+89,77,6,32,101.0,129.5,2024-01-04,shipped,E-commerce B2B,13079.5,77,Ana María,Cazares,México,Sports Chain,32,PowerEdge Performance T-Shirt v2,Apparel,PowerEdge,129.5,13.9,SR-APP-0032,367.0,3.7,204,Mid
+89,77,6,85,106.0,57.4,2024-01-04,shipped,E-commerce B2B,6084.4,77,Ana María,Cazares,México,Sports Chain,85,PowerEdge Gym Bag v5,Accessories,PowerEdge,57.4,8.1,SR-ACC-0085,125.0,4.6,98,Mid
+90,96,5,72,62.0,81.82,2024-05-14,cancelled,Direct Sales,5072.839999999999,96,Sofía,Muñoz,Chile,Online Retailer,72,UrbanSport Cap v2,Accessories,UrbanSport,81.82,12.2,SR-ACC-0072,139.0,3.6,39,Mid
+90,96,5,75,64.0,26.93,2024-05-14,cancelled,Direct Sales,1723.52,96,Sofía,Muñoz,Chile,Online Retailer,75,CoreFit Cap v5,Accessories,CoreFit,26.93,8.2,SR-ACC-0075,389.0,4.7,294,Economy
+90,96,5,89,80.0,73.43,2024-05-14,cancelled,Direct Sales,5874.400000000001,96,Sofía,Muñoz,Chile,Online Retailer,89,SpeedMax Sport Socks v4,Accessories,SpeedMax,73.43,2.3,SR-ACC-0089,113.0,3.5,259,Mid
+90,96,5,74,24.0,55.15,2024-05-14,cancelled,Direct Sales,1323.6,96,Sofía,Muñoz,Chile,Online Retailer,74,UrbanSport Cap v4,Accessories,UrbanSport,55.15,0.7,SR-ACC-0074,329.0,3.6,482,Mid
+90,96,5,29,8.0,154.7,2024-05-14,cancelled,Direct Sales,1237.6,96,Sofía,Muñoz,Chile,Online Retailer,29,SportRetail Pro Tennis Shoes v4,Footwear,SportRetail Pro,154.7,21.5,SR-FOO-0029,281.0,2.7,677,Mid
+91,15,6,19,31.0,264.05,2024-06-21,confirmed,Direct Sales,8185.55,15,María Luisa,Luna,México,Sports Chain,19,SportRetail Pro Slides v4,Footwear,SportRetail Pro,264.05,22.0,SR-FOO-0019,425.0,4.5,255,Premium
+91,15,6,45,49.0,84.08,2024-06-21,confirmed,Direct Sales,4119.92,15,María Luisa,Luna,México,Sports Chain,45,CoreFit Track Jacket v5,Apparel,CoreFit,84.08,3.7,SR-APP-0045,65.0,2.6,383,Mid
+91,15,6,40,61.0,78.18,2024-06-21,confirmed,Direct Sales,4768.9800000000005,15,María Luisa,Luna,México,Sports Chain,40,PowerEdge Training Shorts v5,Apparel,PowerEdge,78.18,16.7,SR-APP-0040,283.0,3.2,689,Mid
+91,15,6,44,62.0,67.05,2024-06-21,confirmed,Direct Sales,4157.099999999999,15,María Luisa,Luna,México,Sports Chain,44,PowerEdge Track Jacket v4,Apparel,PowerEdge,67.05,0.2,SR-APP-0044,38.0,4.9,717,Mid
+91,15,6,59,43.0,86.73,2024-06-21,confirmed,Direct Sales,3729.3900000000003,15,María Luisa,Luna,México,Sports Chain,59,UrbanSport Sports Bra v4,Apparel,UrbanSport,86.73,8.1,SR-APP-0059,226.0,3.6,228,Mid
+91,15,6,101,95.0,42.67,2024-06-21,confirmed,Direct Sales,4053.65,15,María Luisa,Luna,México,Sports Chain,101,SpeedMax Yoga Mat v1,Equipment,SpeedMax,42.67,5.8,SR-EQU-0101,361.0,3.2,474,Economy
+92,95,2,67,75.0,77.19,2024-08-08,delivered,E-commerce B2B,5789.25,95,Andrés,Palma,Chile,Independent,67,AthletX Water Bottle v2,Accessories,AthletX,77.19,6.9,SR-ACC-0067,398.0,3.8,651,Mid
+92,95,2,23,76.0,82.23,2024-08-08,delivered,E-commerce B2B,6249.4800000000005,95,Andrés,Palma,Chile,Independent,23,SpeedMax Football Boots v3,Footwear,SpeedMax,82.23,5.6,SR-FOO-0023,173.0,2.6,577,Mid
+93,24,2,82,60.0,72.61,2024-04-15,delivered,Distributor,4356.6,24,Héctor,Cáceres,Chile,Independent,82,UrbanSport Gym Bag v2,Accessories,UrbanSport,72.61,8.7,SR-ACC-0082,219.0,4.2,80,Mid
+93,24,2,85,99.0,57.4,2024-04-15,delivered,Distributor,5682.599999999999,24,Héctor,Cáceres,Chile,Independent,85,PowerEdge Gym Bag v5,Accessories,PowerEdge,57.4,8.1,SR-ACC-0085,125.0,4.6,98,Mid
+94,1,6,28,106.0,110.95,2024-11-11,delivered,E-commerce B2B,11760.7,1,Valentino,Gomez,Argentina,Sports Chain,28,SportRetail Pro Tennis Shoes v3,Footwear,SportRetail Pro,110.95,4.8,SR-FOO-0028,229.0,2.9,197,Mid
+94,1,6,27,18.0,67.19,2024-11-11,delivered,E-commerce B2B,1209.42,1,Valentino,Gomez,Argentina,Sports Chain,27,PowerEdge Tennis Shoes v2,Footwear,PowerEdge,67.19,16.3,SR-FOO-0027,330.0,2.7,422,Mid
+94,1,6,36,73.0,84.2,2024-11-11,delivered,E-commerce B2B,6146.6,1,Valentino,Gomez,Argentina,Sports Chain,36,PowerEdge Training Shorts v1,Apparel,PowerEdge,84.2,13.1,SR-APP-0036,478.0,3.2,695,Mid
+94,1,6,97,46.0,105.17,2024-11-11,delivered,E-commerce B2B,4837.82,1,Valentino,Gomez,Argentina,Sports Chain,97,UrbanSport Jump Rope v2,Equipment,UrbanSport,105.17,2.1,SR-EQU-0097,127.0,2.8,792,Mid
+94,1,6,91,19.0,36.9,2024-11-11,delivered,E-commerce B2B,701.1,1,Valentino,Gomez,Argentina,Sports Chain,91,CoreFit Resistance Bands v1,Equipment,CoreFit,36.9,18.0,SR-EQU-0091,161.0,2.8,558,Economy
+94,1,6,104,115.0,102.51,2024-11-11,delivered,E-commerce B2B,11788.650000000001,1,Valentino,Gomez,Argentina,Sports Chain,104,UrbanSport Yoga Mat v4,Equipment,UrbanSport,102.51,11.0,SR-EQU-0104,239.0,4.2,726,Mid
+95,51,5,15,84.0,208.06,2024-04-10,confirmed,Distributor,17477.04,51,Luz,Villamizar,Colombia,Online Retailer,15,SportRetail Pro Training Shoes v5,Footwear,SportRetail Pro,208.06,2.9,SR-FOO-0015,453.0,3.8,283,Premium
+95,51,5,45,91.0,84.08,2024-04-10,confirmed,Distributor,7651.28,51,Luz,Villamizar,Colombia,Online Retailer,45,CoreFit Track Jacket v5,Apparel,CoreFit,84.08,3.7,SR-APP-0045,65.0,2.6,383,Mid
+95,51,5,46,43.0,118.88,2024-04-10,confirmed,Distributor,5111.84,51,Luz,Villamizar,Colombia,Online Retailer,46,SportRetail Pro Compression Tights v1,Apparel,SportRetail Pro,118.88,5.3,SR-APP-0046,127.0,4.2,372,Mid
+95,51,5,109,80.0,96.48,2024-04-10,confirmed,Distributor,7718.400000000001,51,Luz,Villamizar,Colombia,Online Retailer,109,SportRetail Pro Foam Roller v4,Equipment,SportRetail Pro,96.48,8.2,SR-EQU-0109,355.0,3.7,688,Mid
+95,51,5,59,22.0,86.73,2024-04-10,confirmed,Distributor,1908.0600000000002,51,Luz,Villamizar,Colombia,Online Retailer,59,UrbanSport Sports Bra v4,Apparel,UrbanSport,86.73,8.1,SR-APP-0059,226.0,3.6,228,Mid
+96,89,2,66,58.0,44.14,2024-03-16,delivered,E-commerce B2B,2560.12,89,Tomas Benjamin,Fernandez,Argentina,Sports Chain,66,UrbanSport Water Bottle v1,Accessories,UrbanSport,44.14,22.7,SR-ACC-0066,228.0,4.7,771,Economy
+96,89,2,50,78.0,58.46,2024-03-16,delivered,E-commerce B2B,4559.88,89,Tomas Benjamin,Fernandez,Argentina,Sports Chain,50,SpeedMax Compression Tights v5,Apparel,SpeedMax,58.46,20.5,SR-APP-0050,446.0,3.1,34,Mid
+97,83,2,72,67.0,81.82,2024-08-20,confirmed,Distributor,5481.94,83,Maximo,Fernandez,Argentina,Independent,72,UrbanSport Cap v2,Accessories,UrbanSport,81.82,12.2,SR-ACC-0072,139.0,3.6,39,Mid
+97,83,2,22,28.0,210.22,2024-08-20,confirmed,Distributor,5886.16,83,Maximo,Fernandez,Argentina,Independent,22,PowerEdge Football Boots v2,Footwear,PowerEdge,210.22,17.8,SR-FOO-0022,204.0,5.0,675,Premium
+98,2,4,18,76.0,226.56,2024-03-03,delivered,Direct Sales,17218.56,2,Rafael,Pérez,Colombia,Sports Chain,18,CoreFit Slides v3,Footwear,CoreFit,226.56,13.5,SR-FOO-0018,398.0,4.8,10,Premium
+98,2,4,25,68.0,164.22,2024-03-03,delivered,Direct Sales,11166.96,2,Rafael,Pérez,Colombia,Sports Chain,25,PowerEdge Football Boots v5,Footwear,PowerEdge,164.22,13.5,SR-FOO-0025,370.0,4.8,594,Mid
+98,2,4,105,67.0,61.91,2024-03-03,delivered,Direct Sales,4147.969999999999,2,Rafael,Pérez,Colombia,Sports Chain,105,UrbanSport Yoga Mat v5,Equipment,UrbanSport,61.91,2.0,SR-EQU-0105,20.0,4.7,762,Mid
+98,2,4,50,112.0,58.46,2024-03-03,delivered,Direct Sales,6547.52,2,Rafael,Pérez,Colombia,Sports Chain,50,SpeedMax Compression Tights v5,Apparel,SpeedMax,58.46,20.5,SR-APP-0050,446.0,3.1,34,Mid
+99,38,1,36,33.0,84.2,2024-03-25,delivered,E-commerce B2B,2778.6,38,Fernando,Cruz,México,Sports Chain,36,PowerEdge Training Shorts v1,Apparel,PowerEdge,84.2,13.1,SR-APP-0036,478.0,3.2,695,Mid
+100,99,4,71,19.0,33.89,2024-12-15,delivered,Distributor,643.91,99,Ignacia,Ariza,Perú,Department Store,71,CoreFit Cap v1,Accessories,CoreFit,33.89,9.7,SR-ACC-0071,456.0,4.9,439,Economy
+100,99,4,66,74.0,44.14,2024-12-15,delivered,Distributor,3266.36,99,Ignacia,Ariza,Perú,Department Store,66,UrbanSport Water Bottle v1,Accessories,UrbanSport,44.14,22.7,SR-ACC-0066,228.0,4.7,771,Economy
+100,99,4,15,51.0,208.06,2024-12-15,delivered,Distributor,10611.06,99,Ignacia,Ariza,Perú,Department Store,15,SportRetail Pro Training Shoes v5,Footwear,SportRetail Pro,208.06,2.9,SR-FOO-0015,453.0,3.8,283,Premium
+100,99,4,74,101.0,55.15,2024-12-15,delivered,Distributor,5570.15,99,Ignacia,Ariza,Perú,Department Store,74,UrbanSport Cap v4,Accessories,UrbanSport,55.15,0.7,SR-ACC-0074,329.0,3.6,482,Mid
+101,14,6,107,9.0,69.74,2024-06-28,delivered,E-commerce B2B,627.66,14,Maximiano,Belmonte,Perú,Superstore,107,CoreFit Foam Roller v2,Equipment,CoreFit,69.74,19.1,SR-EQU-0107,89.0,3.7,677,Mid
+101,14,6,84,49.0,51.74,2024-06-28,delivered,E-commerce B2B,2535.26,14,Maximiano,Belmonte,Perú,Superstore,84,PowerEdge Gym Bag v4,Accessories,PowerEdge,51.74,16.3,SR-ACC-0084,315.0,4.5,561,Mid
+101,14,6,97,16.0,105.17,2024-06-28,delivered,E-commerce B2B,1682.72,14,Maximiano,Belmonte,Perú,Superstore,97,UrbanSport Jump Rope v2,Equipment,UrbanSport,105.17,2.1,SR-EQU-0097,127.0,2.8,792,Mid
+101,14,6,32,20.0,129.5,2024-06-28,delivered,E-commerce B2B,2590.0,14,Maximiano,Belmonte,Perú,Superstore,32,PowerEdge Performance T-Shirt v2,Apparel,PowerEdge,129.5,13.9,SR-APP-0032,367.0,3.7,204,Mid
+101,14,6,39,35.0,116.72,2024-06-28,delivered,E-commerce B2B,4085.2,14,Maximiano,Belmonte,Perú,Superstore,39,SportRetail Pro Training Shorts v4,Apparel,SportRetail Pro,116.72,9.2,SR-APP-0039,80.0,3.6,566,Mid
+101,14,6,112,99.0,56.99,2024-06-28,delivered,E-commerce B2B,5642.01,14,Maximiano,Belmonte,Perú,Superstore,112,PowerEdge Training Gloves v2,Equipment,PowerEdge,56.99,1.3,SR-EQU-0112,136.0,3.9,304,Mid
+102,55,2,79,105.0,87.1,2024-10-12,delivered,E-commerce B2B,9145.5,55,Ramona,Pedrero,Perú,Online Retailer,79,UrbanSport Headband v4,Accessories,UrbanSport,87.1,18.0,SR-ACC-0079,398.0,3.84,328,Mid
+102,55,2,18,31.0,226.56,2024-10-12,delivered,E-commerce B2B,7023.36,55,Ramona,Pedrero,Perú,Online Retailer,18,CoreFit Slides v3,Footwear,CoreFit,226.56,13.5,SR-FOO-0018,398.0,4.8,10,Premium
+103,69,2,42,42.0,95.62,2024-09-22,delivered,Direct Sales,4016.04,69,Paz,Navarro,Chile,Independent,42,AthletX Track Jacket v2,Apparel,AthletX,95.62,21.3,SR-APP-0042,258.0,3.7,62,Mid
+103,69,2,91,39.0,36.9,2024-09-22,delivered,Direct Sales,1439.1,69,Paz,Navarro,Chile,Independent,91,CoreFit Resistance Bands v1,Equipment,CoreFit,36.9,18.0,SR-EQU-0091,161.0,2.8,558,Economy
+104,97,4,118,88.0,109.9,2024-11-13,delivered,E-commerce B2B,9671.2,97,Karen,Martínez,Colombia,Independent,118,UrbanSport Agility Ladder v3,Equipment,UrbanSport,109.9,12.2,SR-EQU-0118,76.0,3.6,505,Mid
+104,97,4,8,115.0,91.6,2024-11-13,delivered,E-commerce B2B,10534.0,97,Karen,Martínez,Colombia,Independent,8,CoreFit Basketball Shoes v3,Footwear,CoreFit,91.6,8.9,SR-FOO-0008,343.0,3.2,709,Mid
+104,97,4,36,23.0,84.2,2024-11-13,delivered,E-commerce B2B,1936.6000000000001,97,Karen,Martínez,Colombia,Independent,36,PowerEdge Training Shorts v1,Apparel,PowerEdge,84.2,13.1,SR-APP-0036,478.0,3.2,695,Mid
+104,97,4,111,111.0,77.48,2024-11-13,delivered,E-commerce B2B,8600.28,97,Karen,Martínez,Colombia,Independent,111,SportRetail Pro Training Gloves v1,Equipment,SportRetail Pro,77.48,13.6,SR-EQU-0111,211.0,2.6,540,Mid
+105,81,3,81,62.0,29.43,2024-12-09,delivered,Distributor,1824.66,81,Edelmira,Sosa,Perú,Online Retailer,81,PowerEdge Gym Bag v1,Accessories,PowerEdge,29.43,17.4,SR-ACC-0081,154.0,4.6,624,Economy
+105,81,3,54,106.0,118.95,2024-12-09,delivered,Distributor,12608.7,81,Edelmira,Sosa,Perú,Online Retailer,54,SpeedMax Football Jersey v4,Apparel,SpeedMax,118.95,4.8,SR-APP-0054,22.0,4.3,11,Mid
+105,81,3,49,16.0,49.35,2024-12-09,delivered,Distributor,789.6,81,Edelmira,Sosa,Perú,Online Retailer,49,AthletX Compression Tights v4,Apparel,AthletX,49.35,19.7,SR-APP-0049,55.0,3.5,49,Economy
+106,59,4,42,104.0,95.62,2024-02-26,delivered,Direct Sales,9944.48,59,Francisco,Beltrán,Colombia,Superstore,42,AthletX Track Jacket v2,Apparel,AthletX,95.62,21.3,SR-APP-0042,258.0,3.7,62,Mid
+106,59,4,75,16.0,26.93,2024-02-26,delivered,Direct Sales,430.88,59,Francisco,Beltrán,Colombia,Superstore,75,CoreFit Cap v5,Accessories,CoreFit,26.93,8.2,SR-ACC-0075,389.0,4.7,294,Economy
+106,59,4,1,63.0,80.05,2024-02-26,delivered,Direct Sales,5043.15,59,Francisco,Beltrán,Colombia,Superstore,1,PowerEdge Running Shoes v1,Footwear,PowerEdge,80.05,18.5,SR-FOO-0001,125.0,3.1,764,Mid
+106,59,4,112,94.0,56.99,2024-02-26,delivered,Direct Sales,5357.06,59,Francisco,Beltrán,Colombia,Superstore,112,PowerEdge Training Gloves v2,Equipment,PowerEdge,56.99,1.3,SR-EQU-0112,136.0,3.9,304,Mid
+107,55,2,64,46.0,51.44,2024-03-19,delivered,Distributor,2366.24,55,Ramona,Pedrero,Perú,Online Retailer,64,PowerEdge Sport Backpack v4,Accessories,PowerEdge,51.44,1.3,SR-ACC-0064,127.0,4.8,134,Mid
+107,55,2,35,48.0,64.42,2024-03-19,delivered,Distributor,3092.16,55,Ramona,Pedrero,Perú,Online Retailer,35,AthletX Performance T-Shirt v5,Apparel,AthletX,64.42,23.5,SR-APP-0035,1.0,3.1,618,Mid
+108,88,1,6,17.0,72.73,2024-08-01,confirmed,Direct Sales,1236.41,88,Jacobo,Palomo,México,Independent,6,SpeedMax Basketball Shoes v1,Footwear,SpeedMax,72.73,7.3,SR-FOO-0006,321.0,4.0,380,Mid
+109,57,4,1,21.0,80.05,2024-02-12,delivered,E-commerce B2B,1681.05,57,Esparta,Pedroza,México,Superstore,1,PowerEdge Running Shoes v1,Footwear,PowerEdge,80.05,18.5,SR-FOO-0001,125.0,3.1,764,Mid
+109,57,4,55,43.0,99.14,2024-02-12,delivered,E-commerce B2B,4263.02,57,Esparta,Pedroza,México,Superstore,55,PowerEdge Football Jersey v5,Apparel,PowerEdge,99.14,18.5,SR-APP-0055,343.0,3.0,451,Mid
+109,57,4,26,117.0,236.69,2024-02-12,delivered,E-commerce B2B,27692.73,57,Esparta,Pedroza,México,Superstore,26,SpeedMax Tennis Shoes v1,Footwear,SpeedMax,236.69,4.8,SR-FOO-0026,49.0,4.1,372,Premium
+109,57,4,89,88.0,73.43,2024-02-12,delivered,E-commerce B2B,6461.84,57,Esparta,Pedroza,México,Superstore,89,SpeedMax Sport Socks v4,Accessories,SpeedMax,73.43,2.3,SR-ACC-0089,113.0,3.5,259,Mid
+110,22,1,51,85.0,115.08,2024-12-25,shipped,E-commerce B2B,9781.8,22,Julio,Olivo,México,Independent,51,CoreFit Football Jersey v1,Apparel,CoreFit,115.08,24.2,SR-APP-0051,142.0,3.4,531,Mid
+111,12,6,13,80.0,169.64,2024-04-13,confirmed,Direct Sales,13571.199999999999,12,Eder,Murillo,Colombia,Online Retailer,13,AthletX Training Shoes v3,Footwear,AthletX,169.64,2.3,SR-FOO-0013,24.0,4.7,166,Mid
+111,12,6,1,92.0,80.05,2024-04-13,confirmed,Direct Sales,7364.599999999999,12,Eder,Murillo,Colombia,Online Retailer,1,PowerEdge Running Shoes v1,Footwear,PowerEdge,80.05,18.5,SR-FOO-0001,125.0,3.1,764,Mid
+111,12,6,28,6.0,110.95,2024-04-13,confirmed,Direct Sales,665.7,12,Eder,Murillo,Colombia,Online Retailer,28,SportRetail Pro Tennis Shoes v3,Footwear,SportRetail Pro,110.95,4.8,SR-FOO-0028,229.0,2.9,197,Mid
+111,12,6,62,109.0,46.43,2024-04-13,confirmed,Direct Sales,5060.87,12,Eder,Murillo,Colombia,Online Retailer,62,SportRetail Pro Sport Backpack v2,Accessories,SportRetail Pro,46.43,22.2,SR-ACC-0062,294.0,3.0,723,Economy
+111,12,6,10,115.0,244.64,2024-04-13,confirmed,Direct Sales,28133.6,12,Eder,Murillo,Colombia,Online Retailer,10,CoreFit Basketball Shoes v5,Footwear,CoreFit,244.64,19.4,SR-FOO-0010,117.0,4.6,333,Premium
+111,12,6,17,21.0,169.23,2024-04-13,confirmed,Direct Sales,3553.83,12,Eder,Murillo,Colombia,Online Retailer,17,AthletX Slides v2,Footwear,AthletX,169.23,2.7,SR-FOO-0017,320.0,3.2,664,Mid
+112,14,3,48,22.0,22.73,2024-11-05,confirmed,E-commerce B2B,500.06,14,Maximiano,Belmonte,Perú,Superstore,48,SpeedMax Compression Tights v3,Apparel,SpeedMax,22.73,18.4,SR-APP-0048,170.0,4.5,431,Economy
+112,14,3,113,109.0,17.74,2024-11-05,confirmed,E-commerce B2B,1933.6599999999999,14,Maximiano,Belmonte,Perú,Superstore,113,SportRetail Pro Training Gloves v3,Equipment,SportRetail Pro,17.74,15.8,SR-EQU-0113,409.0,3.84,172,Economy
+112,14,3,39,22.0,116.72,2024-11-05,confirmed,E-commerce B2B,2567.84,14,Maximiano,Belmonte,Perú,Superstore,39,SportRetail Pro Training Shorts v4,Apparel,SportRetail Pro,116.72,9.2,SR-APP-0039,80.0,3.6,566,Mid
+113,2,5,84,32.0,51.74,2024-02-19,delivered,Distributor,1655.68,2,Rafael,Pérez,Colombia,Sports Chain,84,PowerEdge Gym Bag v4,Accessories,PowerEdge,51.74,16.3,SR-ACC-0084,315.0,4.5,561,Mid
+113,2,5,22,24.0,210.22,2024-02-19,delivered,Distributor,5045.28,2,Rafael,Pérez,Colombia,Sports Chain,22,PowerEdge Football Boots v2,Footwear,PowerEdge,210.22,17.8,SR-FOO-0022,204.0,5.0,675,Premium
+113,2,5,57,83.0,64.26,2024-02-19,delivered,Distributor,5333.580000000001,2,Rafael,Pérez,Colombia,Sports Chain,57,CoreFit Sports Bra v2,Apparel,CoreFit,64.26,7.4,SR-APP-0057,65.0,3.0,690,Mid
+113,2,5,45,115.0,84.08,2024-02-19,delivered,Distributor,9669.199999999999,2,Rafael,Pérez,Colombia,Sports Chain,45,CoreFit Track Jacket v5,Apparel,CoreFit,84.08,3.7,SR-APP-0045,65.0,2.6,383,Mid
+113,2,5,93,119.0,94.1,2024-02-19,delivered,Distributor,11197.9,2,Rafael,Pérez,Colombia,Sports Chain,93,SportRetail Pro Resistance Bands v3,Equipment,SportRetail Pro,94.1,7.4,SR-EQU-0093,184.0,2.9,24,Mid
+114,55,3,102,40.0,89.84,2024-05-25,cancelled,Direct Sales,3593.6000000000004,55,Ramona,Pedrero,Perú,Online Retailer,102,CoreFit Yoga Mat v2,Equipment,CoreFit,89.84,15.6,SR-EQU-0102,338.0,4.5,212,Mid
+114,55,3,18,36.0,226.56,2024-05-25,cancelled,Direct Sales,8156.16,55,Ramona,Pedrero,Perú,Online Retailer,18,CoreFit Slides v3,Footwear,CoreFit,226.56,13.5,SR-FOO-0018,398.0,4.8,10,Premium
+114,55,3,32,81.0,129.5,2024-05-25,cancelled,Direct Sales,10489.5,55,Ramona,Pedrero,Perú,Online Retailer,32,PowerEdge Performance T-Shirt v2,Apparel,PowerEdge,129.5,13.9,SR-APP-0032,367.0,3.7,204,Mid
+115,85,3,27,70.0,67.19,2024-04-16,shipped,Direct Sales,4703.3,85,Lucía,Barrios,Colombia,Online Retailer,27,PowerEdge Tennis Shoes v2,Footwear,PowerEdge,67.19,16.3,SR-FOO-0027,330.0,2.7,422,Mid
+115,85,3,67,55.0,77.19,2024-04-16,shipped,Direct Sales,4245.45,85,Lucía,Barrios,Colombia,Online Retailer,67,AthletX Water Bottle v2,Accessories,AthletX,77.19,6.9,SR-ACC-0067,398.0,3.8,651,Mid
+115,85,3,78,11.0,63.56,2024-04-16,shipped,Direct Sales,699.1600000000001,85,Lucía,Barrios,Colombia,Online Retailer,78,SpeedMax Headband v3,Accessories,SpeedMax,63.56,14.1,SR-ACC-0078,111.0,3.7,272,Mid
+116,64,6,77,45.0,13.22,2024-10-03,confirmed,Direct Sales,594.9,64,Catalina,Dominguez,Argentina,Sports Chain,77,PowerEdge Headband v2,Accessories,PowerEdge,13.22,0.8,SR-ACC-0077,126.0,3.0,30,Economy
+116,64,6,10,115.0,244.64,2024-10-03,confirmed,Direct Sales,28133.6,64,Catalina,Dominguez,Argentina,Sports Chain,10,CoreFit Basketball Shoes v5,Footwear,CoreFit,244.64,19.4,SR-FOO-0010,117.0,4.6,333,Premium
+116,64,6,68,58.0,32.86,2024-10-03,confirmed,Direct Sales,1905.8799999999999,64,Catalina,Dominguez,Argentina,Sports Chain,68,PowerEdge Water Bottle v3,Accessories,PowerEdge,32.86,6.8,SR-ACC-0068,163.0,4.7,92,Economy
+116,64,6,114,92.0,23.85,2024-10-03,confirmed,Direct Sales,2194.2000000000003,64,Catalina,Dominguez,Argentina,Sports Chain,114,SpeedMax Training Gloves v4,Equipment,SpeedMax,23.85,24.8,SR-EQU-0114,467.0,2.8,130,Economy
+116,64,6,2,65.0,74.56,2024-10-03,confirmed,Direct Sales,4846.400000000001,64,Catalina,Dominguez,Argentina,Sports Chain,2,UrbanSport Running Shoes v2,Footwear,UrbanSport,74.56,10.5,SR-FOO-0002,15.0,3.84,248,Mid
+116,64,6,47,103.0,127.12,2024-10-03,confirmed,Direct Sales,13093.36,64,Catalina,Dominguez,Argentina,Sports Chain,47,SpeedMax Compression Tights v2,Apparel,SpeedMax,127.12,18.7,SR-APP-0047,473.0,4.8,176,Mid
+117,6,1,102,55.0,89.84,2024-11-23,delivered,Distributor,4941.2,6,Roxana,Jara,Chile,Independent,102,CoreFit Yoga Mat v2,Equipment,CoreFit,89.84,15.6,SR-EQU-0102,338.0,4.5,212,Mid
+118,55,6,52,40.0,56.43,2024-11-21,confirmed,E-commerce B2B,2257.2,55,Ramona,Pedrero,Perú,Online Retailer,52,UrbanSport Football Jersey v2,Apparel,UrbanSport,56.43,0.7,SR-APP-0052,449.0,4.9,192,Mid
+118,55,6,11,15.0,252.18,2024-11-21,confirmed,E-commerce B2B,3782.7000000000003,55,Ramona,Pedrero,Perú,Online Retailer,11,UrbanSport Training Shoes v1,Footwear,UrbanSport,252.18,7.9,SR-FOO-0011,335.0,3.7,668,Premium
+118,55,6,82,31.0,72.61,2024-11-21,confirmed,E-commerce B2B,2250.91,55,Ramona,Pedrero,Perú,Online Retailer,82,UrbanSport Gym Bag v2,Accessories,UrbanSport,72.61,8.7,SR-ACC-0082,219.0,4.2,80,Mid
+118,55,6,69,24.0,22.22,2024-11-21,confirmed,E-commerce B2B,533.28,55,Ramona,Pedrero,Perú,Online Retailer,69,PowerEdge Water Bottle v4,Accessories,PowerEdge,22.22,5.3,SR-ACC-0069,212.0,3.5,565,Economy
+118,55,6,79,55.0,87.1,2024-11-21,confirmed,E-commerce B2B,4790.5,55,Ramona,Pedrero,Perú,Online Retailer,79,UrbanSport Headband v4,Accessories,UrbanSport,87.1,18.0,SR-ACC-0079,398.0,3.84,328,Mid
+118,55,6,20,102.0,74.27,2024-11-21,confirmed,E-commerce B2B,7575.54,55,Ramona,Pedrero,Perú,Online Retailer,20,SportRetail Pro Slides v5,Footwear,SportRetail Pro,74.27,12.1,SR-FOO-0020,35.0,4.9,555,Mid
+119,56,6,109,60.0,96.48,2024-03-16,cancelled,E-commerce B2B,5788.8,56,Úrsula,Pacheco,México,Department Store,109,SportRetail Pro Foam Roller v4,Equipment,SportRetail Pro,96.48,8.2,SR-EQU-0109,355.0,3.7,688,Mid
+119,56,6,31,83.0,38.11,2024-03-16,cancelled,E-commerce B2B,3163.13,56,Úrsula,Pacheco,México,Department Store,31,SportRetail Pro Performance T-Shirt v1,Apparel,SportRetail Pro,38.11,0.1,SR-APP-0031,199.0,3.2,475,Economy
+119,56,6,8,44.0,91.6,2024-03-16,cancelled,E-commerce B2B,4030.3999999999996,56,Úrsula,Pacheco,México,Department Store,8,CoreFit Basketball Shoes v3,Footwear,CoreFit,91.6,8.9,SR-FOO-0008,343.0,3.2,709,Mid
+119,56,6,32,89.0,129.5,2024-03-16,cancelled,E-commerce B2B,11525.5,56,Úrsula,Pacheco,México,Department Store,32,PowerEdge Performance T-Shirt v2,Apparel,PowerEdge,129.5,13.9,SR-APP-0032,367.0,3.7,204,Mid
+119,56,6,12,1.0,222.62,2024-03-16,cancelled,E-commerce B2B,222.62,56,Úrsula,Pacheco,México,Department Store,12,AthletX Training Shoes v2,Footwear,AthletX,222.62,13.5,SR-FOO-0012,382.0,4.0,607,Premium
+119,56,6,119,22.0,50.83,2024-03-16,cancelled,E-commerce B2B,1118.26,56,Úrsula,Pacheco,México,Department Store,119,UrbanSport Agility Ladder v4,Equipment,UrbanSport,50.83,23.3,SR-EQU-0119,445.0,3.0,724,Mid
+120,67,6,34,116.0,37.32,2024-11-03,delivered,E-commerce B2B,4329.12,67,Omar,Cortés,Colombia,Independent,34,UrbanSport Performance T-Shirt v4,Apparel,UrbanSport,37.32,24.0,SR-APP-0034,41.0,4.6,80,Economy
+120,67,6,22,118.0,210.22,2024-11-03,delivered,E-commerce B2B,24805.96,67,Omar,Cortés,Colombia,Independent,22,PowerEdge Football Boots v2,Footwear,PowerEdge,210.22,17.8,SR-FOO-0022,204.0,5.0,675,Premium
+120,67,6,48,120.0,22.73,2024-11-03,delivered,E-commerce B2B,2727.6,67,Omar,Cortés,Colombia,Independent,48,SpeedMax Compression Tights v3,Apparel,SpeedMax,22.73,18.4,SR-APP-0048,170.0,4.5,431,Economy
+120,67,6,17,108.0,169.23,2024-11-03,delivered,E-commerce B2B,18276.84,67,Omar,Cortés,Colombia,Independent,17,AthletX Slides v2,Footwear,AthletX,169.23,2.7,SR-FOO-0017,320.0,3.2,664,Mid
+120,67,6,96,72.0,93.1,2024-11-03,delivered,E-commerce B2B,6703.2,67,Omar,Cortés,Colombia,Independent,96,SportRetail Pro Jump Rope v1,Equipment,SportRetail Pro,93.1,10.0,SR-EQU-0096,37.0,3.9,712,Mid
+120,67,6,100,96.0,22.71,2024-11-03,delivered,E-commerce B2B,2180.16,67,Omar,Cortés,Colombia,Independent,100,PowerEdge Jump Rope v5,Equipment,PowerEdge,22.71,6.0,SR-EQU-0100,282.0,2.7,12,Economy
+121,47,1,64,114.0,51.44,2024-06-06,shipped,Direct Sales,5864.16,47,Elvia,Sandoval,Colombia,Department Store,64,PowerEdge Sport Backpack v4,Accessories,PowerEdge,51.44,1.3,SR-ACC-0064,127.0,4.8,134,Mid
+122,74,6,93,10.0,94.1,2024-12-21,shipped,Distributor,941.0,74,Jenny,Ospina,Colombia,Superstore,93,SportRetail Pro Resistance Bands v3,Equipment,SportRetail Pro,94.1,7.4,SR-EQU-0093,184.0,2.9,24,Mid
+122,74,6,15,6.0,208.06,2024-12-21,shipped,Distributor,1248.3600000000001,74,Jenny,Ospina,Colombia,Superstore,15,SportRetail Pro Training Shoes v5,Footwear,SportRetail Pro,208.06,2.9,SR-FOO-0015,453.0,3.8,283,Premium
+122,74,6,30,65.0,263.43,2024-12-21,shipped,Distributor,17122.95,74,Jenny,Ospina,Colombia,Superstore,30,SportRetail Pro Tennis Shoes v5,Footwear,SportRetail Pro,263.43,21.2,SR-FOO-0030,85.0,3.5,502,Premium
+122,74,6,95,24.0,69.54,2024-12-21,shipped,Distributor,1668.96,74,Jenny,Ospina,Colombia,Superstore,95,SportRetail Pro Resistance Bands v5,Equipment,SportRetail Pro,69.54,11.7,SR-EQU-0095,225.0,3.4,62,Mid
+122,74,6,66,114.0,44.14,2024-12-21,shipped,Distributor,5031.96,74,Jenny,Ospina,Colombia,Superstore,66,UrbanSport Water Bottle v1,Accessories,UrbanSport,44.14,22.7,SR-ACC-0066,228.0,4.7,771,Economy
+122,74,6,1,107.0,80.05,2024-12-21,shipped,Distributor,8565.35,74,Jenny,Ospina,Colombia,Superstore,1,PowerEdge Running Shoes v1,Footwear,PowerEdge,80.05,18.5,SR-FOO-0001,125.0,3.1,764,Mid
+123,32,4,118,110.0,109.9,2024-09-02,cancelled,Direct Sales,12089.0,32,Fernanda,Ramos,Colombia,Sports Chain,118,UrbanSport Agility Ladder v3,Equipment,UrbanSport,109.9,12.2,SR-EQU-0118,76.0,3.6,505,Mid
+123,32,4,93,52.0,94.1,2024-09-02,cancelled,Direct Sales,4893.2,32,Fernanda,Ramos,Colombia,Sports Chain,93,SportRetail Pro Resistance Bands v3,Equipment,SportRetail Pro,94.1,7.4,SR-EQU-0093,184.0,2.9,24,Mid
+123,32,4,41,91.0,32.7,2024-09-02,cancelled,Direct Sales,2975.7000000000003,32,Fernanda,Ramos,Colombia,Sports Chain,41,CoreFit Track Jacket v1,Apparel,CoreFit,32.7,2.7,SR-APP-0041,283.0,2.9,298,Economy
+123,32,4,35,27.0,64.42,2024-09-02,cancelled,Direct Sales,1739.3400000000001,32,Fernanda,Ramos,Colombia,Sports Chain,35,AthletX Performance T-Shirt v5,Apparel,AthletX,64.42,23.5,SR-APP-0035,1.0,3.1,618,Mid
+124,60,3,100,46.0,22.71,2024-05-24,delivered,Distributor,1044.66,60,Lautaro,Campos,Argentina,Superstore,100,PowerEdge Jump Rope v5,Equipment,PowerEdge,22.71,6.0,SR-EQU-0100,282.0,2.7,12,Economy
+124,60,3,109,1.0,96.48,2024-05-24,delivered,Distributor,96.48,60,Lautaro,Campos,Argentina,Superstore,109,SportRetail Pro Foam Roller v4,Equipment,SportRetail Pro,96.48,8.2,SR-EQU-0109,355.0,3.7,688,Mid
+124,60,3,40,30.0,78.18,2024-05-24,delivered,Distributor,2345.4,60,Lautaro,Campos,Argentina,Superstore,40,PowerEdge Training Shorts v5,Apparel,PowerEdge,78.18,16.7,SR-APP-0040,283.0,3.2,689,Mid
+125,48,5,64,120.0,51.44,2024-12-01,cancelled,Direct Sales,6172.799999999999,48,Anselmo,Mayo,Perú,Sports Chain,64,PowerEdge Sport Backpack v4,Accessories,PowerEdge,51.44,1.3,SR-ACC-0064,127.0,4.8,134,Mid
+125,48,5,99,106.0,69.02,2024-12-01,cancelled,Direct Sales,7316.12,48,Anselmo,Mayo,Perú,Sports Chain,99,CoreFit Jump Rope v4,Equipment,CoreFit,69.02,1.5,SR-EQU-0099,491.0,4.4,791,Mid
+125,48,5,100,5.0,22.71,2024-12-01,cancelled,Direct Sales,113.55000000000001,48,Anselmo,Mayo,Perú,Sports Chain,100,PowerEdge Jump Rope v5,Equipment,PowerEdge,22.71,6.0,SR-EQU-0100,282.0,2.7,12,Economy
+125,48,5,26,8.0,236.69,2024-12-01,cancelled,Direct Sales,1893.52,48,Anselmo,Mayo,Perú,Sports Chain,26,SpeedMax Tennis Shoes v1,Footwear,SpeedMax,236.69,4.8,SR-FOO-0026,49.0,4.1,372,Premium
+125,48,5,94,49.0,107.56,2024-12-01,cancelled,Direct Sales,5270.4400000000005,48,Anselmo,Mayo,Perú,Sports Chain,94,SportRetail Pro Resistance Bands v4,Equipment,SportRetail Pro,107.56,13.8,SR-EQU-0094,357.0,4.9,663,Mid
+126,98,6,49,31.0,49.35,2024-09-14,delivered,Distributor,1529.8500000000001,98,Chita,Rey,Perú,Superstore,49,AthletX Compression Tights v4,Apparel,AthletX,49.35,19.7,SR-APP-0049,55.0,3.5,49,Economy
+126,98,6,109,35.0,96.48,2024-09-14,delivered,Distributor,3376.8,98,Chita,Rey,Perú,Superstore,109,SportRetail Pro Foam Roller v4,Equipment,SportRetail Pro,96.48,8.2,SR-EQU-0109,355.0,3.7,688,Mid
+126,98,6,95,12.0,69.54,2024-09-14,delivered,Distributor,834.48,98,Chita,Rey,Perú,Superstore,95,SportRetail Pro Resistance Bands v5,Equipment,SportRetail Pro,69.54,11.7,SR-EQU-0095,225.0,3.4,62,Mid
+126,98,6,94,23.0,107.56,2024-09-14,delivered,Distributor,2473.88,98,Chita,Rey,Perú,Superstore,94,SportRetail Pro Resistance Bands v4,Equipment,SportRetail Pro,107.56,13.8,SR-EQU-0094,357.0,4.9,663,Mid
+126,98,6,40,16.0,78.18,2024-09-14,delivered,Distributor,1250.88,98,Chita,Rey,Perú,Superstore,40,PowerEdge Training Shorts v5,Apparel,PowerEdge,78.18,16.7,SR-APP-0040,283.0,3.2,689,Mid
+126,98,6,14,34.0,189.19,2024-09-14,delivered,Distributor,6432.46,98,Chita,Rey,Perú,Superstore,14,SpeedMax Training Shoes v4,Footwear,SpeedMax,189.19,9.6,SR-FOO-0014,305.0,5.0,551,Mid
+127,59,6,11,109.0,252.18,2024-12-11,shipped,Distributor,27487.62,59,Francisco,Beltrán,Colombia,Superstore,11,UrbanSport Training Shoes v1,Footwear,UrbanSport,252.18,7.9,SR-FOO-0011,335.0,3.7,668,Premium
+127,59,6,75,80.0,26.93,2024-12-11,shipped,Distributor,2154.4,59,Francisco,Beltrán,Colombia,Superstore,75,CoreFit Cap v5,Accessories,CoreFit,26.93,8.2,SR-ACC-0075,389.0,4.7,294,Economy
+127,59,6,13,60.0,169.64,2024-12-11,shipped,Distributor,10178.4,59,Francisco,Beltrán,Colombia,Superstore,13,AthletX Training Shoes v3,Footwear,AthletX,169.64,2.3,SR-FOO-0013,24.0,4.7,166,Mid
+127,59,6,65,21.0,52.49,2024-12-11,shipped,Distributor,1102.29,59,Francisco,Beltrán,Colombia,Superstore,65,PowerEdge Sport Backpack v5,Accessories,PowerEdge,52.49,14.0,SR-ACC-0065,162.0,4.9,463,Mid
+127,59,6,18,38.0,226.56,2024-12-11,shipped,Distributor,8609.28,59,Francisco,Beltrán,Colombia,Superstore,18,CoreFit Slides v3,Footwear,CoreFit,226.56,13.5,SR-FOO-0018,398.0,4.8,10,Premium
+127,59,6,82,107.0,72.61,2024-12-11,shipped,Distributor,7769.2699999999995,59,Francisco,Beltrán,Colombia,Superstore,82,UrbanSport Gym Bag v2,Accessories,UrbanSport,72.61,8.7,SR-ACC-0082,219.0,4.2,80,Mid
+128,30,1,26,22.0,236.69,2024-10-04,confirmed,Direct Sales,5207.18,30,Sandra,Medina,Chile,Sports Chain,26,SpeedMax Tennis Shoes v1,Footwear,SpeedMax,236.69,4.8,SR-FOO-0026,49.0,4.1,372,Premium
+129,58,4,41,50.0,32.7,2024-11-10,delivered,E-commerce B2B,1635.0000000000002,58,Carmen,Lozano,Colombia,Online Retailer,41,CoreFit Track Jacket v1,Apparel,CoreFit,32.7,2.7,SR-APP-0041,283.0,2.9,298,Economy
+129,58,4,53,31.0,31.92,2024-11-10,delivered,E-commerce B2B,989.5200000000001,58,Carmen,Lozano,Colombia,Online Retailer,53,SportRetail Pro Football Jersey v3,Apparel,SportRetail Pro,31.92,10.9,SR-APP-0053,373.0,4.5,456,Economy
+129,58,4,16,64.0,152.82,2024-11-10,delivered,E-commerce B2B,9780.48,58,Carmen,Lozano,Colombia,Online Retailer,16,CoreFit Slides v1,Footwear,CoreFit,152.82,11.3,SR-FOO-0016,488.0,4.3,746,Mid
+129,58,4,69,20.0,22.22,2024-11-10,delivered,E-commerce B2B,444.4,58,Carmen,Lozano,Colombia,Online Retailer,69,PowerEdge Water Bottle v4,Accessories,PowerEdge,22.22,5.3,SR-ACC-0069,212.0,3.5,565,Economy
+130,78,1,28,111.0,110.95,2024-03-03,delivered,Distributor,12315.45,78,Lucía,Navarro,Colombia,Sports Chain,28,SportRetail Pro Tennis Shoes v3,Footwear,SportRetail Pro,110.95,4.8,SR-FOO-0028,229.0,2.9,197,Mid
+131,51,5,7,27.0,203.78,2024-03-04,confirmed,Direct Sales,5502.06,51,Luz,Villamizar,Colombia,Online Retailer,7,SportRetail Pro Basketball Shoes v2,Footwear,SportRetail Pro,203.78,19.3,SR-FOO-0007,40.0,4.6,113,Premium
+131,51,5,87,56.0,37.23,2024-03-04,confirmed,Direct Sales,2084.8799999999997,51,Luz,Villamizar,Colombia,Online Retailer,87,CoreFit Sport Socks v2,Accessories,CoreFit,37.23,22.0,SR-ACC-0087,1.0,4.7,579,Economy
+131,51,5,39,76.0,116.72,2024-03-04,confirmed,Direct Sales,8870.72,51,Luz,Villamizar,Colombia,Online Retailer,39,SportRetail Pro Training Shorts v4,Apparel,SportRetail Pro,116.72,9.2,SR-APP-0039,80.0,3.6,566,Mid
+131,51,5,34,36.0,37.32,2024-03-04,confirmed,Direct Sales,1343.52,51,Luz,Villamizar,Colombia,Online Retailer,34,UrbanSport Performance T-Shirt v4,Apparel,UrbanSport,37.32,24.0,SR-APP-0034,41.0,4.6,80,Economy
+131,51,5,105,18.0,61.91,2024-03-04,confirmed,Direct Sales,1114.3799999999999,51,Luz,Villamizar,Colombia,Online Retailer,105,UrbanSport Yoga Mat v5,Equipment,UrbanSport,61.91,2.0,SR-EQU-0105,20.0,4.7,762,Mid
+132,17,2,106,52.0,36.75,2024-10-09,cancelled,Direct Sales,1911.0,17,Cristian,Otero,Perú,Department Store,106,SportRetail Pro Foam Roller v1,Equipment,SportRetail Pro,36.75,16.9,SR-EQU-0106,440.0,3.9,31,Economy
+132,17,2,52,87.0,56.43,2024-10-09,cancelled,Direct Sales,4909.41,17,Cristian,Otero,Perú,Department Store,52,UrbanSport Football Jersey v2,Apparel,UrbanSport,56.43,0.7,SR-APP-0052,449.0,4.9,192,Mid
+133,3,1,26,120.0,236.69,2024-03-03,cancelled,Distributor,28402.8,3,Ángel,Osses,Chile,Online Retailer,26,SpeedMax Tennis Shoes v1,Footwear,SpeedMax,236.69,4.8,SR-FOO-0026,49.0,4.1,372,Premium
+134,16,1,60,11.0,38.67,2024-10-14,delivered,Distributor,425.37,16,Jonatan,Gajardo,Chile,Independent,60,PowerEdge Sports Bra v5,Apparel,PowerEdge,38.67,2.1,SR-APP-0060,263.0,4.2,644,Economy
+135,64,1,49,92.0,49.35,2024-06-07,cancelled,Distributor,4540.2,64,Catalina,Dominguez,Argentina,Sports Chain,49,AthletX Compression Tights v4,Apparel,AthletX,49.35,19.7,SR-APP-0049,55.0,3.5,49,Economy
+136,36,4,114,84.0,23.85,2024-05-13,confirmed,Direct Sales,2003.4,36,Patricia,Pérez,Colombia,Superstore,114,SpeedMax Training Gloves v4,Equipment,SpeedMax,23.85,24.8,SR-EQU-0114,467.0,2.8,130,Economy
+136,36,4,20,87.0,74.27,2024-05-13,confirmed,Direct Sales,6461.49,36,Patricia,Pérez,Colombia,Superstore,20,SportRetail Pro Slides v5,Footwear,SportRetail Pro,74.27,12.1,SR-FOO-0020,35.0,4.9,555,Mid
+136,36,4,5,57.0,135.77,2024-05-13,confirmed,Direct Sales,7738.89,36,Patricia,Pérez,Colombia,Superstore,5,SportRetail Pro Running Shoes v5,Footwear,SportRetail Pro,135.77,8.6,SR-FOO-0005,135.0,4.5,757,Mid
+136,36,4,79,66.0,87.1,2024-05-13,confirmed,Direct Sales,5748.599999999999,36,Patricia,Pérez,Colombia,Superstore,79,UrbanSport Headband v4,Accessories,UrbanSport,87.1,18.0,SR-ACC-0079,398.0,3.84,328,Mid
+137,83,5,32,7.0,129.5,2024-07-09,confirmed,Distributor,906.5,83,Maximo,Fernandez,Argentina,Independent,32,PowerEdge Performance T-Shirt v2,Apparel,PowerEdge,129.5,13.9,SR-APP-0032,367.0,3.7,204,Mid
+137,83,5,81,105.0,29.43,2024-07-09,confirmed,Distributor,3090.15,83,Maximo,Fernandez,Argentina,Independent,81,PowerEdge Gym Bag v1,Accessories,PowerEdge,29.43,17.4,SR-ACC-0081,154.0,4.6,624,Economy
+137,83,5,103,66.0,29.15,2024-07-09,confirmed,Distributor,1923.8999999999999,83,Maximo,Fernandez,Argentina,Independent,103,PowerEdge Yoga Mat v3,Equipment,PowerEdge,29.15,6.6,SR-EQU-0103,72.0,2.7,179,Economy
+137,83,5,70,67.0,41.16,2024-07-09,confirmed,Distributor,2757.72,83,Maximo,Fernandez,Argentina,Independent,70,SpeedMax Water Bottle v5,Accessories,SpeedMax,41.16,19.2,SR-ACC-0070,484.0,4.2,793,Economy
+137,83,5,102,77.0,89.84,2024-07-09,confirmed,Distributor,6917.68,83,Maximo,Fernandez,Argentina,Independent,102,CoreFit Yoga Mat v2,Equipment,CoreFit,89.84,15.6,SR-EQU-0102,338.0,4.5,212,Mid
+138,77,2,4,108.0,212.08,2024-08-17,shipped,E-commerce B2B,22904.640000000003,77,Ana María,Cazares,México,Sports Chain,4,AthletX Running Shoes v4,Footwear,AthletX,212.08,8.5,SR-FOO-0004,79.0,3.0,791,Premium
+138,77,2,115,12.0,42.73,2024-08-17,shipped,E-commerce B2B,512.76,77,Ana María,Cazares,México,Sports Chain,115,PowerEdge Training Gloves v5,Equipment,PowerEdge,42.73,17.6,SR-EQU-0115,212.0,4.6,493,Economy
+139,30,2,13,89.0,169.64,2024-12-02,delivered,Direct Sales,15097.96,30,Sandra,Medina,Chile,Sports Chain,13,AthletX Training Shoes v3,Footwear,AthletX,169.64,2.3,SR-FOO-0013,24.0,4.7,166,Mid
+139,30,2,32,73.0,129.5,2024-12-02,delivered,Direct Sales,9453.5,30,Sandra,Medina,Chile,Sports Chain,32,PowerEdge Performance T-Shirt v2,Apparel,PowerEdge,129.5,13.9,SR-APP-0032,367.0,3.7,204,Mid
+140,74,4,46,27.0,118.88,2024-12-12,cancelled,E-commerce B2B,3209.7599999999998,74,Jenny,Ospina,Colombia,Superstore,46,SportRetail Pro Compression Tights v1,Apparel,SportRetail Pro,118.88,5.3,SR-APP-0046,127.0,4.2,372,Mid
+140,74,4,120,80.0,19.15,2024-12-12,cancelled,E-commerce B2B,1532.0,74,Jenny,Ospina,Colombia,Superstore,120,SpeedMax Agility Ladder v5,Equipment,SpeedMax,19.15,18.6,SR-EQU-0120,361.0,4.8,400,Economy
+140,74,4,108,99.0,56.41,2024-12-12,cancelled,E-commerce B2B,5584.589999999999,74,Jenny,Ospina,Colombia,Superstore,108,UrbanSport Foam Roller v3,Equipment,UrbanSport,56.41,20.4,SR-EQU-0108,496.0,2.7,366,Mid
+140,74,4,109,80.0,96.48,2024-12-12,cancelled,E-commerce B2B,7718.400000000001,74,Jenny,Ospina,Colombia,Superstore,109,SportRetail Pro Foam Roller v4,Equipment,SportRetail Pro,96.48,8.2,SR-EQU-0109,355.0,3.7,688,Mid
+141,19,5,25,74.0,164.22,2024-10-07,delivered,Distributor,12152.28,19,Custodia,Lara,Perú,Independent,25,PowerEdge Football Boots v5,Footwear,PowerEdge,164.22,13.5,SR-FOO-0025,370.0,4.8,594,Mid
+141,19,5,108,67.0,56.41,2024-10-07,delivered,Distributor,3779.47,19,Custodia,Lara,Perú,Independent,108,UrbanSport Foam Roller v3,Equipment,UrbanSport,56.41,20.4,SR-EQU-0108,496.0,2.7,366,Mid
+141,19,5,104,12.0,102.51,2024-10-07,delivered,Distributor,1230.1200000000001,19,Custodia,Lara,Perú,Independent,104,UrbanSport Yoga Mat v4,Equipment,UrbanSport,102.51,11.0,SR-EQU-0104,239.0,4.2,726,Mid
+141,19,5,113,1.0,17.74,2024-10-07,delivered,Distributor,17.74,19,Custodia,Lara,Perú,Independent,113,SportRetail Pro Training Gloves v3,Equipment,SportRetail Pro,17.74,15.8,SR-EQU-0113,409.0,3.84,172,Economy
+141,19,5,64,1.0,51.44,2024-10-07,delivered,Distributor,51.44,19,Custodia,Lara,Perú,Independent,64,PowerEdge Sport Backpack v4,Accessories,PowerEdge,51.44,1.3,SR-ACC-0064,127.0,4.8,134,Mid
+142,92,2,118,113.0,109.9,2024-10-23,cancelled,Direct Sales,12418.7,92,Wilmer,González,Colombia,Superstore,118,UrbanSport Agility Ladder v3,Equipment,UrbanSport,109.9,12.2,SR-EQU-0118,76.0,3.6,505,Mid
+142,92,2,103,12.0,29.15,2024-10-23,cancelled,Direct Sales,349.79999999999995,92,Wilmer,González,Colombia,Superstore,103,PowerEdge Yoga Mat v3,Equipment,PowerEdge,29.15,6.6,SR-EQU-0103,72.0,2.7,179,Economy
+143,68,3,10,89.0,244.64,2024-03-24,cancelled,E-commerce B2B,21772.96,68,María,Letelier,Chile,Sports Chain,10,CoreFit Basketball Shoes v5,Footwear,CoreFit,244.64,19.4,SR-FOO-0010,117.0,4.6,333,Premium
+143,68,3,48,17.0,22.73,2024-03-24,cancelled,E-commerce B2B,386.41,68,María,Letelier,Chile,Sports Chain,48,SpeedMax Compression Tights v3,Apparel,SpeedMax,22.73,18.4,SR-APP-0048,170.0,4.5,431,Economy
+143,68,3,91,46.0,36.9,2024-03-24,cancelled,E-commerce B2B,1697.3999999999999,68,María,Letelier,Chile,Sports Chain,91,CoreFit Resistance Bands v1,Equipment,CoreFit,36.9,18.0,SR-EQU-0091,161.0,2.8,558,Economy
+144,63,6,41,83.0,32.7,2024-12-19,shipped,E-commerce B2B,2714.1000000000004,63,Guadalupe,Avila,Argentina,Independent,41,CoreFit Track Jacket v1,Apparel,CoreFit,32.7,2.7,SR-APP-0041,283.0,2.9,298,Economy
+144,63,6,23,33.0,82.23,2024-12-19,shipped,E-commerce B2B,2713.59,63,Guadalupe,Avila,Argentina,Independent,23,SpeedMax Football Boots v3,Footwear,SpeedMax,82.23,5.6,SR-FOO-0023,173.0,2.6,577,Mid
+144,63,6,91,109.0,36.9,2024-12-19,shipped,E-commerce B2B,4022.1,63,Guadalupe,Avila,Argentina,Independent,91,CoreFit Resistance Bands v1,Equipment,CoreFit,36.9,18.0,SR-EQU-0091,161.0,2.8,558,Economy
+144,63,6,72,44.0,81.82,2024-12-19,shipped,E-commerce B2B,3600.08,63,Guadalupe,Avila,Argentina,Independent,72,UrbanSport Cap v2,Accessories,UrbanSport,81.82,12.2,SR-ACC-0072,139.0,3.6,39,Mid
+144,63,6,89,42.0,73.43,2024-12-19,shipped,E-commerce B2B,3084.0600000000004,63,Guadalupe,Avila,Argentina,Independent,89,SpeedMax Sport Socks v4,Accessories,SpeedMax,73.43,2.3,SR-ACC-0089,113.0,3.5,259,Mid
+144,63,6,114,1.0,23.85,2024-12-19,shipped,E-commerce B2B,23.85,63,Guadalupe,Avila,Argentina,Independent,114,SpeedMax Training Gloves v4,Equipment,SpeedMax,23.85,24.8,SR-EQU-0114,467.0,2.8,130,Economy
+145,5,2,78,108.0,63.56,2024-02-16,confirmed,E-commerce B2B,6864.4800000000005,5,Oswaldo,Valentín,México,Sports Chain,78,SpeedMax Headband v3,Accessories,SpeedMax,63.56,14.1,SR-ACC-0078,111.0,3.7,272,Mid
+145,5,2,41,33.0,32.7,2024-02-16,confirmed,E-commerce B2B,1079.1000000000001,5,Oswaldo,Valentín,México,Sports Chain,41,CoreFit Track Jacket v1,Apparel,CoreFit,32.7,2.7,SR-APP-0041,283.0,2.9,298,Economy
+146,10,2,45,26.0,84.08,2024-11-21,delivered,Distributor,2186.08,10,Javier,Castrillón,Colombia,Online Retailer,45,CoreFit Track Jacket v5,Apparel,CoreFit,84.08,3.7,SR-APP-0045,65.0,2.6,383,Mid
+146,10,2,41,16.0,32.7,2024-11-21,delivered,Distributor,523.2,10,Javier,Castrillón,Colombia,Online Retailer,41,CoreFit Track Jacket v1,Apparel,CoreFit,32.7,2.7,SR-APP-0041,283.0,2.9,298,Economy
+147,58,1,34,31.0,37.32,2024-02-12,shipped,Direct Sales,1156.92,58,Carmen,Lozano,Colombia,Online Retailer,34,UrbanSport Performance T-Shirt v4,Apparel,UrbanSport,37.32,24.0,SR-APP-0034,41.0,4.6,80,Economy
+148,93,1,7,54.0,203.78,2024-07-06,delivered,Distributor,11004.12,93,Antonella,Bustamante,Chile,Independent,7,SportRetail Pro Basketball Shoes v2,Footwear,SportRetail Pro,203.78,19.3,SR-FOO-0007,40.0,4.6,113,Premium
+149,49,3,70,111.0,41.16,2024-03-15,confirmed,Direct Sales,4568.759999999999,49,Victor,Guzman,Perú,Online Retailer,70,SpeedMax Water Bottle v5,Accessories,SpeedMax,41.16,19.2,SR-ACC-0070,484.0,4.2,793,Economy
+149,49,3,49,115.0,49.35,2024-03-15,confirmed,Direct Sales,5675.25,49,Victor,Guzman,Perú,Online Retailer,49,AthletX Compression Tights v4,Apparel,AthletX,49.35,19.7,SR-APP-0049,55.0,3.5,49,Economy
+149,49,3,13,102.0,169.64,2024-03-15,confirmed,Direct Sales,17303.28,49,Victor,Guzman,Perú,Online Retailer,13,AthletX Training Shoes v3,Footwear,AthletX,169.64,2.3,SR-FOO-0013,24.0,4.7,166,Mid
+150,38,1,41,38.0,32.7,2024-02-11,confirmed,Distributor,1242.6000000000001,38,Fernando,Cruz,México,Sports Chain,41,CoreFit Track Jacket v1,Apparel,CoreFit,32.7,2.7,SR-APP-0041,283.0,2.9,298,Economy
+151,21,6,10,83.0,244.64,2024-07-23,delivered,E-commerce B2B,20305.12,21,Eloisa,Venegas,México,Superstore,10,CoreFit Basketball Shoes v5,Footwear,CoreFit,244.64,19.4,SR-FOO-0010,117.0,4.6,333,Premium
+151,21,6,71,95.0,33.89,2024-07-23,delivered,E-commerce B2B,3219.55,21,Eloisa,Venegas,México,Superstore,71,CoreFit Cap v1,Accessories,CoreFit,33.89,9.7,SR-ACC-0071,456.0,4.9,439,Economy
+151,21,6,115,88.0,42.73,2024-07-23,delivered,E-commerce B2B,3760.24,21,Eloisa,Venegas,México,Superstore,115,PowerEdge Training Gloves v5,Equipment,PowerEdge,42.73,17.6,SR-EQU-0115,212.0,4.6,493,Economy
+151,21,6,12,118.0,222.62,2024-07-23,delivered,E-commerce B2B,26269.16,21,Eloisa,Venegas,México,Superstore,12,AthletX Training Shoes v2,Footwear,AthletX,222.62,13.5,SR-FOO-0012,382.0,4.0,607,Premium
+151,21,6,44,11.0,67.05,2024-07-23,delivered,E-commerce B2B,737.55,21,Eloisa,Venegas,México,Superstore,44,PowerEdge Track Jacket v4,Apparel,PowerEdge,67.05,0.2,SR-APP-0044,38.0,4.9,717,Mid
+151,21,6,77,31.0,13.22,2024-07-23,delivered,E-commerce B2B,409.82,21,Eloisa,Venegas,México,Superstore,77,PowerEdge Headband v2,Accessories,PowerEdge,13.22,0.8,SR-ACC-0077,126.0,3.0,30,Economy
+152,70,3,85,35.0,57.4,2024-01-12,confirmed,Direct Sales,2009.0,70,Lorena,Tovar,México,Online Retailer,85,PowerEdge Gym Bag v5,Accessories,PowerEdge,57.4,8.1,SR-ACC-0085,125.0,4.6,98,Mid
+152,70,3,37,55.0,34.4,2024-01-12,confirmed,Direct Sales,1892.0,70,Lorena,Tovar,México,Online Retailer,37,SpeedMax Training Shorts v2,Apparel,SpeedMax,34.4,16.1,SR-APP-0037,234.0,3.84,779,Economy
+152,70,3,39,112.0,116.72,2024-01-12,confirmed,Direct Sales,13072.64,70,Lorena,Tovar,México,Online Retailer,39,SportRetail Pro Training Shorts v4,Apparel,SportRetail Pro,116.72,9.2,SR-APP-0039,80.0,3.6,566,Mid
+153,38,6,81,31.0,29.43,2024-11-18,shipped,Distributor,912.33,38,Fernando,Cruz,México,Sports Chain,81,PowerEdge Gym Bag v1,Accessories,PowerEdge,29.43,17.4,SR-ACC-0081,154.0,4.6,624,Economy
+153,38,6,77,42.0,13.22,2024-11-18,shipped,Distributor,555.24,38,Fernando,Cruz,México,Sports Chain,77,PowerEdge Headband v2,Accessories,PowerEdge,13.22,0.8,SR-ACC-0077,126.0,3.0,30,Economy
+153,38,6,62,65.0,46.43,2024-11-18,shipped,Distributor,3017.95,38,Fernando,Cruz,México,Sports Chain,62,SportRetail Pro Sport Backpack v2,Accessories,SportRetail Pro,46.43,22.2,SR-ACC-0062,294.0,3.0,723,Economy
+153,38,6,26,44.0,236.69,2024-11-18,shipped,Distributor,10414.36,38,Fernando,Cruz,México,Sports Chain,26,SpeedMax Tennis Shoes v1,Footwear,SpeedMax,236.69,4.8,SR-FOO-0026,49.0,4.1,372,Premium
+153,38,6,13,65.0,169.64,2024-11-18,shipped,Distributor,11026.599999999999,38,Fernando,Cruz,México,Sports Chain,13,AthletX Training Shoes v3,Footwear,AthletX,169.64,2.3,SR-FOO-0013,24.0,4.7,166,Mid
+153,38,6,4,89.0,212.08,2024-11-18,shipped,Distributor,18875.120000000003,38,Fernando,Cruz,México,Sports Chain,4,AthletX Running Shoes v4,Footwear,AthletX,212.08,8.5,SR-FOO-0004,79.0,3.0,791,Premium
+154,49,3,24,38.0,214.26,2024-03-25,delivered,Direct Sales,8141.879999999999,49,Victor,Guzman,Perú,Online Retailer,24,SportRetail Pro Football Boots v4,Footwear,SportRetail Pro,214.26,1.5,SR-FOO-0024,34.0,4.8,348,Premium
+154,49,3,58,38.0,87.71,2024-03-25,delivered,Direct Sales,3332.9799999999996,49,Victor,Guzman,Perú,Online Retailer,58,AthletX Sports Bra v3,Apparel,AthletX,87.71,7.5,SR-APP-0058,280.0,4.6,321,Mid
+154,49,3,6,39.0,72.73,2024-03-25,delivered,Direct Sales,2836.4700000000003,49,Victor,Guzman,Perú,Online Retailer,6,SpeedMax Basketball Shoes v1,Footwear,SpeedMax,72.73,7.3,SR-FOO-0006,321.0,4.0,380,Mid
+155,11,6,45,34.0,84.08,2024-02-13,cancelled,E-commerce B2B,2858.72,11,Flavio,Ramos,Perú,Online Retailer,45,CoreFit Track Jacket v5,Apparel,CoreFit,84.08,3.7,SR-APP-0045,65.0,2.6,383,Mid
+155,11,6,104,112.0,102.51,2024-02-13,cancelled,E-commerce B2B,11481.12,11,Flavio,Ramos,Perú,Online Retailer,104,UrbanSport Yoga Mat v4,Equipment,UrbanSport,102.51,11.0,SR-EQU-0104,239.0,4.2,726,Mid
+155,11,6,70,71.0,41.16,2024-02-13,cancelled,E-commerce B2B,2922.3599999999997,11,Flavio,Ramos,Perú,Online Retailer,70,SpeedMax Water Bottle v5,Accessories,SpeedMax,41.16,19.2,SR-ACC-0070,484.0,4.2,793,Economy
+155,11,6,53,73.0,31.92,2024-02-13,cancelled,E-commerce B2B,2330.1600000000003,11,Flavio,Ramos,Perú,Online Retailer,53,SportRetail Pro Football Jersey v3,Apparel,SportRetail Pro,31.92,10.9,SR-APP-0053,373.0,4.5,456,Economy
+155,11,6,97,65.0,105.17,2024-02-13,cancelled,E-commerce B2B,6836.05,11,Flavio,Ramos,Perú,Online Retailer,97,UrbanSport Jump Rope v2,Equipment,UrbanSport,105.17,2.1,SR-EQU-0097,127.0,2.8,792,Mid
+155,11,6,76,35.0,76.79,2024-02-13,cancelled,E-commerce B2B,2687.65,11,Flavio,Ramos,Perú,Online Retailer,76,CoreFit Headband v1,Accessories,CoreFit,76.79,11.8,SR-ACC-0076,383.0,3.8,368,Mid
+156,5,5,74,84.0,55.15,2024-11-14,shipped,E-commerce B2B,4632.599999999999,5,Oswaldo,Valentín,México,Sports Chain,74,UrbanSport Cap v4,Accessories,UrbanSport,55.15,0.7,SR-ACC-0074,329.0,3.6,482,Mid
+156,5,5,116,101.0,33.11,2024-11-14,shipped,E-commerce B2B,3344.11,5,Oswaldo,Valentín,México,Sports Chain,116,SpeedMax Agility Ladder v1,Equipment,SpeedMax,33.11,15.0,SR-EQU-0116,382.0,4.7,81,Economy
+156,5,5,67,26.0,77.19,2024-11-14,shipped,E-commerce B2B,2006.94,5,Oswaldo,Valentín,México,Sports Chain,67,AthletX Water Bottle v2,Accessories,AthletX,77.19,6.9,SR-ACC-0067,398.0,3.8,651,Mid
+156,5,5,103,108.0,29.15,2024-11-14,shipped,E-commerce B2B,3148.2,5,Oswaldo,Valentín,México,Sports Chain,103,PowerEdge Yoga Mat v3,Equipment,PowerEdge,29.15,6.6,SR-EQU-0103,72.0,2.7,179,Economy
+156,5,5,87,10.0,37.23,2024-11-14,shipped,E-commerce B2B,372.29999999999995,5,Oswaldo,Valentín,México,Sports Chain,87,CoreFit Sport Socks v2,Accessories,CoreFit,37.23,22.0,SR-ACC-0087,1.0,4.7,579,Economy
+157,19,5,34,108.0,37.32,2024-12-20,delivered,Distributor,4030.56,19,Custodia,Lara,Perú,Independent,34,UrbanSport Performance T-Shirt v4,Apparel,UrbanSport,37.32,24.0,SR-APP-0034,41.0,4.6,80,Economy
+157,19,5,41,54.0,32.7,2024-12-20,delivered,Distributor,1765.8000000000002,19,Custodia,Lara,Perú,Independent,41,CoreFit Track Jacket v1,Apparel,CoreFit,32.7,2.7,SR-APP-0041,283.0,2.9,298,Economy
+157,19,5,117,75.0,47.29,2024-12-20,delivered,Distributor,3546.75,19,Custodia,Lara,Perú,Independent,117,SpeedMax Agility Ladder v2,Equipment,SpeedMax,47.29,19.7,SR-EQU-0117,136.0,4.6,299,Economy
+157,19,5,94,40.0,107.56,2024-12-20,delivered,Distributor,4302.4,19,Custodia,Lara,Perú,Independent,94,SportRetail Pro Resistance Bands v4,Equipment,SportRetail Pro,107.56,13.8,SR-EQU-0094,357.0,4.9,663,Mid
+157,19,5,118,1.0,109.9,2024-12-20,delivered,Distributor,109.9,19,Custodia,Lara,Perú,Independent,118,UrbanSport Agility Ladder v3,Equipment,UrbanSport,109.9,12.2,SR-EQU-0118,76.0,3.6,505,Mid
+158,15,4,20,79.0,74.27,2024-09-12,delivered,Distributor,5867.33,15,María Luisa,Luna,México,Sports Chain,20,SportRetail Pro Slides v5,Footwear,SportRetail Pro,74.27,12.1,SR-FOO-0020,35.0,4.9,555,Mid
+158,15,4,19,17.0,264.05,2024-09-12,delivered,Distributor,4488.85,15,María Luisa,Luna,México,Sports Chain,19,SportRetail Pro Slides v4,Footwear,SportRetail Pro,264.05,22.0,SR-FOO-0019,425.0,4.5,255,Premium
+158,15,4,73,77.0,67.93,2024-09-12,delivered,Distributor,5230.610000000001,15,María Luisa,Luna,México,Sports Chain,73,SpeedMax Cap v3,Accessories,SpeedMax,67.93,21.0,SR-ACC-0073,470.0,2.8,647,Mid
+158,15,4,76,105.0,76.79,2024-09-12,delivered,Distributor,8062.950000000001,15,María Luisa,Luna,México,Sports Chain,76,CoreFit Headband v1,Accessories,CoreFit,76.79,11.8,SR-ACC-0076,383.0,3.8,368,Mid
+159,50,6,63,40.0,62.48,2024-05-12,confirmed,Distributor,2499.2,50,Gilberto,Vallejo,México,Independent,63,AthletX Sport Backpack v3,Accessories,AthletX,62.48,0.1,SR-ACC-0063,384.0,4.7,119,Mid
+159,50,6,74,84.0,55.15,2024-05-12,confirmed,Distributor,4632.599999999999,50,Gilberto,Vallejo,México,Independent,74,UrbanSport Cap v4,Accessories,UrbanSport,55.15,0.7,SR-ACC-0074,329.0,3.6,482,Mid
+159,50,6,78,93.0,63.56,2024-05-12,confirmed,Distributor,5911.08,50,Gilberto,Vallejo,México,Independent,78,SpeedMax Headband v3,Accessories,SpeedMax,63.56,14.1,SR-ACC-0078,111.0,3.7,272,Mid
+159,50,6,61,55.0,63.82,2024-05-12,confirmed,Distributor,3510.1,50,Gilberto,Vallejo,México,Independent,61,AthletX Sport Backpack v1,Accessories,AthletX,63.82,5.6,SR-ACC-0061,101.0,2.9,57,Mid
+159,50,6,5,47.0,135.77,2024-05-12,confirmed,Distributor,6381.1900000000005,50,Gilberto,Vallejo,México,Independent,5,SportRetail Pro Running Shoes v5,Footwear,SportRetail Pro,135.77,8.6,SR-FOO-0005,135.0,4.5,757,Mid
+159,50,6,23,11.0,82.23,2024-05-12,confirmed,Distributor,904.5300000000001,50,Gilberto,Vallejo,México,Independent,23,SpeedMax Football Boots v3,Footwear,SpeedMax,82.23,5.6,SR-FOO-0023,173.0,2.6,577,Mid
+160,40,3,108,94.0,56.41,2024-08-25,delivered,Distributor,5302.54,40,Luis,Flórez,Colombia,Department Store,108,UrbanSport Foam Roller v3,Equipment,UrbanSport,56.41,20.4,SR-EQU-0108,496.0,2.7,366,Mid
+160,40,3,63,116.0,62.48,2024-08-25,delivered,Distributor,7247.679999999999,40,Luis,Flórez,Colombia,Department Store,63,AthletX Sport Backpack v3,Accessories,AthletX,62.48,0.1,SR-ACC-0063,384.0,4.7,119,Mid
+160,40,3,110,43.0,18.49,2024-08-25,delivered,Distributor,795.0699999999999,40,Luis,Flórez,Colombia,Department Store,110,UrbanSport Foam Roller v5,Equipment,UrbanSport,18.49,2.2,SR-EQU-0110,129.0,3.3,423,Economy
+161,94,4,78,61.0,63.56,2024-01-17,delivered,Direct Sales,3877.1600000000003,94,María José,Cerdá,Perú,Online Retailer,78,SpeedMax Headband v3,Accessories,SpeedMax,63.56,14.1,SR-ACC-0078,111.0,3.7,272,Mid
+161,94,4,83,110.0,75.79,2024-01-17,delivered,Direct Sales,8336.900000000001,94,María José,Cerdá,Perú,Online Retailer,83,SpeedMax Gym Bag v3,Accessories,SpeedMax,75.79,2.6,SR-ACC-0083,491.0,3.4,480,Mid
+161,94,4,12,67.0,222.62,2024-01-17,delivered,Direct Sales,14915.54,94,María José,Cerdá,Perú,Online Retailer,12,AthletX Training Shoes v2,Footwear,AthletX,222.62,13.5,SR-FOO-0012,382.0,4.0,607,Premium
+161,94,4,25,116.0,164.22,2024-01-17,delivered,Direct Sales,19049.52,94,María José,Cerdá,Perú,Online Retailer,25,PowerEdge Football Boots v5,Footwear,PowerEdge,164.22,13.5,SR-FOO-0025,370.0,4.8,594,Mid
+162,40,6,65,117.0,52.49,2024-05-12,delivered,E-commerce B2B,6141.33,40,Luis,Flórez,Colombia,Department Store,65,PowerEdge Sport Backpack v5,Accessories,PowerEdge,52.49,14.0,SR-ACC-0065,162.0,4.9,463,Mid
+162,40,6,52,27.0,56.43,2024-05-12,delivered,E-commerce B2B,1523.61,40,Luis,Flórez,Colombia,Department Store,52,UrbanSport Football Jersey v2,Apparel,UrbanSport,56.43,0.7,SR-APP-0052,449.0,4.9,192,Mid
+162,40,6,18,111.0,226.56,2024-05-12,delivered,E-commerce B2B,25148.16,40,Luis,Flórez,Colombia,Department Store,18,CoreFit Slides v3,Footwear,CoreFit,226.56,13.5,SR-FOO-0018,398.0,4.8,10,Premium
+162,40,6,100,12.0,22.71,2024-05-12,delivered,E-commerce B2B,272.52,40,Luis,Flórez,Colombia,Department Store,100,PowerEdge Jump Rope v5,Equipment,PowerEdge,22.71,6.0,SR-EQU-0100,282.0,2.7,12,Economy
+162,40,6,109,63.0,96.48,2024-05-12,delivered,E-commerce B2B,6078.240000000001,40,Luis,Flórez,Colombia,Department Store,109,SportRetail Pro Foam Roller v4,Equipment,SportRetail Pro,96.48,8.2,SR-EQU-0109,355.0,3.7,688,Mid
+162,40,6,68,51.0,32.86,2024-05-12,delivered,E-commerce B2B,1675.86,40,Luis,Flórez,Colombia,Department Store,68,PowerEdge Water Bottle v3,Accessories,PowerEdge,32.86,6.8,SR-ACC-0068,163.0,4.7,92,Economy
+163,51,6,119,67.0,50.83,2024-02-10,confirmed,Direct Sales,3405.6099999999997,51,Luz,Villamizar,Colombia,Online Retailer,119,UrbanSport Agility Ladder v4,Equipment,UrbanSport,50.83,23.3,SR-EQU-0119,445.0,3.0,724,Mid
+163,51,6,16,27.0,152.82,2024-02-10,confirmed,Direct Sales,4126.139999999999,51,Luz,Villamizar,Colombia,Online Retailer,16,CoreFit Slides v1,Footwear,CoreFit,152.82,11.3,SR-FOO-0016,488.0,4.3,746,Mid
+163,51,6,88,65.0,29.31,2024-02-10,confirmed,Direct Sales,1905.1499999999999,51,Luz,Villamizar,Colombia,Online Retailer,88,SportRetail Pro Sport Socks v3,Accessories,SportRetail Pro,29.31,10.2,SR-ACC-0088,284.0,4.4,717,Economy
+163,51,6,4,49.0,212.08,2024-02-10,confirmed,Direct Sales,10391.92,51,Luz,Villamizar,Colombia,Online Retailer,4,AthletX Running Shoes v4,Footwear,AthletX,212.08,8.5,SR-FOO-0004,79.0,3.0,791,Premium
+163,51,6,31,112.0,38.11,2024-02-10,confirmed,Direct Sales,4268.32,51,Luz,Villamizar,Colombia,Online Retailer,31,SportRetail Pro Performance T-Shirt v1,Apparel,SportRetail Pro,38.11,0.1,SR-APP-0031,199.0,3.2,475,Economy
+163,51,6,48,100.0,22.73,2024-02-10,confirmed,Direct Sales,2273.0,51,Luz,Villamizar,Colombia,Online Retailer,48,SpeedMax Compression Tights v3,Apparel,SpeedMax,22.73,18.4,SR-APP-0048,170.0,4.5,431,Economy
+164,21,5,100,33.0,22.71,2024-03-21,confirmed,Direct Sales,749.4300000000001,21,Eloisa,Venegas,México,Superstore,100,PowerEdge Jump Rope v5,Equipment,PowerEdge,22.71,6.0,SR-EQU-0100,282.0,2.7,12,Economy
+164,21,5,28,39.0,110.95,2024-03-21,confirmed,Direct Sales,4327.05,21,Eloisa,Venegas,México,Superstore,28,SportRetail Pro Tennis Shoes v3,Footwear,SportRetail Pro,110.95,4.8,SR-FOO-0028,229.0,2.9,197,Mid
+164,21,5,110,70.0,18.49,2024-03-21,confirmed,Direct Sales,1294.3,21,Eloisa,Venegas,México,Superstore,110,UrbanSport Foam Roller v5,Equipment,UrbanSport,18.49,2.2,SR-EQU-0110,129.0,3.3,423,Economy
+164,21,5,29,104.0,154.7,2024-03-21,confirmed,Direct Sales,16088.8,21,Eloisa,Venegas,México,Superstore,29,SportRetail Pro Tennis Shoes v4,Footwear,SportRetail Pro,154.7,21.5,SR-FOO-0029,281.0,2.7,677,Mid
+164,21,5,83,1.0,75.79,2024-03-21,confirmed,Direct Sales,75.79,21,Eloisa,Venegas,México,Superstore,83,SpeedMax Gym Bag v3,Accessories,SpeedMax,75.79,2.6,SR-ACC-0083,491.0,3.4,480,Mid
+165,29,3,78,96.0,63.56,2024-06-15,shipped,Distributor,6101.76,29,Maria Paz,Martin,Argentina,Superstore,78,SpeedMax Headband v3,Accessories,SpeedMax,63.56,14.1,SR-ACC-0078,111.0,3.7,272,Mid
+165,29,3,104,87.0,102.51,2024-06-15,shipped,Distributor,8918.37,29,Maria Paz,Martin,Argentina,Superstore,104,UrbanSport Yoga Mat v4,Equipment,UrbanSport,102.51,11.0,SR-EQU-0104,239.0,4.2,726,Mid
+165,29,3,40,119.0,78.18,2024-06-15,shipped,Distributor,9303.42,29,Maria Paz,Martin,Argentina,Superstore,40,PowerEdge Training Shorts v5,Apparel,PowerEdge,78.18,16.7,SR-APP-0040,283.0,3.2,689,Mid
+166,39,6,67,5.0,77.19,2024-06-09,delivered,Distributor,385.95,39,Lucas,Jaramillo,México,Superstore,67,AthletX Water Bottle v2,Accessories,AthletX,77.19,6.9,SR-ACC-0067,398.0,3.8,651,Mid
+166,39,6,106,89.0,36.75,2024-06-09,delivered,Distributor,3270.75,39,Lucas,Jaramillo,México,Superstore,106,SportRetail Pro Foam Roller v1,Equipment,SportRetail Pro,36.75,16.9,SR-EQU-0106,440.0,3.9,31,Economy
+166,39,6,80,112.0,56.06,2024-06-09,delivered,Distributor,6278.72,39,Lucas,Jaramillo,México,Superstore,80,CoreFit Headband v5,Accessories,CoreFit,56.06,22.7,SR-ACC-0080,192.0,3.5,742,Mid
+166,39,6,51,87.0,115.08,2024-06-09,delivered,Distributor,10011.96,39,Lucas,Jaramillo,México,Superstore,51,CoreFit Football Jersey v1,Apparel,CoreFit,115.08,24.2,SR-APP-0051,142.0,3.4,531,Mid
+166,39,6,75,41.0,26.93,2024-06-09,delivered,Distributor,1104.1299999999999,39,Lucas,Jaramillo,México,Superstore,75,CoreFit Cap v5,Accessories,CoreFit,26.93,8.2,SR-ACC-0075,389.0,4.7,294,Economy
+166,39,6,14,18.0,189.19,2024-06-09,delivered,Distributor,3405.42,39,Lucas,Jaramillo,México,Superstore,14,SpeedMax Training Shoes v4,Footwear,SpeedMax,189.19,9.6,SR-FOO-0014,305.0,5.0,551,Mid
+167,34,6,92,71.0,35.56,2024-08-10,shipped,Distributor,2524.76,34,Delia,Zelaya,México,Sports Chain,92,AthletX Resistance Bands v2,Equipment,AthletX,35.56,12.1,SR-EQU-0092,370.0,4.0,788,Economy
+167,34,6,115,120.0,42.73,2024-08-10,shipped,Distributor,5127.599999999999,34,Delia,Zelaya,México,Sports Chain,115,PowerEdge Training Gloves v5,Equipment,PowerEdge,42.73,17.6,SR-EQU-0115,212.0,4.6,493,Economy
+167,34,6,84,114.0,51.74,2024-08-10,shipped,Distributor,5898.360000000001,34,Delia,Zelaya,México,Sports Chain,84,PowerEdge Gym Bag v4,Accessories,PowerEdge,51.74,16.3,SR-ACC-0084,315.0,4.5,561,Mid
+167,34,6,39,81.0,116.72,2024-08-10,shipped,Distributor,9454.32,34,Delia,Zelaya,México,Sports Chain,39,SportRetail Pro Training Shorts v4,Apparel,SportRetail Pro,116.72,9.2,SR-APP-0039,80.0,3.6,566,Mid
+167,34,6,25,45.0,164.22,2024-08-10,shipped,Distributor,7389.9,34,Delia,Zelaya,México,Sports Chain,25,PowerEdge Football Boots v5,Footwear,PowerEdge,164.22,13.5,SR-FOO-0025,370.0,4.8,594,Mid
+167,34,6,20,97.0,74.27,2024-08-10,shipped,Distributor,7204.19,34,Delia,Zelaya,México,Sports Chain,20,SportRetail Pro Slides v5,Footwear,SportRetail Pro,74.27,12.1,SR-FOO-0020,35.0,4.9,555,Mid
+168,52,4,95,78.0,69.54,2024-11-12,delivered,Direct Sales,5424.120000000001,52,Cándido,Trujillo,Perú,Department Store,95,SportRetail Pro Resistance Bands v5,Equipment,SportRetail Pro,69.54,11.7,SR-EQU-0095,225.0,3.4,62,Mid
+168,52,4,5,48.0,135.77,2024-11-12,delivered,Direct Sales,6516.960000000001,52,Cándido,Trujillo,Perú,Department Store,5,SportRetail Pro Running Shoes v5,Footwear,SportRetail Pro,135.77,8.6,SR-FOO-0005,135.0,4.5,757,Mid
+168,52,4,75,33.0,26.93,2024-11-12,delivered,Direct Sales,888.6899999999999,52,Cándido,Trujillo,Perú,Department Store,75,CoreFit Cap v5,Accessories,CoreFit,26.93,8.2,SR-ACC-0075,389.0,4.7,294,Economy
+168,52,4,91,86.0,36.9,2024-11-12,delivered,Direct Sales,3173.4,52,Cándido,Trujillo,Perú,Department Store,91,CoreFit Resistance Bands v1,Equipment,CoreFit,36.9,18.0,SR-EQU-0091,161.0,2.8,558,Economy
+169,85,5,24,99.0,214.26,2024-04-24,delivered,Distributor,21211.739999999998,85,Lucía,Barrios,Colombia,Online Retailer,24,SportRetail Pro Football Boots v4,Footwear,SportRetail Pro,214.26,1.5,SR-FOO-0024,34.0,4.8,348,Premium
+169,85,5,38,108.0,129.83,2024-04-24,delivered,Distributor,14021.640000000001,85,Lucía,Barrios,Colombia,Online Retailer,38,UrbanSport Training Shorts v3,Apparel,UrbanSport,129.83,24.9,SR-APP-0038,37.0,3.8,528,Mid
+169,85,5,13,28.0,169.64,2024-04-24,delivered,Distributor,4749.92,85,Lucía,Barrios,Colombia,Online Retailer,13,AthletX Training Shoes v3,Footwear,AthletX,169.64,2.3,SR-FOO-0013,24.0,4.7,166,Mid
+169,85,5,61,120.0,63.82,2024-04-24,delivered,Distributor,7658.4,85,Lucía,Barrios,Colombia,Online Retailer,61,AthletX Sport Backpack v1,Accessories,AthletX,63.82,5.6,SR-ACC-0061,101.0,2.9,57,Mid
+169,85,5,17,16.0,169.23,2024-04-24,delivered,Distributor,2707.68,85,Lucía,Barrios,Colombia,Online Retailer,17,AthletX Slides v2,Footwear,AthletX,169.23,2.7,SR-FOO-0017,320.0,3.2,664,Mid
+170,43,3,34,64.0,37.32,2024-10-03,delivered,Direct Sales,2388.48,43,Arturo,Rodríguez,Chile,Sports Chain,34,UrbanSport Performance T-Shirt v4,Apparel,UrbanSport,37.32,24.0,SR-APP-0034,41.0,4.6,80,Economy
+170,43,3,75,65.0,26.93,2024-10-03,delivered,Direct Sales,1750.45,43,Arturo,Rodríguez,Chile,Sports Chain,75,CoreFit Cap v5,Accessories,CoreFit,26.93,8.2,SR-ACC-0075,389.0,4.7,294,Economy
+170,43,3,38,86.0,129.83,2024-10-03,delivered,Direct Sales,11165.380000000001,43,Arturo,Rodríguez,Chile,Sports Chain,38,UrbanSport Training Shorts v3,Apparel,UrbanSport,129.83,24.9,SR-APP-0038,37.0,3.8,528,Mid
+171,65,1,112,92.0,56.99,2024-05-14,confirmed,Direct Sales,5243.08,65,Josefina,Duarte,Argentina,Department Store,112,PowerEdge Training Gloves v2,Equipment,PowerEdge,56.99,1.3,SR-EQU-0112,136.0,3.9,304,Mid
+172,18,2,44,77.0,67.05,2024-12-06,delivered,Distributor,5162.849999999999,18,Delfina,Maldonado,Argentina,Sports Chain,44,PowerEdge Track Jacket v4,Apparel,PowerEdge,67.05,0.2,SR-APP-0044,38.0,4.9,717,Mid
+172,18,2,53,63.0,31.92,2024-12-06,delivered,Distributor,2010.96,18,Delfina,Maldonado,Argentina,Sports Chain,53,SportRetail Pro Football Jersey v3,Apparel,SportRetail Pro,31.92,10.9,SR-APP-0053,373.0,4.5,456,Economy
+173,43,6,23,40.0,82.23,2024-07-14,cancelled,Distributor,3289.2000000000003,43,Arturo,Rodríguez,Chile,Sports Chain,23,SpeedMax Football Boots v3,Footwear,SpeedMax,82.23,5.6,SR-FOO-0023,173.0,2.6,577,Mid
+173,43,6,41,104.0,32.7,2024-07-14,cancelled,Distributor,3400.8,43,Arturo,Rodríguez,Chile,Sports Chain,41,CoreFit Track Jacket v1,Apparel,CoreFit,32.7,2.7,SR-APP-0041,283.0,2.9,298,Economy
+173,43,6,82,102.0,72.61,2024-07-14,cancelled,Distributor,7406.22,43,Arturo,Rodríguez,Chile,Sports Chain,82,UrbanSport Gym Bag v2,Accessories,UrbanSport,72.61,8.7,SR-ACC-0082,219.0,4.2,80,Mid
+173,43,6,8,105.0,91.6,2024-07-14,cancelled,Distributor,9618.0,43,Arturo,Rodríguez,Chile,Sports Chain,8,CoreFit Basketball Shoes v3,Footwear,CoreFit,91.6,8.9,SR-FOO-0008,343.0,3.2,709,Mid
+173,43,6,1,16.0,80.05,2024-07-14,cancelled,Distributor,1280.8,43,Arturo,Rodríguez,Chile,Sports Chain,1,PowerEdge Running Shoes v1,Footwear,PowerEdge,80.05,18.5,SR-FOO-0001,125.0,3.1,764,Mid
+173,43,6,58,60.0,87.71,2024-07-14,cancelled,Distributor,5262.599999999999,43,Arturo,Rodríguez,Chile,Sports Chain,58,AthletX Sports Bra v3,Apparel,AthletX,87.71,7.5,SR-APP-0058,280.0,4.6,321,Mid
+174,1,1,69,30.0,22.22,2024-01-11,delivered,E-commerce B2B,666.5999999999999,1,Valentino,Gomez,Argentina,Sports Chain,69,PowerEdge Water Bottle v4,Accessories,PowerEdge,22.22,5.3,SR-ACC-0069,212.0,3.5,565,Economy
+175,25,1,87,5.0,37.23,2024-04-08,delivered,Distributor,186.14999999999998,25,Agostina,Ruiz,Argentina,Independent,87,CoreFit Sport Socks v2,Accessories,CoreFit,37.23,22.0,SR-ACC-0087,1.0,4.7,579,Economy
+176,40,2,14,69.0,189.19,2024-01-10,cancelled,Distributor,13054.11,40,Luis,Flórez,Colombia,Department Store,14,SpeedMax Training Shoes v4,Footwear,SpeedMax,189.19,9.6,SR-FOO-0014,305.0,5.0,551,Mid
+176,40,2,50,26.0,58.46,2024-01-10,cancelled,Distributor,1519.96,40,Luis,Flórez,Colombia,Department Store,50,SpeedMax Compression Tights v5,Apparel,SpeedMax,58.46,20.5,SR-APP-0050,446.0,3.1,34,Mid
+177,94,5,77,92.0,13.22,2024-04-08,delivered,Direct Sales,1216.24,94,María José,Cerdá,Perú,Online Retailer,77,PowerEdge Headband v2,Accessories,PowerEdge,13.22,0.8,SR-ACC-0077,126.0,3.0,30,Economy
+177,94,5,68,48.0,32.86,2024-04-08,delivered,Direct Sales,1577.28,94,María José,Cerdá,Perú,Online Retailer,68,PowerEdge Water Bottle v3,Accessories,PowerEdge,32.86,6.8,SR-ACC-0068,163.0,4.7,92,Economy
+177,94,5,44,67.0,67.05,2024-04-08,delivered,Direct Sales,4492.349999999999,94,María José,Cerdá,Perú,Online Retailer,44,PowerEdge Track Jacket v4,Apparel,PowerEdge,67.05,0.2,SR-APP-0044,38.0,4.9,717,Mid
+177,94,5,56,29.0,88.55,2024-04-08,delivered,Direct Sales,2567.95,94,María José,Cerdá,Perú,Online Retailer,56,CoreFit Sports Bra v1,Apparel,CoreFit,88.55,16.6,SR-APP-0056,63.0,4.3,317,Mid
+177,94,5,114,108.0,23.85,2024-04-08,delivered,Direct Sales,2575.8,94,María José,Cerdá,Perú,Online Retailer,114,SpeedMax Training Gloves v4,Equipment,SpeedMax,23.85,24.8,SR-EQU-0114,467.0,2.8,130,Economy
+178,28,6,3,96.0,216.1,2024-01-02,delivered,Distributor,20745.6,28,Olga,Benavides,Colombia,Sports Chain,3,AthletX Running Shoes v3,Footwear,AthletX,216.1,17.5,SR-FOO-0003,214.0,3.1,613,Premium
+178,28,6,76,9.0,76.79,2024-01-02,delivered,Distributor,691.11,28,Olga,Benavides,Colombia,Sports Chain,76,CoreFit Headband v1,Accessories,CoreFit,76.79,11.8,SR-ACC-0076,383.0,3.8,368,Mid
+178,28,6,65,86.0,52.49,2024-01-02,delivered,Distributor,4514.14,28,Olga,Benavides,Colombia,Sports Chain,65,PowerEdge Sport Backpack v5,Accessories,PowerEdge,52.49,14.0,SR-ACC-0065,162.0,4.9,463,Mid
+178,28,6,22,73.0,210.22,2024-01-02,delivered,Distributor,15346.06,28,Olga,Benavides,Colombia,Sports Chain,22,PowerEdge Football Boots v2,Footwear,PowerEdge,210.22,17.8,SR-FOO-0022,204.0,5.0,675,Premium
+178,28,6,16,81.0,152.82,2024-01-02,delivered,Distributor,12378.42,28,Olga,Benavides,Colombia,Sports Chain,16,CoreFit Slides v1,Footwear,CoreFit,152.82,11.3,SR-FOO-0016,488.0,4.3,746,Mid
+178,28,6,47,89.0,127.12,2024-01-02,delivered,Distributor,11313.68,28,Olga,Benavides,Colombia,Sports Chain,47,SpeedMax Compression Tights v2,Apparel,SpeedMax,127.12,18.7,SR-APP-0047,473.0,4.8,176,Mid
+179,57,4,16,94.0,152.82,2024-09-09,delivered,E-commerce B2B,14365.08,57,Esparta,Pedroza,México,Superstore,16,CoreFit Slides v1,Footwear,CoreFit,152.82,11.3,SR-FOO-0016,488.0,4.3,746,Mid
+179,57,4,71,93.0,33.89,2024-09-09,delivered,E-commerce B2B,3151.77,57,Esparta,Pedroza,México,Superstore,71,CoreFit Cap v1,Accessories,CoreFit,33.89,9.7,SR-ACC-0071,456.0,4.9,439,Economy
+179,57,4,33,6.0,100.93,2024-09-09,delivered,E-commerce B2B,605.58,57,Esparta,Pedroza,México,Superstore,33,UrbanSport Performance T-Shirt v3,Apparel,UrbanSport,100.93,1.5,SR-APP-0033,160.0,2.6,608,Mid
+179,57,4,61,89.0,63.82,2024-09-09,delivered,E-commerce B2B,5679.9800000000005,57,Esparta,Pedroza,México,Superstore,61,AthletX Sport Backpack v1,Accessories,AthletX,63.82,5.6,SR-ACC-0061,101.0,2.9,57,Mid
+180,18,4,107,97.0,69.74,2024-05-27,delivered,Direct Sales,6764.78,18,Delfina,Maldonado,Argentina,Sports Chain,107,CoreFit Foam Roller v2,Equipment,CoreFit,69.74,19.1,SR-EQU-0107,89.0,3.7,677,Mid
+180,18,4,116,41.0,33.11,2024-05-27,delivered,Direct Sales,1357.51,18,Delfina,Maldonado,Argentina,Sports Chain,116,SpeedMax Agility Ladder v1,Equipment,SpeedMax,33.11,15.0,SR-EQU-0116,382.0,4.7,81,Economy
+180,18,4,14,18.0,189.19,2024-05-27,delivered,Direct Sales,3405.42,18,Delfina,Maldonado,Argentina,Sports Chain,14,SpeedMax Training Shoes v4,Footwear,SpeedMax,189.19,9.6,SR-FOO-0014,305.0,5.0,551,Mid
+180,18,4,66,82.0,44.14,2024-05-27,delivered,Direct Sales,3619.48,18,Delfina,Maldonado,Argentina,Sports Chain,66,UrbanSport Water Bottle v1,Accessories,UrbanSport,44.14,22.7,SR-ACC-0066,228.0,4.7,771,Economy
+181,46,6,53,31.0,31.92,2024-02-25,delivered,E-commerce B2B,989.5200000000001,46,Eligio,Paz,Perú,Superstore,53,SportRetail Pro Football Jersey v3,Apparel,SportRetail Pro,31.92,10.9,SR-APP-0053,373.0,4.5,456,Economy
+181,46,6,38,66.0,129.83,2024-02-25,delivered,E-commerce B2B,8568.78,46,Eligio,Paz,Perú,Superstore,38,UrbanSport Training Shorts v3,Apparel,UrbanSport,129.83,24.9,SR-APP-0038,37.0,3.8,528,Mid
+181,46,6,21,1.0,268.04,2024-02-25,delivered,E-commerce B2B,268.04,46,Eligio,Paz,Perú,Superstore,21,SpeedMax Football Boots v1,Footwear,SpeedMax,268.04,4.1,SR-FOO-0021,270.0,4.7,443,Premium
+181,46,6,6,16.0,72.73,2024-02-25,delivered,E-commerce B2B,1163.68,46,Eligio,Paz,Perú,Superstore,6,SpeedMax Basketball Shoes v1,Footwear,SpeedMax,72.73,7.3,SR-FOO-0006,321.0,4.0,380,Mid
+181,46,6,71,111.0,33.89,2024-02-25,delivered,E-commerce B2B,3761.79,46,Eligio,Paz,Perú,Superstore,71,CoreFit Cap v1,Accessories,CoreFit,33.89,9.7,SR-ACC-0071,456.0,4.9,439,Economy
+181,46,6,64,68.0,51.44,2024-02-25,delivered,E-commerce B2B,3497.92,46,Eligio,Paz,Perú,Superstore,64,PowerEdge Sport Backpack v4,Accessories,PowerEdge,51.44,1.3,SR-ACC-0064,127.0,4.8,134,Mid
+182,93,1,116,37.0,33.11,2024-08-10,shipped,Direct Sales,1225.07,93,Antonella,Bustamante,Chile,Independent,116,SpeedMax Agility Ladder v1,Equipment,SpeedMax,33.11,15.0,SR-EQU-0116,382.0,4.7,81,Economy
+183,13,2,112,114.0,56.99,2024-07-24,confirmed,Direct Sales,6496.860000000001,13,Lola,Acuña,Argentina,Independent,112,PowerEdge Training Gloves v2,Equipment,PowerEdge,56.99,1.3,SR-EQU-0112,136.0,3.9,304,Mid
+183,13,2,6,107.0,72.73,2024-07-24,confirmed,Direct Sales,7782.110000000001,13,Lola,Acuña,Argentina,Independent,6,SpeedMax Basketball Shoes v1,Footwear,SpeedMax,72.73,7.3,SR-FOO-0006,321.0,4.0,380,Mid
+184,2,2,85,26.0,57.4,2024-10-09,delivered,Direct Sales,1492.3999999999999,2,Rafael,Pérez,Colombia,Sports Chain,85,PowerEdge Gym Bag v5,Accessories,PowerEdge,57.4,8.1,SR-ACC-0085,125.0,4.6,98,Mid
+184,2,2,83,119.0,75.79,2024-10-09,delivered,Direct Sales,9019.01,2,Rafael,Pérez,Colombia,Sports Chain,83,SpeedMax Gym Bag v3,Accessories,SpeedMax,75.79,2.6,SR-ACC-0083,491.0,3.4,480,Mid
+185,48,3,24,56.0,214.26,2024-07-21,delivered,Direct Sales,11998.56,48,Anselmo,Mayo,Perú,Sports Chain,24,SportRetail Pro Football Boots v4,Footwear,SportRetail Pro,214.26,1.5,SR-FOO-0024,34.0,4.8,348,Premium
+185,48,3,15,39.0,208.06,2024-07-21,delivered,Direct Sales,8114.34,48,Anselmo,Mayo,Perú,Sports Chain,15,SportRetail Pro Training Shoes v5,Footwear,SportRetail Pro,208.06,2.9,SR-FOO-0015,453.0,3.8,283,Premium
+185,48,3,52,93.0,56.43,2024-07-21,delivered,Direct Sales,5247.99,48,Anselmo,Mayo,Perú,Sports Chain,52,UrbanSport Football Jersey v2,Apparel,UrbanSport,56.43,0.7,SR-APP-0052,449.0,4.9,192,Mid
+186,15,2,90,12.0,54.28,2024-07-19,delivered,E-commerce B2B,651.36,15,María Luisa,Luna,México,Sports Chain,90,SpeedMax Sport Socks v5,Accessories,SpeedMax,54.28,8.6,SR-ACC-0090,381.0,3.9,370,Mid
+186,15,2,93,113.0,94.1,2024-07-19,delivered,E-commerce B2B,10633.3,15,María Luisa,Luna,México,Sports Chain,93,SportRetail Pro Resistance Bands v3,Equipment,SportRetail Pro,94.1,7.4,SR-EQU-0093,184.0,2.9,24,Mid
+187,87,4,24,50.0,214.26,2024-08-04,delivered,Distributor,10713.0,87,Karina,Ibarra,Chile,Superstore,24,SportRetail Pro Football Boots v4,Footwear,SportRetail Pro,214.26,1.5,SR-FOO-0024,34.0,4.8,348,Premium
+187,87,4,79,115.0,87.1,2024-08-04,delivered,Distributor,10016.5,87,Karina,Ibarra,Chile,Superstore,79,UrbanSport Headband v4,Accessories,UrbanSport,87.1,18.0,SR-ACC-0079,398.0,3.84,328,Mid
+187,87,4,49,112.0,49.35,2024-08-04,delivered,Distributor,5527.2,87,Karina,Ibarra,Chile,Superstore,49,AthletX Compression Tights v4,Apparel,AthletX,49.35,19.7,SR-APP-0049,55.0,3.5,49,Economy
+187,87,4,100,119.0,22.71,2024-08-04,delivered,Distributor,2702.4900000000002,87,Karina,Ibarra,Chile,Superstore,100,PowerEdge Jump Rope v5,Equipment,PowerEdge,22.71,6.0,SR-EQU-0100,282.0,2.7,12,Economy
+188,6,1,34,88.0,37.32,2024-12-28,delivered,E-commerce B2B,3284.16,6,Roxana,Jara,Chile,Independent,34,UrbanSport Performance T-Shirt v4,Apparel,UrbanSport,37.32,24.0,SR-APP-0034,41.0,4.6,80,Economy
+189,74,6,73,71.0,67.93,2024-09-20,confirmed,E-commerce B2B,4823.030000000001,74,Jenny,Ospina,Colombia,Superstore,73,SpeedMax Cap v3,Accessories,SpeedMax,67.93,21.0,SR-ACC-0073,470.0,2.8,647,Mid
+189,74,6,29,84.0,154.7,2024-09-20,confirmed,E-commerce B2B,12994.8,74,Jenny,Ospina,Colombia,Superstore,29,SportRetail Pro Tennis Shoes v4,Footwear,SportRetail Pro,154.7,21.5,SR-FOO-0029,281.0,2.7,677,Mid
+189,74,6,86,89.0,55.59,2024-09-20,confirmed,E-commerce B2B,4947.51,74,Jenny,Ospina,Colombia,Superstore,86,SpeedMax Sport Socks v1,Accessories,SpeedMax,55.59,16.7,SR-ACC-0086,172.0,2.6,342,Mid
+189,74,6,112,66.0,56.99,2024-09-20,confirmed,E-commerce B2B,3761.34,74,Jenny,Ospina,Colombia,Superstore,112,PowerEdge Training Gloves v2,Equipment,PowerEdge,56.99,1.3,SR-EQU-0112,136.0,3.9,304,Mid
+189,74,6,44,91.0,67.05,2024-09-20,confirmed,E-commerce B2B,6101.55,74,Jenny,Ospina,Colombia,Superstore,44,PowerEdge Track Jacket v4,Apparel,PowerEdge,67.05,0.2,SR-APP-0044,38.0,4.9,717,Mid
+189,74,6,67,24.0,77.19,2024-09-20,confirmed,E-commerce B2B,1852.56,74,Jenny,Ospina,Colombia,Superstore,67,AthletX Water Bottle v2,Accessories,AthletX,77.19,6.9,SR-ACC-0067,398.0,3.8,651,Mid
+190,21,5,109,26.0,96.48,2024-07-27,shipped,Distributor,2508.48,21,Eloisa,Venegas,México,Superstore,109,SportRetail Pro Foam Roller v4,Equipment,SportRetail Pro,96.48,8.2,SR-EQU-0109,355.0,3.7,688,Mid
+190,21,5,61,67.0,63.82,2024-07-27,shipped,Distributor,4275.94,21,Eloisa,Venegas,México,Superstore,61,AthletX Sport Backpack v1,Accessories,AthletX,63.82,5.6,SR-ACC-0061,101.0,2.9,57,Mid
+190,21,5,110,47.0,18.49,2024-07-27,shipped,Distributor,869.03,21,Eloisa,Venegas,México,Superstore,110,UrbanSport Foam Roller v5,Equipment,UrbanSport,18.49,2.2,SR-EQU-0110,129.0,3.3,423,Economy
+190,21,5,64,11.0,51.44,2024-07-27,shipped,Distributor,565.8399999999999,21,Eloisa,Venegas,México,Superstore,64,PowerEdge Sport Backpack v4,Accessories,PowerEdge,51.44,1.3,SR-ACC-0064,127.0,4.8,134,Mid
+190,21,5,112,75.0,56.99,2024-07-27,shipped,Distributor,4274.25,21,Eloisa,Venegas,México,Superstore,112,PowerEdge Training Gloves v2,Equipment,PowerEdge,56.99,1.3,SR-EQU-0112,136.0,3.9,304,Mid
+191,57,5,58,20.0,87.71,2024-10-20,delivered,E-commerce B2B,1754.1999999999998,57,Esparta,Pedroza,México,Superstore,58,AthletX Sports Bra v3,Apparel,AthletX,87.71,7.5,SR-APP-0058,280.0,4.6,321,Mid
+191,57,5,12,100.0,222.62,2024-10-20,delivered,E-commerce B2B,22262.0,57,Esparta,Pedroza,México,Superstore,12,AthletX Training Shoes v2,Footwear,AthletX,222.62,13.5,SR-FOO-0012,382.0,4.0,607,Premium
+191,57,5,110,18.0,18.49,2024-10-20,delivered,E-commerce B2B,332.82,57,Esparta,Pedroza,México,Superstore,110,UrbanSport Foam Roller v5,Equipment,UrbanSport,18.49,2.2,SR-EQU-0110,129.0,3.3,423,Economy
+191,57,5,64,9.0,51.44,2024-10-20,delivered,E-commerce B2B,462.96,57,Esparta,Pedroza,México,Superstore,64,PowerEdge Sport Backpack v4,Accessories,PowerEdge,51.44,1.3,SR-ACC-0064,127.0,4.8,134,Mid
+191,57,5,41,5.0,32.7,2024-10-20,delivered,E-commerce B2B,163.5,57,Esparta,Pedroza,México,Superstore,41,CoreFit Track Jacket v1,Apparel,CoreFit,32.7,2.7,SR-APP-0041,283.0,2.9,298,Economy
+192,72,2,84,63.0,51.74,2024-04-28,delivered,E-commerce B2B,3259.6200000000003,72,Thiago Benjamin,Rodriguez,Argentina,Independent,84,PowerEdge Gym Bag v4,Accessories,PowerEdge,51.74,16.3,SR-ACC-0084,315.0,4.5,561,Mid
+192,72,2,86,51.0,55.59,2024-04-28,delivered,E-commerce B2B,2835.09,72,Thiago Benjamin,Rodriguez,Argentina,Independent,86,SpeedMax Sport Socks v1,Accessories,SpeedMax,55.59,16.7,SR-ACC-0086,172.0,2.6,342,Mid
+193,99,5,77,96.0,13.22,2024-09-12,delivered,Direct Sales,1269.1200000000001,99,Ignacia,Ariza,Perú,Department Store,77,PowerEdge Headband v2,Accessories,PowerEdge,13.22,0.8,SR-ACC-0077,126.0,3.0,30,Economy
+193,99,5,61,17.0,63.82,2024-09-12,delivered,Direct Sales,1084.94,99,Ignacia,Ariza,Perú,Department Store,61,AthletX Sport Backpack v1,Accessories,AthletX,63.82,5.6,SR-ACC-0061,101.0,2.9,57,Mid
+193,99,5,92,1.0,35.56,2024-09-12,delivered,Direct Sales,35.56,99,Ignacia,Ariza,Perú,Department Store,92,AthletX Resistance Bands v2,Equipment,AthletX,35.56,12.1,SR-EQU-0092,370.0,4.0,788,Economy
+193,99,5,85,50.0,57.4,2024-09-12,delivered,Direct Sales,2870.0,99,Ignacia,Ariza,Perú,Department Store,85,PowerEdge Gym Bag v5,Accessories,PowerEdge,57.4,8.1,SR-ACC-0085,125.0,4.6,98,Mid
+193,99,5,47,107.0,127.12,2024-09-12,delivered,Direct Sales,13601.84,99,Ignacia,Ariza,Perú,Department Store,47,SpeedMax Compression Tights v2,Apparel,SpeedMax,127.12,18.7,SR-APP-0047,473.0,4.8,176,Mid
+194,22,4,18,97.0,226.56,2024-08-27,delivered,E-commerce B2B,21976.32,22,Julio,Olivo,México,Independent,18,CoreFit Slides v3,Footwear,CoreFit,226.56,13.5,SR-FOO-0018,398.0,4.8,10,Premium
+194,22,4,106,37.0,36.75,2024-08-27,delivered,E-commerce B2B,1359.75,22,Julio,Olivo,México,Independent,106,SportRetail Pro Foam Roller v1,Equipment,SportRetail Pro,36.75,16.9,SR-EQU-0106,440.0,3.9,31,Economy
+194,22,4,92,29.0,35.56,2024-08-27,delivered,E-commerce B2B,1031.24,22,Julio,Olivo,México,Independent,92,AthletX Resistance Bands v2,Equipment,AthletX,35.56,12.1,SR-EQU-0092,370.0,4.0,788,Economy
+194,22,4,96,114.0,93.1,2024-08-27,delivered,E-commerce B2B,10613.4,22,Julio,Olivo,México,Independent,96,SportRetail Pro Jump Rope v1,Equipment,SportRetail Pro,93.1,10.0,SR-EQU-0096,37.0,3.9,712,Mid
+195,44,1,97,58.0,105.17,2024-11-27,delivered,Direct Sales,6099.86,44,Pedro,Aguirre,México,Superstore,97,UrbanSport Jump Rope v2,Equipment,UrbanSport,105.17,2.1,SR-EQU-0097,127.0,2.8,792,Mid
+196,99,4,59,22.0,86.73,2024-08-17,delivered,Direct Sales,1908.0600000000002,99,Ignacia,Ariza,Perú,Department Store,59,UrbanSport Sports Bra v4,Apparel,UrbanSport,86.73,8.1,SR-APP-0059,226.0,3.6,228,Mid
+196,99,4,85,5.0,57.4,2024-08-17,delivered,Direct Sales,287.0,99,Ignacia,Ariza,Perú,Department Store,85,PowerEdge Gym Bag v5,Accessories,PowerEdge,57.4,8.1,SR-ACC-0085,125.0,4.6,98,Mid
+196,99,4,76,11.0,76.79,2024-08-17,delivered,Direct Sales,844.69,99,Ignacia,Ariza,Perú,Department Store,76,CoreFit Headband v1,Accessories,CoreFit,76.79,11.8,SR-ACC-0076,383.0,3.8,368,Mid
+196,99,4,65,60.0,52.49,2024-08-17,delivered,Direct Sales,3149.4,99,Ignacia,Ariza,Perú,Department Store,65,PowerEdge Sport Backpack v5,Accessories,PowerEdge,52.49,14.0,SR-ACC-0065,162.0,4.9,463,Mid
+197,89,5,23,54.0,82.23,2024-05-13,cancelled,Distributor,4440.42,89,Tomas Benjamin,Fernandez,Argentina,Sports Chain,23,SpeedMax Football Boots v3,Footwear,SpeedMax,82.23,5.6,SR-FOO-0023,173.0,2.6,577,Mid
+197,89,5,94,82.0,107.56,2024-05-13,cancelled,Distributor,8819.92,89,Tomas Benjamin,Fernandez,Argentina,Sports Chain,94,SportRetail Pro Resistance Bands v4,Equipment,SportRetail Pro,107.56,13.8,SR-EQU-0094,357.0,4.9,663,Mid
+197,89,5,105,69.0,61.91,2024-05-13,cancelled,Distributor,4271.79,89,Tomas Benjamin,Fernandez,Argentina,Sports Chain,105,UrbanSport Yoga Mat v5,Equipment,UrbanSport,61.91,2.0,SR-EQU-0105,20.0,4.7,762,Mid
+197,89,5,17,58.0,169.23,2024-05-13,cancelled,Distributor,9815.34,89,Tomas Benjamin,Fernandez,Argentina,Sports Chain,17,AthletX Slides v2,Footwear,AthletX,169.23,2.7,SR-FOO-0017,320.0,3.2,664,Mid
+197,89,5,14,93.0,189.19,2024-05-13,cancelled,Distributor,17594.67,89,Tomas Benjamin,Fernandez,Argentina,Sports Chain,14,SpeedMax Training Shoes v4,Footwear,SpeedMax,189.19,9.6,SR-FOO-0014,305.0,5.0,551,Mid
+198,58,2,18,82.0,226.56,2024-12-18,delivered,E-commerce B2B,18577.920000000002,58,Carmen,Lozano,Colombia,Online Retailer,18,CoreFit Slides v3,Footwear,CoreFit,226.56,13.5,SR-FOO-0018,398.0,4.8,10,Premium
+198,58,2,53,100.0,31.92,2024-12-18,delivered,E-commerce B2B,3192.0,58,Carmen,Lozano,Colombia,Online Retailer,53,SportRetail Pro Football Jersey v3,Apparel,SportRetail Pro,31.92,10.9,SR-APP-0053,373.0,4.5,456,Economy
+199,95,5,81,96.0,29.43,2024-12-21,shipped,Direct Sales,2825.2799999999997,95,Andrés,Palma,Chile,Independent,81,PowerEdge Gym Bag v1,Accessories,PowerEdge,29.43,17.4,SR-ACC-0081,154.0,4.6,624,Economy
+199,95,5,28,49.0,110.95,2024-12-21,shipped,Direct Sales,5436.55,95,Andrés,Palma,Chile,Independent,28,SportRetail Pro Tennis Shoes v3,Footwear,SportRetail Pro,110.95,4.8,SR-FOO-0028,229.0,2.9,197,Mid
+199,95,5,26,21.0,236.69,2024-12-21,shipped,Direct Sales,4970.49,95,Andrés,Palma,Chile,Independent,26,SpeedMax Tennis Shoes v1,Footwear,SpeedMax,236.69,4.8,SR-FOO-0026,49.0,4.1,372,Premium
+199,95,5,27,88.0,67.19,2024-12-21,shipped,Direct Sales,5912.719999999999,95,Andrés,Palma,Chile,Independent,27,PowerEdge Tennis Shoes v2,Footwear,PowerEdge,67.19,16.3,SR-FOO-0027,330.0,2.7,422,Mid
+199,95,5,80,27.0,56.06,2024-12-21,shipped,Direct Sales,1513.6200000000001,95,Andrés,Palma,Chile,Independent,80,CoreFit Headband v5,Accessories,CoreFit,56.06,22.7,SR-ACC-0080,192.0,3.5,742,Mid
+200,98,3,72,78.0,81.82,2024-09-10,delivered,Distributor,6381.959999999999,98,Chita,Rey,Perú,Superstore,72,UrbanSport Cap v2,Accessories,UrbanSport,81.82,12.2,SR-ACC-0072,139.0,3.6,39,Mid
+200,98,3,62,95.0,46.43,2024-09-10,delivered,Distributor,4410.85,98,Chita,Rey,Perú,Superstore,62,SportRetail Pro Sport Backpack v2,Accessories,SportRetail Pro,46.43,22.2,SR-ACC-0062,294.0,3.0,723,Economy
+200,98,3,75,100.0,26.93,2024-09-10,delivered,Distributor,2693.0,98,Chita,Rey,Perú,Superstore,75,CoreFit Cap v5,Accessories,CoreFit,26.93,8.2,SR-ACC-0075,389.0,4.7,294,Economy
