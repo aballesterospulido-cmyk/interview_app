@@ -1,7 +1,7 @@
-streamlit>=1.55.0
-pandas>=2.2.0
-plotly>=5.22.0
-numpy>=1.26.0
+streamlit>=1.60.0
+pandas>=3.0.5
+plotly>=6.9.0
+numpy>=2.5.1
 fastapi
 uvicorn
 faker
